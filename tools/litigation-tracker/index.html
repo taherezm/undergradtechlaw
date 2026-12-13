@@ -285,6 +285,7 @@
     -webkit-line-clamp: unset;
   }
   .case-expanded-panel {
+    cursor: auto;
     max-height: 0;
     overflow: hidden;
     transition: max-height 300ms ease;
@@ -299,11 +300,46 @@
   }
   .expanded-section .eyebrow { margin-bottom: 14px; }
   .expanded-section .activity-note { overflow-wrap: anywhere; }
-  .activity-note summary { cursor: pointer; }
-  .activity-note strong { color: var(--ink); font-weight: 400; }
-  .activity-note .external-link { cursor: pointer; background: transparent; color: var(--ink-dim); }
-  .activity-note .external-link[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); }
-  .docket-text { margin: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .activity-note strong { color: var(--ink); font-weight: 400; margin-right: 6px; }
+  .source-link {
+    padding: 0;
+    background: none;
+    border: none;
+    color: var(--ink-dim);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .source-link:hover, .source-link:focus-visible { color: var(--ink); }
+  .brief-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .source-reader {
+    width: min(720px, 92vw);
+    max-height: 82vh;
+    max-height: 82dvh;
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--rule-strong);
+    background: var(--bg-elev);
+    color: var(--ink);
+    overscroll-behavior: contain;
+  }
+  .source-reader::backdrop { background: rgba(0, 0, 0, .72); }
+  body:has(.source-reader[open]) { overflow: hidden; }
+  .source-reader header {
+    position: sticky;
+    top: 0;
+    background: var(--bg-elev);
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .source-reader h2 { font-size: 18px; font-weight: 400; }
+  .source-list { padding: 0 20px 16px; overflow-wrap: anywhere; }
+  .source-list .eyebrow { margin-top: 18px; font-weight: 400; }
+  .source-list .activity-note { white-space: pre-wrap; }
   .activity-day {
     padding: 14px 0;
     border-bottom: 1px solid var(--rule);
@@ -320,7 +356,7 @@
     font-size: 14px;
   }
   .activity-note {
-    margin-top: 6px;
+    margin: 6px 0 0;
     color: var(--ink-dim);
     font-size: 13px;
     line-height: 1.5;
@@ -465,6 +501,17 @@
   </section>
 </main>
 
+<dialog class="source-reader" id="source-reader" aria-labelledby="source-title" aria-describedby="source-case">
+  <header>
+    <h2 id="source-title">Original docket entries</h2>
+    <form method="dialog"><button type="submit" class="source-link" autofocus>Close</button></form>
+  </header>
+  <div class="source-list">
+    <p class="case-meta" id="source-case"></p>
+    <div id="source-records"></div>
+  </div>
+</dialog>
+
 <footer>
   <div class="wrap foot-row">
     <span class="copyright">&copy; 2026 Undergraduate Technology Law at Indiana University</span>
@@ -472,6 +519,7 @@
 </footer>
 
 <script src="../../site.js"></script>
+<script src="./docket-text.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', async function () {
   var state = {
@@ -489,6 +537,14 @@ document.addEventListener('DOMContentLoaded', async function () {
     caseList: document.getElementById('case-list')
   };
 
+  var reader = document.getElementById('source-reader');
+  var records = document.getElementById('source-records');
+  reader.addEventListener('close', function () {
+    records.replaceChildren();
+    var link = els.caseList.querySelector('.is-expanded .source-link');
+    if (link) link.focus({preventScroll: true});
+  });
+
   // The scheduled job publishes the complete case file. Revalidate open tabs
   // without changing the reader's place or clearing the last good data on error.
   async function refreshCases() {
@@ -503,21 +559,16 @@ document.addEventListener('DOMContentLoaded', async function () {
       if (JSON.stringify(cases) === JSON.stringify(state.cases)) return;
       var current = els.caseList.querySelector('.is-expanded');
       var top = current && current.getBoundingClientRect().top;
-      var opened = current ? Array.from(current.querySelectorAll('details[open]')).map(function (d) {
-        return d.dataset.entry;
-      }) : [];
-      var source = current && current.querySelector('[data-ref][aria-pressed="true"]');
+      var active = current && current.contains(document.activeElement) ? document.activeElement : null;
       state.cases = cases;
       renderStats();
       renderCases();
       var card = els.caseList.querySelector('.is-expanded');
       if (card) {
-        card.querySelectorAll('details[data-entry]').forEach(function (d) { d.open = opened.includes(d.dataset.entry); });
-        if (source) {
-          var button = Array.from(card.querySelectorAll('[data-ref]')).find(function (b) {
-            return b.dataset.ref === source.dataset.ref;
-          });
-          if (button) button.click();
+        // The source reader is outside the list so it stays on the same record.
+        if (active) {
+          var target = card.querySelector(active.classList.contains('source-link') ? '.source-link' : '.case-toggle');
+          if (target) target.focus({preventScroll: true});
         }
         if (current && top < innerHeight) window.scrollBy({top: card.getBoundingClientRect().top - top, behavior: 'instant'});
       }
@@ -559,20 +610,8 @@ document.addEventListener('DOMContentLoaded', async function () {
         if (event.target.closest('a, button, .case-expanded-panel') || window.getSelection().toString()) return;
         toggleCase(id);
       });
-      card.querySelectorAll('button[data-ref]').forEach(function (button) {
-        button.addEventListener('click', function () {
-          var entry = cases[index].docket_entries.find(function (e) {
-            return String(e.entry_number) === button.dataset.ref;
-          });
-          var box = card.querySelector('.brief-source');
-          var show = button.getAttribute('aria-pressed') !== 'true';
-          card.querySelectorAll('button[data-ref]').forEach(function (b) {
-            b.setAttribute('aria-pressed', String(show && b === button));
-          });
-          box.hidden = !show;
-          box.textContent = show ? entryLabel(entry) + ' · ' + formatDate(entry.date) + ' — ' + entry.raw_text : '';
-        });
-      });
+      var sources = card.querySelector('.source-link');
+      if (sources) sources.addEventListener('click', function () { openSources(cases[index]); });
       var toggle = card.querySelector('.case-toggle');
       toggle.addEventListener('click', function () {
         toggleCase(id);
@@ -580,7 +619,11 @@ document.addEventListener('DOMContentLoaded', async function () {
     });
   }
 
-  function renderCaseCard(item) {
+  function renderCaseCard(record) {
+    var item = Object.assign({}, record, {
+      name: DocketText.caption(record.name),
+      plain_language_summary: DocketText.card(record)
+    });
     var status = item.status || 'active';
     var activityDays = buildActivityDays(item.docket_entries || []);
     var rulings = item.key_rulings || [];
@@ -599,7 +642,7 @@ document.addEventListener('DOMContentLoaded', async function () {
             '<h2 class="case-title" id="' + escapeAttr(titleId) + '">' + escapeHtml(item.name || 'Untitled case') + '</h2>' +
             externalLink(item) +
           '</div>' +
-          '<div class="case-meta">' + escapeHtml([item.court, item.docket_number].filter(Boolean).join(' · ')) + '</div>' +
+          '<div class="case-meta">' + escapeHtml([item.court, item.docket_number ? 'No. ' + item.docket_number : ''].filter(Boolean).join(' · ')) + '</div>' +
         '</div>' +
         '<div class="case-status-row">' +
           '<span class="status-badge ' + statusClass(status) + '">' + escapeHtml(badge) + '</span>' +
@@ -618,45 +661,57 @@ document.addEventListener('DOMContentLoaded', async function () {
             '<span class="eyebrow">Activity Dates</span>' +
             renderActivityDays(activityDays) +
           '</div>' +
-          renderRulings(rulings) +
+          renderRulings(rulings, item.docket_entries || []) +
         '</div>' +
       '</div>' +
     '</article>';
   }
 
-  function entryLabel(entry) {
-    var key = String(entry.entry_number || '');
-    return !entry.unnumbered && /^\d{1,5}$/.test(key) ? '#' + key : 'CourtListener ID ' + key;
+  // One source reader per page. Only the opened case's source text enters the DOM.
+  function openSources(item) {
+    var brief = item.brief || {};
+    var refs = new Set([].concat(brief.focus || [], brief.refs || [], brief.issue_refs || [],
+      brief.status_ref || [], brief.background ? brief.background.refs : [],
+      (item.key_rulings || []).map(function (r) { return r.entry_number; })).map(String));
+    var entries = (item.docket_entries || []).filter(function (e) { return e.raw_text; }).sort(sortActivityDaysDesc);
+    var cited = [], other = [];
+    entries.forEach(function (entry) {
+      var key = String(entry.entry_number || '');
+      // Large record IDs are provider keys, not court-issued filing numbers.
+      var number = !entry.unnumbered && /^\d{1,5}$/.test(key) ? 'Entry ' + key : '';
+      var heading = [formatDate(entry.date), number].filter(Boolean).join(' · ');
+      var list = refs.has(key) ? cited : other;
+      list.push('<div class="activity-day" data-ref="' + escapeAttr(key) + '">' +
+        '<div class="activity-date">' + escapeHtml(heading) + '</div>' +
+        '<p class="activity-note">' + escapeHtml(entry.raw_text) + '</p></div>');
+    });
+    document.getElementById('source-case').textContent = DocketText.caption(item.name) + ' · CourtListener';
+    records.innerHTML = (cited.length ? '<h3 class="eyebrow">Cited entries</h3>' + cited.join('') : '') +
+      (cited.length && other.length ? '<h3 class="eyebrow">Other entries</h3>' : '') + other.join('');
+    reader.showModal();
+    reader.scrollTop = 0;
   }
 
   function renderBrief(item) {
-    var brief = item.brief;
-    if (!brief) return '';
-    var sources = (brief.refs || []).concat(brief.issue_refs || [], brief.status_ref || [],
-      brief.background ? brief.background.refs : []);
-    var buttons = Array.from(new Set(sources.map(String))).map(function (key) {
-      var entry = (item.docket_entries || []).find(function (e) { return String(e.entry_number) === key; });
-      if (!entry || !entry.raw_text) return '';
-      return '<button class="external-link" type="button" aria-pressed="false" data-ref="' + escapeAttr(key) +
-        '" aria-label="Show docket text for ' + escapeAttr(entryLabel(entry)) + '">' + escapeHtml(entryLabel(entry)) + '</button>';
-    }).join(' ');
+    var brief = item.brief || {};
     function line(label, value) {
-      return value ? '<div class="activity-note"><strong>' + escapeHtml(label) + '</strong> · ' + escapeHtml(value) + '</div>' : '';
+      return value ? '<p class="activity-note"><strong>' + escapeHtml(label) + '</strong> ' +
+        escapeHtml(DocketText.prose(value)) + '</p>' : '';
     }
-    var provenance = brief.method === 'metadata' ? 'Case metadata only' : brief.method === 'excerpt' ?
-      'Docket excerpt' : brief.method === 'claude' ? 'Claude summary' : 'AI-assisted brief';
+    var provenance = brief.method === 'metadata' ? 'Case metadata only.' : brief.method === 'excerpt' ?
+      'Edited docket excerpts.' : brief.method === 'claude' ? 'Claude summary.' : 'AI-assisted brief.';
+    var sources = (item.docket_entries || []).some(function (e) { return e.raw_text; });
     return '<div class="expanded-section">' +
       '<span class="eyebrow">Case Brief</span>' +
       line('Context', brief.issue) +
-      (brief.background ? line('Earlier · ' + formatDate(brief.background.date), brief.background.text) : '') +
+      (brief.background ? line('Earlier', brief.background.text) : '') +
       line('What this means', brief.effect) +
       line('What remains unclear', brief.limit) +
-      (buttons ? '<div class="activity-note">Docket sources &nbsp;' + buttons + '</div>' +
-        '<div class="activity-note ruling-entry docket-text brief-source" aria-live="polite" hidden></div>' : '') +
-      '<div class="case-meta">' + escapeHtml(provenance) +
-        (brief.count ? ' · Docket descriptions only. The record may be incomplete.' : '') +
+      '<div class="case-meta brief-footer"><span>' + escapeHtml(provenance) +
+        (sources ? ' Docket descriptions may be incomplete.' : '') +
         (item.docket_last_checked ? ' Last checked ' + escapeHtml(formatDate(item.docket_last_checked)) + '.' : '') +
-      '</div></div>';
+      '</span>' + (sources ? '<button type="button" class="source-link" aria-haspopup="dialog" ' +
+        'aria-controls="source-reader">View original entries</button>' : '') + '</div></div>';
   }
 
   function renderActivityDays(days) {
@@ -666,14 +721,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     return days.map(function (day) {
       var label = significanceLabel(day.significance);
       var badge = label ? '<div class="activity-badge ' + significanceClass(day.significance) + '">' + label + '</div>' : '';
-      var notes = day.notes.map(function (entry) {
-        var note = publicEntryText(entry);
-        var origin = entry.summary_method === 'claude' ? 'Claude summary · ' : '';
-        if (!entry.raw_text) return '<div class="activity-note">' + escapeHtml(note) + '</div>';
-        return '<details class="activity-note" data-entry="' + escapeAttr(entry.entry_number) + '"><summary>' +
-          '<strong>' + escapeHtml(entryLabel(entry)) + '</strong> · ' + origin + escapeHtml(note) +
-          '</summary><div class="ruling-entry docket-text"><strong>Original docket text</strong> · ' +
-          escapeHtml(entry.raw_text) + '</div></details>';
+      var notes = day.notes.map(function (note) {
+        return '<p class="activity-note">' + escapeHtml(note) + '</p>';
       }).join('');
       return '<div class="activity-day">' +
         '<div class="activity-date-row">' +
@@ -699,7 +748,8 @@ document.addEventListener('DOMContentLoaded', async function () {
         };
       }
       byDate[date].count += 1;
-      byDate[date].notes.push(entry);
+      var note = publicEntryText(entry);
+      if (note && !byDate[date].notes.includes(note)) byDate[date].notes.push(note);
       byDate[date].significance = higherSignificance(byDate[date].significance, entry.significance);
     });
     return Object.keys(byDate).map(function (date) {
@@ -708,7 +758,8 @@ document.addEventListener('DOMContentLoaded', async function () {
   }
 
   function publicEntryText(entry) {
-    return publicText(entry.summary) || publicText(entry.raw_text);
+    if (!publicText(entry.summary)) return publicText(DocketText.entry({raw_text: entry.raw_text}));
+    return publicText(DocketText.entry(entry));
   }
 
   function publicText(value) {
@@ -725,15 +776,17 @@ document.addEventListener('DOMContentLoaded', async function () {
       text.indexOf('unable to summarize') !== -1;
   }
 
-  function renderRulings(rulings) {
+  function renderRulings(rulings, entries) {
     if (!rulings.length) return '';
     return '<div class="expanded-section">' +
       '<span class="eyebrow">Key Rulings</span>' +
       rulings.map(function (ruling) {
+        var entry = entries.find(function (e) { return String(e.entry_number) === String(ruling.entry_number); });
+        var text = publicEntryText(entry || ruling);
         return '<div class="ruling-entry">' +
           '<div class="ruling-date">' + escapeHtml(formatDate(ruling.date) || ruling.date || '') + '</div>' +
-          '<div class="ruling-description">' + escapeHtml(ruling.description || '') + '</div>' +
-          '<div class="ruling-summary">' + escapeHtml(ruling.summary || '') + '</div>' +
+          '<div class="ruling-description">' + escapeHtml(DocketText.prose(ruling.description)) + '</div>' +
+          '<div class="ruling-summary">' + escapeHtml(text) + '</div>' +
         '</div>';
       }).join('') +
     '</div>';
@@ -818,7 +871,7 @@ document.addEventListener('DOMContentLoaded', async function () {
   }
 
   function renderPostureTag(posture) {
-    var postureText = String(posture || '').trim();
+    var postureText = DocketText.prose(posture);
     if (!postureText) return '';
 
     return '<span class="posture-tag">' + escapeHtml(postureText) + '</span>';
