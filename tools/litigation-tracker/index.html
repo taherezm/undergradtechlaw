@@ -298,6 +298,12 @@
     border-top: 1px solid var(--rule);
   }
   .expanded-section .eyebrow { margin-bottom: 14px; }
+  .expanded-section .activity-note { overflow-wrap: anywhere; }
+  .activity-note summary { cursor: pointer; }
+  .activity-note strong { color: var(--ink); font-weight: 400; }
+  .activity-note .external-link { cursor: pointer; background: transparent; color: var(--ink-dim); }
+  .activity-note .external-link[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); }
+  .docket-text { margin: 8px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
   .activity-day {
     padding: 14px 0;
     border-bottom: 1px solid var(--rule);
@@ -435,7 +441,7 @@
         </div>
       </details>
       <div class="stat-strip">
-        <span><strong id="stat-active">&mdash;</strong> Open Cases</span>
+        <span><strong id="stat-active" title="Dockets being monitored, including those with uncertain status">&mdash;</strong> Open Cases</span>
         <span><strong id="stat-courts">&mdash;</strong> Courts</span>
         <span>Latest Activity <strong id="stat-updated">&mdash;</strong></span>
         <span><strong id="stat-rulings">&mdash;</strong> Significant Rulings</span>
@@ -470,7 +476,8 @@
 document.addEventListener('DOMContentLoaded', async function () {
   var state = {
     cases: [],
-    updates: [],
+    lastCheck: 0,
+    checking: false,
     expandedId: null
   };
 
@@ -482,28 +489,52 @@ document.addEventListener('DOMContentLoaded', async function () {
     caseList: document.getElementById('case-list')
   };
 
-  try {
-    var dataVersion = Date.now();
-    var payload = await Promise.all([
-      fetch('./cases.json?v=' + dataVersion, { cache: 'no-store' }).then(function (r) {
-        if (!r.ok) throw new Error('cases.json ' + r.status);
-        return r.json();
-      }),
-      fetch('./updates.json?v=' + dataVersion, { cache: 'no-store' }).then(function (r) {
-        if (!r.ok) throw new Error('updates.json ' + r.status);
-        return r.json();
-      })
-    ]);
-    state.cases = Array.isArray(payload[0]) ? payload[0] : [];
-    state.updates = Array.isArray(payload[1]) ? payload[1] : [];
-  } catch (err) {
-    state.cases = [];
-    state.updates = [];
-    console.warn('Tracker data unavailable:', err);
+  // The scheduled job publishes the complete case file. Revalidate open tabs
+  // without changing the reader's place or clearing the last good data on error.
+  async function refreshCases() {
+    if (state.checking) return;
+    state.checking = true;
+    try {
+      var response = await fetch('./cases.json', {cache: 'no-cache'});
+      if (!response.ok) throw new Error('cases.json ' + response.status);
+      var cases = await response.json();
+      if (!Array.isArray(cases) || !cases.length) throw new Error('Empty tracker response');
+      state.lastCheck = Date.now();
+      if (JSON.stringify(cases) === JSON.stringify(state.cases)) return;
+      var current = els.caseList.querySelector('.is-expanded');
+      var top = current && current.getBoundingClientRect().top;
+      var opened = current ? Array.from(current.querySelectorAll('details[open]')).map(function (d) {
+        return d.dataset.entry;
+      }) : [];
+      var source = current && current.querySelector('[data-ref][aria-pressed="true"]');
+      state.cases = cases;
+      renderStats();
+      renderCases();
+      var card = els.caseList.querySelector('.is-expanded');
+      if (card) {
+        card.querySelectorAll('details[data-entry]').forEach(function (d) { d.open = opened.includes(d.dataset.entry); });
+        if (source) {
+          var button = Array.from(card.querySelectorAll('[data-ref]')).find(function (b) {
+            return b.dataset.ref === source.dataset.ref;
+          });
+          if (button) button.click();
+        }
+        if (current && top < innerHeight) window.scrollBy({top: card.getBoundingClientRect().top - top, behavior: 'instant'});
+      }
+    } catch (err) {
+      if (!state.cases.length) renderCases();
+      console.warn('Tracker data unavailable:', err);
+    } finally {
+      state.checking = false;
+    }
   }
 
-  renderStats();
-  renderCases();
+  function checkVisiblePage() {
+    if (!document.hidden && Date.now() - state.lastCheck >= 5 * 60 * 1000) refreshCases();
+  }
+  document.addEventListener('visibilitychange', checkVisiblePage);
+  window.setInterval(checkVisiblePage, 15 * 60 * 1000);
+  await refreshCases();
 
   function renderStats() {
     els.active.textContent = state.cases.filter(function (c) { return c.status !== 'resolved'; }).length;
@@ -521,15 +552,25 @@ document.addEventListener('DOMContentLoaded', async function () {
       return;
     }
     els.caseList.innerHTML = cases.map(renderCaseCard).join('');
-    els.caseList.querySelectorAll('.case-card').forEach(function (card) {
+    els.caseList.querySelectorAll('.case-card').forEach(function (card, index) {
       var id = card.getAttribute('data-case-id');
       setCaseOpen(card, state.expandedId === id);
-      card.addEventListener('click', function () {
+      card.addEventListener('click', function (event) {
+        if (event.target.closest('a, button, .case-expanded-panel') || window.getSelection().toString()) return;
         toggleCase(id);
       });
-      card.querySelectorAll('a, button').forEach(function (control) {
-        control.addEventListener('click', function (event) {
-          event.stopPropagation();
+      card.querySelectorAll('button[data-ref]').forEach(function (button) {
+        button.addEventListener('click', function () {
+          var entry = cases[index].docket_entries.find(function (e) {
+            return String(e.entry_number) === button.dataset.ref;
+          });
+          var box = card.querySelector('.brief-source');
+          var show = button.getAttribute('aria-pressed') !== 'true';
+          card.querySelectorAll('button[data-ref]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(show && b === button));
+          });
+          box.hidden = !show;
+          box.textContent = show ? entryLabel(entry) + ' · ' + formatDate(entry.date) + ' — ' + entry.raw_text : '';
         });
       });
       var toggle = card.querySelector('.case-toggle');
@@ -547,7 +588,10 @@ document.addEventListener('DOMContentLoaded', async function () {
     var titleId = 'case-title-' + caseId;
     var panelId = 'case-panel-' + caseId;
     var caseName = item.name || 'case';
-    var postureTag = renderPostureTag(status, item.procedural_posture);
+    var postureTag = renderPostureTag(item.procedural_posture);
+    // Monitoring flags do not by themselves establish a legal disposition.
+    var badge = status === 'resolved' ? 'Docket closed' : status === 'stayed' ? 'Stay recorded' : 'Tracking';
+    if (normalizedLabel(badge) === normalizedLabel(item.procedural_posture)) postureTag = '';
     return '<article class="case-card" data-case-id="' + escapeAttr(item.id) + '">' +
       '<div class="case-top">' +
         '<div>' +
@@ -558,7 +602,7 @@ document.addEventListener('DOMContentLoaded', async function () {
           '<div class="case-meta">' + escapeHtml([item.court, item.docket_number].filter(Boolean).join(' · ')) + '</div>' +
         '</div>' +
         '<div class="case-status-row">' +
-          '<span class="status-badge ' + statusClass(status) + '">' + escapeHtml(statusLabel(status)) + '</span>' +
+          '<span class="status-badge ' + statusClass(status) + '">' + escapeHtml(badge) + '</span>' +
           postureTag +
           '<button type="button" class="case-toggle" aria-expanded="false" aria-controls="' + escapeAttr(panelId) + '" data-case-name="' + escapeAttr(caseName) + '" aria-label="Show case activity for ' + escapeAttr(caseName) + '">' +
             '<span>Details</span>' +
@@ -569,6 +613,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       '<div class="case-updated">Last updated ' + escapeHtml(formatDate(item.last_updated) || item.last_updated || '') + '</div>' +
       '<div class="case-expanded-panel" id="' + escapeAttr(panelId) + '" role="region" aria-labelledby="' + escapeAttr(titleId) + '" aria-hidden="true">' +
         '<div class="expanded-inner">' +
+          renderBrief(item) +
           '<div class="expanded-section">' +
             '<span class="eyebrow">Activity Dates</span>' +
             renderActivityDays(activityDays) +
@@ -579,6 +624,41 @@ document.addEventListener('DOMContentLoaded', async function () {
     '</article>';
   }
 
+  function entryLabel(entry) {
+    var key = String(entry.entry_number || '');
+    return !entry.unnumbered && /^\d{1,5}$/.test(key) ? '#' + key : 'CourtListener ID ' + key;
+  }
+
+  function renderBrief(item) {
+    var brief = item.brief;
+    if (!brief) return '';
+    var sources = (brief.refs || []).concat(brief.issue_refs || [], brief.status_ref || [],
+      brief.background ? brief.background.refs : []);
+    var buttons = Array.from(new Set(sources.map(String))).map(function (key) {
+      var entry = (item.docket_entries || []).find(function (e) { return String(e.entry_number) === key; });
+      if (!entry || !entry.raw_text) return '';
+      return '<button class="external-link" type="button" aria-pressed="false" data-ref="' + escapeAttr(key) +
+        '" aria-label="Show docket text for ' + escapeAttr(entryLabel(entry)) + '">' + escapeHtml(entryLabel(entry)) + '</button>';
+    }).join(' ');
+    function line(label, value) {
+      return value ? '<div class="activity-note"><strong>' + escapeHtml(label) + '</strong> · ' + escapeHtml(value) + '</div>' : '';
+    }
+    var provenance = brief.method === 'metadata' ? 'Case metadata only' : brief.method === 'excerpt' ?
+      'Docket excerpt' : brief.method === 'claude' ? 'Claude summary' : 'AI-assisted brief';
+    return '<div class="expanded-section">' +
+      '<span class="eyebrow">Case Brief</span>' +
+      line('Context', brief.issue) +
+      (brief.background ? line('Earlier · ' + formatDate(brief.background.date), brief.background.text) : '') +
+      line('What this means', brief.effect) +
+      line('What remains unclear', brief.limit) +
+      (buttons ? '<div class="activity-note">Docket sources &nbsp;' + buttons + '</div>' +
+        '<div class="activity-note ruling-entry docket-text brief-source" aria-live="polite" hidden></div>' : '') +
+      '<div class="case-meta">' + escapeHtml(provenance) +
+        (brief.count ? ' · Docket descriptions only. The record may be incomplete.' : '') +
+        (item.docket_last_checked ? ' Last checked ' + escapeHtml(formatDate(item.docket_last_checked)) + '.' : '') +
+      '</div></div>';
+  }
+
   function renderActivityDays(days) {
     if (!days.length) {
       return '<div class="empty-state">No activity dates logged yet.</div>';
@@ -586,8 +666,14 @@ document.addEventListener('DOMContentLoaded', async function () {
     return days.map(function (day) {
       var label = significanceLabel(day.significance);
       var badge = label ? '<div class="activity-badge ' + significanceClass(day.significance) + '">' + label + '</div>' : '';
-      var notes = day.notes.map(function (note) {
-        return '<div class="activity-note">' + escapeHtml(note) + '</div>';
+      var notes = day.notes.map(function (entry) {
+        var note = publicEntryText(entry);
+        var origin = entry.summary_method === 'claude' ? 'Claude summary · ' : '';
+        if (!entry.raw_text) return '<div class="activity-note">' + escapeHtml(note) + '</div>';
+        return '<details class="activity-note" data-entry="' + escapeAttr(entry.entry_number) + '"><summary>' +
+          '<strong>' + escapeHtml(entryLabel(entry)) + '</strong> · ' + origin + escapeHtml(note) +
+          '</summary><div class="ruling-entry docket-text"><strong>Original docket text</strong> · ' +
+          escapeHtml(entry.raw_text) + '</div></details>';
       }).join('');
       return '<div class="activity-day">' +
         '<div class="activity-date-row">' +
@@ -600,7 +686,7 @@ document.addEventListener('DOMContentLoaded', async function () {
   }
 
   function buildActivityDays(entries) {
-    var byDate = {};
+    var byDate = Object.create(null);
     entries.forEach(function (entry) {
       var date = String(entry.date || '').trim();
       if (!date) return;
@@ -613,10 +699,7 @@ document.addEventListener('DOMContentLoaded', async function () {
         };
       }
       byDate[date].count += 1;
-      var note = publicEntryText(entry);
-      if (note && byDate[date].notes.indexOf(note) === -1) {
-        byDate[date].notes.push(note);
-      }
+      byDate[date].notes.push(entry);
       byDate[date].significance = higherSignificance(byDate[date].significance, entry.significance);
     });
     return Object.keys(byDate).map(function (date) {
@@ -658,6 +741,11 @@ document.addEventListener('DOMContentLoaded', async function () {
 
   function externalLink(item) {
     if (!item.courtlistener_url) return '';
+    try {
+      var url = new URL(item.courtlistener_url);
+      if (url.protocol !== 'https:' || !['www.courtlistener.com', 'courtlistener.com'].includes(url.hostname) ||
+          !url.pathname.startsWith('/docket/' + item.courtlistener_docket_id + '/')) return '';
+    } catch (err) { return ''; }
     return '<a class="external-link" href="' + escapeAttr(item.courtlistener_url) + '" target="_blank" rel="noopener noreferrer" aria-label="Open CourtListener docket for ' + escapeAttr(item.name || 'case') + '" title="Open docket">' +
       '<span>View docket</span>' +
     '</a>';
@@ -678,7 +766,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     var caseName = toggle.getAttribute('data-case-name') || 'case';
     card.classList.toggle('is-expanded', open);
     panel.setAttribute('aria-hidden', open ? 'false' : 'true');
-    panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    panel.inert = !open;
+    panel.style.maxHeight = open ? 'none' : '0px';
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     toggle.setAttribute('aria-label', (open ? 'Hide' : 'Show') + ' case activity for ' + caseName);
   }
@@ -722,28 +811,16 @@ document.addEventListener('DOMContentLoaded', async function () {
     return current || next || '';
   }
 
-  function statusLabel(status) {
-    var labels = {
-      active: 'Active',
-      stayed: 'Stayed',
-      resolved: 'Resolved'
-    };
-    if (!status) return labels.active;
-    return labels[status] || status.replace(/_/g, ' ').replace(/\b\w/g, function (char) {
-      return char.toUpperCase();
-    });
-  }
-
   function statusClass(status) {
     if (status === 'resolved') return 'resolved';
     if (status === 'stayed') return 'stayed';
     return 'active';
   }
 
-  function renderPostureTag(status, posture) {
+  function renderPostureTag(posture) {
     var postureText = String(posture || '').trim();
     if (!postureText) return '';
-    if (normalizedLabel(postureText) === normalizedLabel(statusLabel(status))) return '';
+
     return '<span class="posture-tag">' + escapeHtml(postureText) + '</span>';
   }
 
