@@ -220,18 +220,13 @@
     align-items: center;
   }
   .status-badge {
-    border: 1px solid var(--gold);
-    color: var(--gold);
+    border: 1px solid var(--resolved);
+    color: var(--resolved);
     font-size: 13px;
     line-height: 1.2;
     padding: 2px 8px;
     text-transform: none;
     letter-spacing: 0;
-  }
-  .status-badge.resolved,
-  .status-badge.stayed {
-    border-color: var(--resolved);
-    color: var(--resolved);
   }
   .posture-tag {
     color: var(--ink-dim);
@@ -466,14 +461,14 @@
   <section class="tracker-hero" data-screen-label="Litigation Tracker Hero">
     <div class="wrap">
       <h1>Litigation Tracker</h1>
-      <p class="lead">Currently tracking federal cases where artificial intelligence, software, platforms, and intellectual property are colliding: training data lawsuits, generated-output disputes, software patent fights, trade-secret claims, right-of-publicity issues, and other emerging digital rights litigation. The automated pipeline is scheduled to run daily; visible changes appear when qualifying cases or docket activity are found.</p>
+      <p class="lead">This index follows U.S. federal cases involving artificial intelligence, software and intellectual property. Case briefs draw on docket descriptions from CourtListener’s RECAP archive.</p>
       <details class="tracker-read-more">
-        <summary><span>Read more</span></summary>
+        <summary><span>How the tracker works</span></summary>
         <div class="tracker-more-copy">
-          <p>Most legal coverage catches the complaint or the big ruling. This tracker is for the quieter middle: docket entries, motion practice, scheduling orders, discovery fights, dismissals, appeals, and the moments where a broad technology story turns into an actual litigation record.</p>
-          <p>Cases belong here when the IP or technical system is central, not incidental: copyright, patent, trade secret, DMCA, trademark, right-of-publicity, biometric/privacy, open-source, scraping, licensing, platform, and related disputes.</p>
-          <p>The pipeline runs two daily phases. The first checks tracked dockets, summarizes and validates new docket activity, and publishes JSON that this page reads directly. A later CourtListener quota window searches for newly filed AI/IP matters and publishes accepted cases. New case cards appear only when a candidate meets the tracker's AI/IP criteria. When API or summary limits interrupt work, completed checkpoints and discovery position are preserved so unfinished windows resume on a later run. Source links point back to CourtListener because the source of record is still the docket.</p>
-          <p>This is not legal advice, a PACER replacement, or a claim that every relevant case has been captured. If something is missing or a summary looks off, write to <a href="mailto:undergradtechlaw@outlook.com">undergradtechlaw@outlook.com</a>.</p>
+          <p>GitHub Actions runs a daily Python script that queries the CourtListener API for new cases. The script groups results by docket ID and screens case metadata and filing excerpts for a link between the technology and the claims. A routine notice requiring lawyers to disclose AI use is insufficient on its own.</p>
+          <p>Twice a day, the tracker checks the RECAP index for recent activity. It gives priority to dockets with new filings and rotates through the rest in order of their last check. To catch late additions, each query starts two days before the last check for that docket. The script removes duplicates by entry number.</p>
+          <p>For substantive filings, Claude drafts a one-sentence summary using the new docket description and up to seven earlier entries from the same case. When an order cites a motion, the script looks for the original motion, responses and hearing notices. It checks each supporting quotation against the cited entry before publication. Routine filings and entries that fail validation appear as edited docket excerpts.</p>
+          <p>Docket descriptions can record a ruling without explaining the judge’s reasoning. Select “View original entries” under Details to check the source text. Send corrections to <a href="mailto:undergradtechlaw@outlook.com">undergradtechlaw@outlook.com</a>.</p>
         </div>
       </details>
       <div class="stat-strip">
@@ -483,7 +478,7 @@
         <span><strong id="stat-rulings">&mdash;</strong> Significant Rulings</span>
       </div>
       <div class="source-callout">
-        <span><strong>See how it was built</strong></span>
+        <span><strong>Source code</strong></span>
         <a href="https://github.com/taherezm/litigationtracker" target="_blank" rel="noopener noreferrer" aria-label="View the litigation tracker pipeline on GitHub" title="GitHub">
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
         </a>
@@ -624,7 +619,6 @@ document.addEventListener('DOMContentLoaded', async function () {
       name: DocketText.caption(record.name),
       plain_language_summary: DocketText.card(record)
     });
-    var status = item.status || 'active';
     var activityDays = buildActivityDays(item.docket_entries || []);
     var rulings = item.key_rulings || [];
     var caseId = safeId(item.id || item.name || 'case');
@@ -632,9 +626,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     var panelId = 'case-panel-' + caseId;
     var caseName = item.name || 'case';
     var postureTag = renderPostureTag(item.procedural_posture);
-    // Monitoring flags do not by themselves establish a legal disposition.
-    var badge = status === 'resolved' ? 'Docket closed' : status === 'stayed' ? 'Stay recorded' : 'Tracking';
-    if (normalizedLabel(badge) === normalizedLabel(item.procedural_posture)) postureTag = '';
+    var badge = item.status === 'resolved' ? 'Docket closed' : item.status === 'stayed' ? 'Stay recorded' : '';
+    if (badge && normalizedLabel(badge) === normalizedLabel(item.procedural_posture)) postureTag = '';
     return '<article class="case-card" data-case-id="' + escapeAttr(item.id) + '">' +
       '<div class="case-top">' +
         '<div>' +
@@ -645,7 +638,7 @@ document.addEventListener('DOMContentLoaded', async function () {
           '<div class="case-meta">' + escapeHtml([item.court, item.docket_number ? 'No. ' + item.docket_number : ''].filter(Boolean).join(' · ')) + '</div>' +
         '</div>' +
         '<div class="case-status-row">' +
-          '<span class="status-badge ' + statusClass(status) + '">' + escapeHtml(badge) + '</span>' +
+          (badge ? '<span class="status-badge ' + escapeAttr(item.status) + '">' + escapeHtml(badge) + '</span>' : '') +
           postureTag +
           '<button type="button" class="case-toggle" aria-expanded="false" aria-controls="' + escapeAttr(panelId) + '" data-case-name="' + escapeAttr(caseName) + '" aria-label="Show case activity for ' + escapeAttr(caseName) + '">' +
             '<span>Details</span>' +
@@ -862,12 +855,6 @@ document.addEventListener('DOMContentLoaded', async function () {
     if (current === 'case_resolved' || next === 'case_resolved') return 'case_resolved';
     if (current === 'significant_ruling' || next === 'significant_ruling') return 'significant_ruling';
     return current || next || '';
-  }
-
-  function statusClass(status) {
-    if (status === 'resolved') return 'resolved';
-    if (status === 'stayed') return 'stayed';
-    return 'active';
   }
 
   function renderPostureTag(posture) {
