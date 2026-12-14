@@ -19,11 +19,6 @@
   max-width: 18ch;
 }
 .blog-hero .lead { margin-top: 28px; max-width: 60ch; }
-.research-index-hero .lead {
-  margin-top: 0;
-  font-size: 20px;
-  line-height: 1.6;
-}
 .blog-hero .meta-row {
   display: flex;
   gap: 24px;
@@ -313,96 +308,182 @@ a.cat-tag:hover {
   margin: 2.4em 0;
 }
 
-/* Footnote reference (superscript) */
-.post-body sup, .post-body .fn-ref-wrap { line-height: 0; }
-a.fn-ref {
-  font-family: var(--serif);
-  font-size: 10px;
-  letter-spacing: 0;
-  vertical-align: super;
-  line-height: 0;
-  margin-left: 1px;
-  color: var(--ink-faint);
-  padding: 1px 4px;
-  border: 1px solid var(--rule-strong);
-  transition: color 180ms ease, border-color 180ms ease, background 180ms ease;
+/* The research index opens directly on the manuscript. */
+html:has(.research-index) { scroll-behavior: auto; }
+html:has(.research-index) .nav { background: var(--bg); }
+@media (min-width: 761px) and (max-width: 1040px) {
+  html:has(.research-index) { scroll-padding-top: 144px; }
 }
-a.fn-ref:hover, a.fn-ref:focus {
-  color: var(--ink);
-  border-color: var(--ink-dim);
-  background: var(--glass-bg);
+.research-index {
+  max-width: 840px;
+  padding-block: clamp(24px, 3.5vw, 40px) 48px;
 }
-a.fn-ref:target,
-li.fn-item:target {
-  background: rgba(178, 34, 34, 0.12);
-  border-color: rgba(178, 34, 34, 0.4);
-}
-
-/* Footnotes block */
-.footnotes {
-  margin-top: 96px;
-  padding-top: 36px;
+.paper + .paper {
+  margin-top: 24px;
+  padding-top: 30px;
   border-top: 1px solid var(--rule-strong);
 }
-.footnotes h2 {
-  font-family: var(--serif);
-  font-size: 18px;
-  letter-spacing: 0;
-  text-transform: none;
-  color: var(--ink-faint);
-  margin: 0 0 28px;
-  font-weight: 500;
+.paper h1 {
+  font-size: clamp(22px, 3.3vw, 27px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.paper .authors {
+  margin: 9px 0 0;
+  color: var(--ink-dim);
+  line-height: 1.4;
+}
+.paper .authors span { white-space: nowrap; }
+.abstract { margin-top: 18px; }
+.abstract h2, .footnotes h2 {
+  font-size: 19px;
+  line-height: 1.2;
+}
+.abstract p {
+  margin: 6px 0 0;
+  line-height: 1.5;
+  color: #c6c3ba;
+  text-wrap: pretty;
+}
+.reader {
+  margin-top: 14px;
+  border-top: 1px solid var(--rule);
+  padding-top: 3px;
+}
+.reader summary, .reader .download, .reader .back-to-top {
+  display: block;
+  width: fit-content;
+  padding-block: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: .24em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--rule-strong);
+}
+.reader .download { float: right; color: var(--ink-dim); }
+.reader summary { list-style: none; }
+.reader summary::-webkit-details-marker { display: none; }
+.reader details:not([open]) summary span:last-child,
+.reader details[open] summary span:first-child { display: none; }
+.reader :is(summary, a):hover {
+  text-decoration-color: currentColor;
+  color: var(--ink);
+}
+.reader :focus-visible {
+  outline: 1px solid var(--ink);
+  outline-offset: 4px;
+}
+.reader .post-body {
+  clear: both;
+  font-size: inherit;
+  line-height: 1.55;
+}
+.reader .post-body p { margin-bottom: 1em; }
+.reader h2 { text-wrap: balance; }
+.reader .post-body h2 {
+  margin: 1.55em 0 .55em;
+  font-size: clamp(19px, 2.6vw, 22px);
+}
+.reader .post-body h2:first-child { margin-top: .8em; }
+
+/* Keep references on the text line and link each footnote number back. */
+.post-body sup {
+  font-size: .78em;
+  line-height: 0;
+  vertical-align: super;
+}
+.fn-ref, .footnotes .back {
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+.fn-ref { padding: .3em .15em; }
+.fn-ref:target, .footnotes li:target {
+  background-color: rgba(201, 168, 76, .14);
+  color: var(--ink);
+}
+.footnotes {
+  margin-block: 32px 18px;
+  padding-top: 22px;
+  font-size: 15px;
+  border-top: 1px solid var(--rule-strong);
 }
 .footnotes ol {
   list-style: none;
-  counter-reset: fn;
-  margin: 0;
   padding: 0;
-  font-family: var(--serif);
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--ink-dim);
+  margin: 18px 0 0;
+  color: #c6c3ba;
 }
-.footnotes li.fn-item {
-  counter-increment: fn;
+.footnotes li {
   position: relative;
-  padding: 12px 0 12px 44px;
-  border-bottom: 1px solid var(--rule);
+  padding: 6px 0 6px 2.25em;
+  overflow-wrap: anywhere;
 }
-.footnotes li.fn-item:last-child { border-bottom: 0; }
-.footnotes li.fn-item::before {
-  content: counter(fn);
-  position: absolute;
-  left: 0;
-  top: 12px;
-  font-family: var(--serif);
-  font-size: 13px;
-  letter-spacing: 0;
-  color: var(--ink-faint);
-  width: 32px;
-}
-.footnotes li a {
-  color: var(--ink);
-  border-bottom: 1px solid var(--rule-strong);
-}
-.footnotes li a:hover { border-bottom-color: var(--ink); }
-.footnotes .src {
-  font-family: var(--serif);
-  font-size: 13px;
-  letter-spacing: 0;
-  text-transform: none;
-  color: var(--ink-faint);
-  margin-right: 10px;
+.footnotes a {
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-underline-offset: .16em;
 }
 .footnotes .back {
-  font-family: var(--serif);
-  font-size: 13px;
-  color: var(--ink-faint);
-  margin-left: 8px;
-  border-bottom: 0;
-  letter-spacing: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding-block: 6px;
+  width: 1.7em;
 }
-.footnotes .back:hover { color: var(--ink); border-bottom: 0; }
+
+/* Keep the callout outside the text flow and point it at the citation. */
+#fn-preview {
+  --surface: #1a1d22;
+  --edge: #48494a;
+  position: fixed;
+  z-index: 49;
+  width: max-content;
+  max-width: min(23rem, calc(100% - 24px));
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.42;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, .35);
+}
+#fn-preview .excerpt {
+  display: flex;
+  gap: 10px;
+  max-height: inherit;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+  padding: 11px 14px;
+  background: var(--surface);
+  border: 1px solid var(--edge);
+}
+#fn-preview .number { flex: none; color: var(--gold); }
+#fn-preview::after {
+  content: "";
+  position: absolute;
+  left: clamp(12px, var(--pointer), 100% - 12px);
+  bottom: 0;
+  width: 10px;
+  height: 10px;
+  background: var(--surface);
+  border-right: 1px solid var(--edge);
+  border-bottom: 1px solid var(--edge);
+  transform: translate(-50%, 50%) rotate(45deg);
+}
+#fn-preview.below::after {
+  top: 0;
+  bottom: auto;
+  transform: translate(-50%, -50%) rotate(225deg);
+}
+
+@media print {
+  #fn-preview, .nav, .reader summary, .reader .download, .reader .back-to-top, footer { display: none; }
+  .paper h1, .paper h2 { break-after: avoid; }
+  .footnotes li { break-inside: avoid; }
+  .research-index { padding: 0; max-width: none; }
+  .paper, .paper * { color: black !important; }
+}
 
 /* More-in-category row (post page) */
 .more-in {
@@ -490,41 +571,6 @@ li.fn-item:target {
   letter-spacing: 0;
   text-transform: none;
   color: var(--ink-faint);
-}
-/* Working project preview on the research landing page */
-.working-projects {
-  padding-top: 28px;
-  padding-bottom: 112px;
-}
-.working-project {
-  border-bottom: 1px solid var(--rule);
-  padding: 18px 0 42px;
-  max-width: 880px;
-}
-.working-project .project-kicker {
-  font-family: var(--serif);
-  font-size: 14px;
-  letter-spacing: 0;
-  text-transform: none;
-  color: var(--ink-faint);
-  margin-bottom: 18px;
-}
-.working-project h2 {
-  font-family: var(--serif);
-  font-size: clamp(24px, 2.5vw, 34px);
-  line-height: 1.12;
-  letter-spacing: -0.01em;
-  color: var(--ink);
-  max-width: 25ch;
-  margin: 0;
-}
-.working-project p {
-  margin: 26px 0 0;
-  max-width: 68ch;
-  color: var(--ink-dim);
-  font-family: var(--serif);
-  font-size: 18px;
-  line-height: 1.55;
 }
 
 /* Category description (on category page) */
