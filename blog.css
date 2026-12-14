@@ -347,28 +347,38 @@ html:has(.research-index) .nav { background: var(--bg); }
   text-wrap: pretty;
 }
 .reader {
+  display: flow-root;
   margin-top: 14px;
   border-top: 1px solid var(--rule);
   padding-top: 3px;
 }
-.reader summary, .reader .download, .reader .back-to-top {
+.reader summary, .reader .back-to-top {
   display: block;
   width: fit-content;
   padding-block: 10px;
   cursor: pointer;
   font-size: 1rem;
   line-height: 1.5;
-  text-decoration: underline;
-  text-underline-offset: .24em;
-  text-decoration-thickness: 1px;
-  text-decoration-color: var(--rule-strong);
 }
-.reader .download { float: right; color: var(--ink-dim); }
+.reader .download {
+  float: right;
+  max-width: calc(100% - 8rem);
+}
+.download summary { margin-left: auto; }
+.download-formats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  column-gap: 20px;
+  font-size: 15px;
+  color: var(--ink-dim);
+}
+.download-formats a { padding-block: 10px; }
 .reader summary { list-style: none; }
 .reader summary::-webkit-details-marker { display: none; }
-.reader details:not([open]) summary span:last-child,
-.reader details[open] summary span:first-child { display: none; }
-.reader :is(summary, a):hover {
+.full-article:not([open]) > summary span:last-child,
+.full-article[open] > summary span:first-child { display: none; }
+.reader a:not(.hover-lift):hover {
   text-decoration-color: currentColor;
   color: var(--ink);
 }

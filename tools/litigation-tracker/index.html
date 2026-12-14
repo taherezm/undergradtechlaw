@@ -29,7 +29,7 @@
 <meta name="twitter:description" content="An AI and IP litigation tracker following federal cases about model training, generated output, software patents, trade secrets, platform disputes, and docket activity through an automated pipeline scheduled to run daily.">
 <meta name="twitter:image" content="https://www.undergradtechlaw.org/assets/site-image.png">
 <meta name="twitter:image:alt" content="Red slash mark for Undergraduate Technology Law at IU">
-<link rel="stylesheet" href="../../site-chrome.css">
+<link rel="stylesheet" href="../../site-chrome.css?v=hover-lift">
 <style>
   :root {
     --gold: #c9a84c;
@@ -139,11 +139,33 @@
   .tracker-layout {
     display: block;
   }
-  .case-index { padding: 0 0 120px; }
+  .case-index { padding: 0; }
 
   .case-index .eyebrow { display: block; margin-bottom: 20px; }
 
   .case-list { border-top: 1px solid var(--rule); }
+  .case-controls:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 20px;
+    margin-top: 10px;
+  }
+  .case-controls button {
+    background: none;
+    border: 0;
+    padding: 10px 0;
+    min-height: 44px;
+    font-size: 15px;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .case-controls button:focus-visible {
+    outline: 1px solid var(--ink);
+    outline-offset: 3px;
+  }
+  .case-count { margin-left: auto; font-size: 13px; color: var(--ink-dim); }
+  #case-index-title, .case-card { scroll-margin-top: 32px; }
   .activity-badge {
     display: inline-block;
     font-size: 13px;
@@ -422,7 +444,6 @@
       overflow-wrap: break-word;
     }
     .tracker-section { padding-top: 28px; }
-    .case-index { padding-bottom: 80px; }
     .case-top {
       grid-template-columns: 1fr;
       gap: 10px;
@@ -489,8 +510,13 @@
   <section class="tracker-section" data-screen-label="Tracker">
     <div class="wrap tracker-layout">
       <section class="case-index" aria-labelledby="case-index-title">
-        <span class="eyebrow" id="case-index-title">Case Index</span>
+        <span class="eyebrow" id="case-index-title" tabindex="-1">Case Index</span>
         <div class="case-list" id="case-list"></div>
+        <div class="case-controls" id="case-controls" hidden>
+          <button class="hover-lift" type="button" id="case-more" aria-controls="case-list" hidden><span>View more</span></button>
+          <button class="hover-lift" type="button" id="case-less" aria-controls="case-list" hidden><span>View less</span></button>
+          <span class="case-count" id="case-count" role="status" aria-atomic="true"></span>
+        </div>
       </section>
     </div>
   </section>
@@ -517,6 +543,7 @@
 <script src="./docket-text.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', async function () {
+  var CASE_BATCH_SIZE = 25;
   var state = {
     cases: [],
     lastCheck: 0,
@@ -529,8 +556,33 @@ document.addEventListener('DOMContentLoaded', async function () {
     courts: document.getElementById('stat-courts'),
     updated: document.getElementById('stat-updated'),
     rulings: document.getElementById('stat-rulings'),
-    caseList: document.getElementById('case-list')
+    indexTitle: document.getElementById('case-index-title'),
+    caseList: document.getElementById('case-list'),
+    controls: document.getElementById('case-controls'),
+    more: document.getElementById('case-more'),
+    less: document.getElementById('case-less'),
+    count: document.getElementById('case-count')
   };
+
+  els.more.addEventListener('click', function () {
+    var start = els.caseList.childElementCount;
+    appendCases(start + CASE_BATCH_SIZE);
+    var first = els.caseList.children[start];
+    var title = first.querySelector('.case-title');
+    title.tabIndex = -1;
+    title.focus({preventScroll: true});
+    first.scrollIntoView({block: 'nearest', behavior: 'instant'});
+  });
+
+  els.less.addEventListener('click', function () {
+    while (els.caseList.childElementCount > CASE_BATCH_SIZE) {
+      els.caseList.lastElementChild.remove();
+    }
+    if (!els.caseList.querySelector('.is-expanded')) state.expandedId = null;
+    updateCaseControls();
+    els.indexTitle.focus({preventScroll: true});
+    els.indexTitle.scrollIntoView({block: 'start', behavior: 'instant'});
+  });
 
   var reader = document.getElementById('source-reader');
   var records = document.getElementById('source-records');
@@ -550,6 +602,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       if (!response.ok) throw new Error('cases.json ' + response.status);
       var cases = await response.json();
       if (!Array.isArray(cases) || !cases.length) throw new Error('Empty tracker response');
+      cases.sort(sortCases);
       state.lastCheck = Date.now();
       if (JSON.stringify(cases) === JSON.stringify(state.cases)) return;
       var current = els.caseList.querySelector('.is-expanded');
@@ -592,13 +645,33 @@ document.addEventListener('DOMContentLoaded', async function () {
   }
 
   function renderCases() {
-    var cases = state.cases.slice().sort(sortCases);
-    if (!cases.length) {
+    if (!state.cases.length) {
       els.caseList.innerHTML = '<div class="empty-state">No cases are currently available.</div>';
+      els.controls.hidden = true;
       return;
     }
-    els.caseList.innerHTML = cases.map(renderCaseCard).join('');
-    els.caseList.querySelectorAll('.case-card').forEach(function (card, index) {
+    // Preserve the current batch and any open case if a refresh reorders the index.
+    var openIndex = state.cases.findIndex(function (item) { return item.id === state.expandedId; });
+    if (openIndex === -1) state.expandedId = null;
+    var needed = Math.max(CASE_BATCH_SIZE, els.caseList.childElementCount, openIndex + 1);
+    els.caseList.replaceChildren();
+    appendCases(Math.ceil(needed / CASE_BATCH_SIZE) * CASE_BATCH_SIZE);
+  }
+
+  function updateCaseControls() {
+    var visible = els.caseList.childElementCount;
+    var total = state.cases.length;
+    els.controls.hidden = total <= CASE_BATCH_SIZE;
+    els.more.hidden = visible >= total;
+    els.less.hidden = visible <= CASE_BATCH_SIZE;
+    els.count.textContent = visible + ' of ' + total + ' cases';
+  }
+
+  function appendCases(limit) {
+    var cases = state.cases.slice(els.caseList.childElementCount, limit);
+    var batch = document.createElement('template');
+    batch.innerHTML = cases.map(renderCaseCard).join('');
+    batch.content.querySelectorAll('.case-card').forEach(function (card, index) {
       var id = card.getAttribute('data-case-id');
       setCaseOpen(card, state.expandedId === id);
       card.addEventListener('click', function (event) {
@@ -612,6 +685,8 @@ document.addEventListener('DOMContentLoaded', async function () {
         toggleCase(id);
       });
     });
+    els.caseList.appendChild(batch.content);
+    updateCaseControls();
   }
 
   function renderCaseCard(record) {

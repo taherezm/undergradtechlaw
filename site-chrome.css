@@ -53,6 +53,16 @@ body {
 
 a { color: inherit; text-decoration: none; }
 
+/* Move only the label so the clickable area stays put. */
+.hover-lift { text-decoration: none; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hover-lift > span {
+    display: inline-block;
+    transition: transform 180ms ease;
+  }
+  .hover-lift:hover > span { transform: translateY(-2px); }
+}
+
 .visually-hidden {
   position: absolute !important;
   width: 1px !important;

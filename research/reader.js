@@ -85,10 +85,22 @@
     if (active) place();
   }, { passive: true });
 
+  document.querySelectorAll(".reader .download").forEach(download => {
+    download.addEventListener("toggle", () => {
+      if (download.open) download.scrollIntoView({ block: "nearest" });
+    });
+    download.addEventListener("keydown", event => {
+      if (event.key === "Escape" && download.open) {
+        download.open = false;
+        download.querySelector("summary").focus();
+      }
+    });
+  });
+
   // Reveal the right article when a saved link points to a section or note.
   function revealTarget() {
     const target = document.getElementById(location.hash.slice(1));
-    const article = target?.closest(".reader details");
+    const article = target?.closest(".reader .full-article");
     if (article && !article.open) {
       article.open = true;
       target.scrollIntoView();
@@ -97,7 +109,7 @@
   revealTarget();
   window.addEventListener("hashchange", revealTarget);
 
-  document.querySelectorAll(".reader details").forEach(article => {
+  document.querySelectorAll(".reader .full-article").forEach(article => {
     const toggle = article.querySelector("summary");
     article.addEventListener("toggle", () => {
       if (article.open && toggle.getBoundingClientRect().top > window.innerHeight / 2) {
