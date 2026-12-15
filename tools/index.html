@@ -32,16 +32,10 @@
 <link rel="stylesheet" href="../site-chrome.css?v=hover-lift">
 <style>
   .tools-hero {
-    padding-top: 140px;
-    padding-bottom: 68px;
-  }
-
-  .tools-hero h1 {
-    max-width: 12ch;
+    padding-block: 68px;
   }
 
   .tools-intro {
-    margin-top: 34px;
     max-width: 760px;
     color: var(--ink-dim);
     font-size: 18px;
@@ -170,8 +164,7 @@
 
   @media (max-width: 760px) {
     .tools-hero {
-      padding-top: 96px;
-      padding-bottom: 48px;
+      padding-block: 48px;
     }
 
     .tools-list-section {
@@ -219,9 +212,9 @@
 </header>
 
 <main>
+  <h1 class="visually-hidden">Tools</h1>
   <section class="tools-hero" data-screen-label="Tools Hero">
     <div class="wrap">
-      <h1>Tools</h1>
       <div class="tools-intro">
         <p>Data-backed legal research tools for monitoring activity, normalizing source material, and publishing structured interfaces for AI, software, platform, intellectual property, and digital-rights disputes and interpretation. Open-source and available to the public for review.</p>
       </div>
