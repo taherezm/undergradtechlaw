@@ -747,10 +747,15 @@ document.addEventListener('DOMContentLoaded', async function () {
       var key = String(entry.entry_number || '');
       // Large record IDs are provider keys, not court-issued filing numbers.
       var number = !entry.unnumbered && /^\d{1,5}$/.test(key) ? 'Entry ' + key : '';
-      var heading = [formatDate(entry.date), number].filter(Boolean).join(' · ');
+      var heading = escapeHtml([formatDate(entry.date), number].filter(Boolean).join(' · '));
+      // A blank docket description may be supported by a transferred copy or the filed order.
+      if (entry.source_label && /^https:\/\/(?:www\.courtlistener\.com\/docket\/\d+\/|storage\.courtlistener\.com\/recap\/)/.test(entry.source_url)) {
+        heading += ' · <a href="' + escapeAttr(entry.source_url) + '" target="_blank" rel="noopener noreferrer">' +
+          escapeHtml(entry.source_label) + '</a>';
+      }
       var list = refs.has(key) ? cited : other;
       list.push('<div class="activity-day" data-ref="' + escapeAttr(key) + '">' +
-        '<div class="activity-date">' + escapeHtml(heading) + '</div>' +
+        '<div class="activity-date">' + heading + '</div>' +
         '<p class="activity-note">' + escapeHtml(entry.raw_text) + '</p></div>');
     });
     document.getElementById('source-case').textContent = DocketText.caption(item.name) + ' · CourtListener';

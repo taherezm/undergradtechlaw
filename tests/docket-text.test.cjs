@@ -14,6 +14,7 @@ test('Clerk markup, staff initials and system timestamps stay out of the reading
 });
 
 test('Captions and acronyms keep normal capitalization', () => {
+  assert.equal(text.caption('ABG EPE IP LLC v. Anthropic PBC'), 'ABG EPE IP LLC v. Anthropic PBC');
   assert.equal(text.caption('WYOMING TECHNOLOGY LICENSING, LLC v. BMW OF NORTH AMERICA, LLC'),
     'Wyoming Technology Licensing, LLC v. BMW of North America, LLC');
   assert.equal(text.caption('wikiHow, Inc. v. OpenAI , Inc.'), 'wikiHow, Inc. v. OpenAI, Inc.');
