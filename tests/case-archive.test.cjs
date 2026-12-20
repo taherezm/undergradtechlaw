@@ -45,14 +45,34 @@ test('the archive reads the published index, preserves open rulings and scopes s
   assert.equal(JSON.stringify(cases), before);
 });
 
+test('Settled appears with the first confirmed settlement and disappears if the evidence is removed', async () => {
+  const open = suit(entry(1, 'COMPLAINT'));
+  const agreed = suit(...open.docket_entries, entry(2, 'Notice of settlement of the entire case.'));
+  const { elements: ui, refresh } = await render([open], '#archive');
+  assert.equal(ui['filter-settled'].hidden, true);
+  assert.equal(ui['filter-resolved'].hidden, false);
+  assert.equal(ui['filter-rulings'].hidden, false);
+  ui['filter-rulings'].click();
+  await refresh([agreed]);
+  assert.equal(ui['filter-settled'].hidden, false);
+  assert.equal(ui['settled-count'].hidden, false);
+  assert.equal(ui['settled-count'].textContent, 1);
+  assert.equal(ui['filter-rulings']['aria-pressed'], 'true');
+  await refresh([open]);
+  assert.equal(ui['filter-settled'].hidden, true);
+});
+
 test('an open archive picks up new settlement evidence automatically and keeps its selected filter', async () => {
   const open = suit(entry(1, 'COMPLAINT'), entry(2, 'NOTICE OF SETTLEMENT CONFERENCE.'));
   const { elements: ui, refresh } = await render([open], '#archive/settled');
+  assert.equal(ui['filter-settled'].hidden, false);
+  assert.equal(ui['settled-count'].hidden, true);
   assert.equal(ui['settled-count'].textContent, 0);
   assert.match(ui['archive-list'].innerHTML, /No confirmed settlements/);
   const agreed = suit(...open.docket_entries, entry(3, 'Joint notice. The parties have settled all claims in this action.'));
   await refresh([agreed]);
   assert.equal(ui['filter-settled']['aria-pressed'], 'true');
+  assert.equal(ui['settled-count'].hidden, false);
   assert.equal(ui['settled-count'].textContent, 1);
   assert.equal(ui['resolved-count'].textContent, 0);
   assert.equal(ui['stat-active'].textContent, 1);
@@ -69,6 +89,8 @@ test('an open archive picks up new settlement evidence automatically and keeps i
   assert.equal(ui['resolved-count'].textContent, 0);
   assert.equal(ui['settled-count'].textContent, 0);
   assert.match(ui['archive-list'].innerHTML, /No confirmed settlements/);
+  ui['filter-resolved'].click();
+  assert.equal(ui['filter-settled'].hidden, true);
 });
 
 test('only explicit whole-case settlement evidence qualifies, never a summary or closure alone', () => {

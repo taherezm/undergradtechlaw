@@ -136,52 +136,31 @@
     gap: 12px;
     border-bottom: 1px solid var(--rule-strong);
   }
-  .tracker-tabs { display: flex; gap: 30px; }
+  .tracker-tabs, .archive-filters { display: flex; gap: 24px; }
   .tracker-tabs button, .archive-filters button {
     background: transparent;
     color: var(--ink-dim);
     cursor: pointer;
     min-height: 44px;
-    transition: color 180ms ease, border-color 180ms ease, background 180ms ease;
-  }
-  .tracker-tabs button {
     border: 0;
-    border-bottom: 2px solid transparent;
-    margin-bottom: -1px;
-    padding: 12px 0;
-    font-size: 19px;
+    border-bottom: 1px solid transparent;
+    padding: 8px 0;
     white-space: nowrap;
+    transition: color 180ms ease, border-color 180ms ease;
   }
+  .tracker-tabs button { margin-bottom: -1px; font-size: 16px; }
   .tracker-tabs button:hover, .archive-filters button:hover { color: var(--ink); }
-  .tracker-tabs [aria-selected="true"] { color: var(--ink); border-bottom-color: var(--gold); }
+  .tracker-tabs [aria-selected="true"], .archive-filters [aria-pressed="true"] {
+    color: var(--ink);
+    border-bottom-color: #fff;
+  }
   .tracker-tabs button:focus-visible, .archive-filters button:focus-visible {
-    outline: 1px solid var(--gold);
+    outline: 1px solid #fff;
     outline-offset: 3px;
   }
-  .archive-filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 24px 0 0;
-  }
-  .archive-filters button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    border: 1px solid var(--rule-strong);
-    padding: 8px 16px;
-    font-size: 15px;
-    line-height: 1.2;
-  }
-  .archive-filters button:hover { background: var(--glass-bg-hover); }
-  .archive-filters [aria-pressed="true"] {
-    color: var(--ink);
-    background: rgba(201, 168, 76, .08);
-    border-color: var(--gold);
-  }
-  .archive-filters span { color: var(--ink-dim); font-size: 13px; font-variant-numeric: tabular-nums; }
-  .archive-filters [aria-pressed="true"] span { color: var(--gold); }
+  .archive-filters { flex-wrap: wrap; row-gap: 0; padding-top: 8px; }
+  .archive-filters button { font-size: 14px; }
+  .archive-filters span { margin-left: 4px; color: var(--ink-dim); font-size: 13px; font-variant-numeric: tabular-nums; }
   .archive-note { color: var(--ink-dim); font-size: 14px; margin: 12px 0 20px; }
   .archive-card {
     display: grid;
@@ -502,11 +481,9 @@
       overflow-wrap: break-word;
     }
     .stat-strip { gap: 8px 20px; }
-    .tracker-tabs { gap: 20px; }
-    .tracker-tabs button { font-size: 17px; }
+    .tracker-tabs, .archive-filters { column-gap: 18px; }
+    .tracker-tabs button { font-size: 15px; }
     .source-callout { gap: 8px; }
-    .archive-filters { flex-wrap: nowrap; gap: 6px; padding-top: 18px; }
-    .archive-filters button { flex: 1 1 auto; gap: 6px; padding: 8px; font-size: 14px; }
     .archive-note { margin-bottom: 16px; }
     .archive-card { display: block; }
     .archive-card .case-status-row { flex-wrap: wrap; }
@@ -534,10 +511,11 @@
     }
   }
   @media (max-width: 380px) {
-    .tracker-tabs { gap: 14px; }
-    .tracker-tabs button { font-size: 16px; }
+    .tracker-tabs, .archive-filters { column-gap: 14px; }
+    .tracker-tabs button { font-size: 14px; }
     .source-callout { font-size: 12px; gap: 6px; }
-    .archive-filters button { padding: 6px; font-size: 13px; }
+    .archive-filters button { font-size: 13px; }
+    .archive-filters span { margin-left: 2px; }
   }
 </style>
 </head>
@@ -612,7 +590,7 @@
       <div class="case-index" role="tabpanel" id="archive-panel" aria-labelledby="archive-title" hidden>
         <div class="archive-filters" role="group" aria-label="Filter case archive">
           <button type="button" id="filter-resolved" aria-pressed="true" aria-controls="archive-list">Resolved <span id="resolved-count">—</span></button>
-          <button type="button" id="filter-settled" aria-pressed="false" aria-controls="archive-list">Settled <span id="settled-count">—</span></button>
+          <button type="button" id="filter-settled" aria-pressed="false" aria-controls="archive-list" hidden>Settled <span id="settled-count" hidden></span></button>
           <button type="button" id="filter-rulings" aria-pressed="false" aria-controls="archive-list">Significant Rulings <span id="rulings-count">—</span></button>
         </div>
         <p class="archive-note" id="archive-note" role="status" aria-atomic="true">Loading the archive…</p>
@@ -718,9 +696,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       archive.expandedId = null;
       if (state.archive) archive.cards.replaceChildren();
     }
-    for (const name of Object.keys(filters)) {
-      document.getElementById('filter-' + name).setAttribute('aria-pressed', String(name === filter));
-    }
+    updateArchiveFilters();
     if (list === archive && state.archive && archive.rows !== state.archive[filter]) renderArchive();
   }
 
@@ -757,9 +733,17 @@ document.addEventListener('DOMContentLoaded', async function () {
     renderCases(archive, state.archive[filter], filters[filter][1]);
   }
 
-  function updateArchiveCounts() {
+  function updateArchiveFilters() {
     for (const name of Object.keys(filters)) {
-      document.getElementById(name + '-count').textContent = state.archive[name].length;
+      const button = document.getElementById('filter-' + name);
+      const count = document.getElementById(name + '-count');
+      const selected = name === state.filter;
+      const emptySettled = name === 'settled' && (!state.archive || !state.archive.settled.length);
+      // Preserve direct links to the Settled view, even before its first result.
+      button.hidden = emptySettled && !selected;
+      button.setAttribute('aria-pressed', String(selected));
+      count.hidden = emptySettled;
+      if (state.archive) count.textContent = state.archive[name].length;
     }
   }
 
@@ -792,7 +776,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       state.cases = cases;
       state.archive = groups;
       renderStats(superseded);
-      updateArchiveCounts();
+      updateArchiveFilters();
       renderCases(index, cases);
       if (visibleList === archive) renderArchive();
       var card = visibleList.cards.querySelector('.is-expanded');
