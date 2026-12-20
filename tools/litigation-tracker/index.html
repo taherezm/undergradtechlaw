@@ -539,7 +539,7 @@
       <h1>Litigation Tracker</h1>
       <p class="lead">This index follows U.S. federal cases involving artificial intelligence, software and intellectual property. Case briefs draw on docket descriptions from CourtListener’s RECAP archive.</p>
       <details class="tracker-read-more">
-        <summary><span>How the tracker works</span></summary>
+        <summary class="hover-lift"><span>How the tracker works</span></summary>
         <div class="tracker-more-copy">
           <p>GitHub Actions runs a daily Python script that queries the CourtListener API for new cases. The script groups results by docket ID and screens case metadata and filing excerpts for a link between the technology and the claims. A routine notice requiring lawyers to disclose AI use is insufficient on its own.</p>
           <p>Twice a day, the tracker checks the RECAP index for recent activity. It gives priority to dockets with new filings and rotates through the rest in order of their last check. To catch late additions, each query starts two days before the last check for that docket. The script removes duplicates by entry number.</p>
