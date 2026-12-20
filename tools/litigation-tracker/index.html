@@ -38,7 +38,7 @@
 
   button, input { font: inherit; }
 
-  .tracker-hero { padding-top: 112px; padding-bottom: 40px; }
+  .tracker-hero { padding-top: 112px; padding-bottom: 20px; }
   .tracker-hero .eyebrow { display: block; margin-bottom: 24px; }
   .tracker-hero .lead { margin: 24px 0 0; }
   .tracker-read-more {
@@ -100,7 +100,6 @@
     display: inline-flex;
     align-items: center;
     gap: 14px;
-    margin-top: 18px;
     color: var(--ink-dim);
     font-size: 13px;
     line-height: 1.45;
@@ -129,21 +128,80 @@
     display: block;
     fill: currentColor;
   }
-  @media (max-width: 640px) {
-    .source-callout {
-      align-items: flex-start;
-    }
+  .tracker-section { padding-top: 0; border-top: 0; }
+  .tracker-switch {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--rule-strong);
   }
-
-  .tracker-section { padding-top: 36px; }
-  .tracker-layout {
-    display: block;
+  .tracker-tabs { display: flex; gap: 30px; }
+  .tracker-tabs button, .archive-filters button {
+    background: transparent;
+    color: var(--ink-dim);
+    cursor: pointer;
+    min-height: 44px;
+    transition: color 180ms ease, border-color 180ms ease, background 180ms ease;
   }
-  .case-index { padding: 0; }
+  .tracker-tabs button {
+    border: 0;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    padding: 12px 0;
+    font-size: 19px;
+    white-space: nowrap;
+  }
+  .tracker-tabs button:hover, .archive-filters button:hover { color: var(--ink); }
+  .tracker-tabs [aria-selected="true"] { color: var(--ink); border-bottom-color: var(--gold); }
+  .tracker-tabs button:focus-visible, .archive-filters button:focus-visible {
+    outline: 1px solid var(--gold);
+    outline-offset: 3px;
+  }
+  .archive-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 24px 0 0;
+  }
+  .archive-filters button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: 1px solid var(--rule-strong);
+    padding: 8px 16px;
+    font-size: 15px;
+    line-height: 1.2;
+  }
+  .archive-filters button:hover { background: var(--glass-bg-hover); }
+  .archive-filters [aria-pressed="true"] {
+    color: var(--ink);
+    background: rgba(201, 168, 76, .08);
+    border-color: var(--gold);
+  }
+  .archive-filters span { color: var(--ink-dim); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .archive-filters [aria-pressed="true"] span { color: var(--gold); }
+  .archive-note { color: var(--ink-dim); font-size: 14px; margin: 12px 0 20px; }
+  .archive-card {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    column-gap: 26px;
+  }
+  .archive-stamp { grid-column: 1; grid-row: 1 / 3; font-size: 15px; }
+  .archive-stamp span { display: block; margin-top: 6px; font-size: 13px; color: var(--gold); }
+  .archive-card .case-top, .archive-card .case-summary { grid-column: 2; }
+  .archive-card .case-meta, .archive-card .external-link { color: var(--ink-dim); }
+  .archive-card .case-status-row { flex-wrap: nowrap; }
+  .archive-card .case-status-row > * { min-height: 30px; white-space: nowrap; }
+  .archive-card .case-title { overflow-wrap: anywhere; }
+  .archive-card .case-expanded-panel { grid-column: 1 / -1; }
+  .archive-card .case-summary { display: block; overflow-wrap: anywhere; font-size: 14px; }
+  #archive-list { border-top: 1px solid var(--rule); }
+  #archive-list .empty-state { border: 0; padding: 28px 0; font-size: 15px; }
 
   .case-index .eyebrow { display: block; margin-bottom: 20px; }
 
-  .case-list { border-top: 1px solid var(--rule); }
   .case-controls:not([hidden]) {
     display: flex;
     flex-wrap: wrap;
@@ -165,7 +223,7 @@
     outline-offset: 3px;
   }
   .case-count { margin-left: auto; font-size: 13px; color: var(--ink-dim); }
-  #case-index-title, .case-card { scroll-margin-top: 32px; }
+  .tracker-tabs button, .case-card { scroll-margin-top: 32px; }
   .activity-badge {
     display: inline-block;
     font-size: 13px;
@@ -434,7 +492,7 @@
   @media (max-width: 640px) {
     .tracker-hero {
       padding-top: 84px;
-      padding-bottom: 34px;
+      padding-bottom: 16px;
     }
     .tracker-hero .lead,
     .case-summary,
@@ -443,7 +501,25 @@
       max-width: 100%;
       overflow-wrap: break-word;
     }
-    .tracker-section { padding-top: 28px; }
+    .stat-strip { gap: 8px 20px; }
+    .tracker-tabs { gap: 20px; }
+    .tracker-tabs button { font-size: 17px; }
+    .source-callout { gap: 8px; }
+    .archive-filters { flex-wrap: nowrap; gap: 6px; padding-top: 18px; }
+    .archive-filters button { flex: 1 1 auto; gap: 6px; padding: 8px; font-size: 14px; }
+    .archive-note { margin-bottom: 16px; }
+    .archive-card { display: block; }
+    .archive-card .case-status-row { flex-wrap: wrap; }
+    .archive-card .case-status-row > * { min-height: 36px; padding: 6px 12px; font-size: 14px; }
+    .archive-stamp {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 14px;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+    .archive-stamp span { margin: 0; }
     .case-top {
       grid-template-columns: 1fr;
       gap: 10px;
@@ -456,6 +532,12 @@
     .case-status-row {
       justify-content: flex-start;
     }
+  }
+  @media (max-width: 380px) {
+    .tracker-tabs { gap: 14px; }
+    .tracker-tabs button { font-size: 16px; }
+    .source-callout { font-size: 12px; gap: 6px; }
+    .archive-filters button { padding: 6px; font-size: 13px; }
   }
 </style>
 </head>
@@ -489,6 +571,7 @@
           <p>GitHub Actions runs a daily Python script that queries the CourtListener API for new cases. The script groups results by docket ID and screens case metadata and filing excerpts for a link between the technology and the claims. A routine notice requiring lawyers to disclose AI use is insufficient on its own.</p>
           <p>Twice a day, the tracker checks the RECAP index for recent activity. It gives priority to dockets with new filings and rotates through the rest in order of their last check. To catch late additions, each query starts two days before the last check for that docket. The script removes duplicates by entry number.</p>
           <p>Open Cases includes stayed lawsuits. When both courts confirm a transfer, the latest receiving court's docket determines whether the lawsuit is open. You can still read each docket separately in the index.</p>
+          <p>The Case Archive updates with the index. Resolved shows court records of closure and excludes separate subpoena proceedings. Settled requires an explicit record of a settlement covering the whole lawsuit. A settlement can appear before the court closes a case. Significant Rulings includes decisions in ongoing cases.</p>
           <p>For substantive filings, Claude drafts a one-sentence summary using the new docket description and up to seven earlier entries from the same case. When an order cites a motion, the script looks for the original motion, responses and hearing notices. It checks each supporting quotation against the cited entry before publication. Routine filings and entries that fail validation appear as edited docket excerpts.</p>
           <p>Docket descriptions can record a ruling without explaining the judge’s reasoning. Select “View original entries” under Details to check the source text. Send corrections to <a href="mailto:undergradtechlaw@outlook.com">undergradtechlaw@outlook.com</a>.</p>
         </div>
@@ -499,26 +582,47 @@
         <span>Latest Activity <strong id="stat-updated">&mdash;</strong></span>
         <span><strong id="stat-rulings">&mdash;</strong> Significant Rulings</span>
       </div>
-      <div class="source-callout">
-        <span><strong>Source code</strong></span>
-        <a href="https://github.com/taherezm/litigationtracker" target="_blank" rel="noopener noreferrer" aria-label="View the litigation tracker pipeline on GitHub" title="GitHub">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-        </a>
-      </div>
     </div>
   </section>
 
   <section class="tracker-section" data-screen-label="Tracker">
-    <div class="wrap tracker-layout">
-      <section class="case-index" aria-labelledby="case-index-title">
-        <span class="eyebrow" id="case-index-title" tabindex="-1">Case Index</span>
+    <div class="wrap">
+      <div class="tracker-switch">
+        <div class="tracker-tabs" role="tablist" aria-label="Litigation tracker">
+          <button type="button" role="tab" id="case-index-title" aria-selected="true" aria-controls="case-panel">Case Index</button>
+          <button type="button" role="tab" id="archive-title" aria-selected="false" aria-controls="archive-panel" tabindex="-1">Case Archive</button>
+        </div>
+        <div class="source-callout">
+          <span><strong>Source code</strong></span>
+          <a href="https://github.com/taherezm/litigationtracker" target="_blank" rel="noopener noreferrer" aria-label="View the litigation tracker pipeline on GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="case-index" role="tabpanel" id="case-panel" aria-labelledby="case-index-title">
         <div class="case-list" id="case-list"></div>
         <div class="case-controls" id="case-controls" hidden>
           <button class="hover-lift" type="button" id="case-more" aria-controls="case-list" hidden><span>View more</span></button>
           <button class="hover-lift" type="button" id="case-less" aria-controls="case-list" hidden><span>View less</span></button>
           <span class="case-count" id="case-count" role="status" aria-atomic="true"></span>
         </div>
-      </section>
+      </div>
+
+      <div class="case-index" role="tabpanel" id="archive-panel" aria-labelledby="archive-title" hidden>
+        <div class="archive-filters" role="group" aria-label="Filter case archive">
+          <button type="button" id="filter-resolved" aria-pressed="true" aria-controls="archive-list">Resolved <span id="resolved-count">—</span></button>
+          <button type="button" id="filter-settled" aria-pressed="false" aria-controls="archive-list">Settled <span id="settled-count">—</span></button>
+          <button type="button" id="filter-rulings" aria-pressed="false" aria-controls="archive-list">Significant Rulings <span id="rulings-count">—</span></button>
+        </div>
+        <p class="archive-note" id="archive-note" role="status" aria-atomic="true">Loading the archive…</p>
+        <div class="case-list" id="archive-list"></div>
+        <div class="case-controls" id="archive-controls" hidden>
+          <button class="hover-lift" type="button" id="archive-more" aria-controls="archive-list" hidden><span>View more</span></button>
+          <button class="hover-lift" type="button" id="archive-less" aria-controls="archive-list" hidden><span>View less</span></button>
+          <span class="case-count" id="archive-count" role="status" aria-atomic="true"></span>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -542,6 +646,7 @@
 
 <script src="../../site.js"></script>
 <script src="./docket-text.js"></script>
+<script src="./case-archive.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', async function () {
   var CASE_BATCH_SIZE = 25;
@@ -549,7 +654,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     cases: [],
     lastCheck: 0,
     checking: false,
-    expandedId: null
+    archive: null,
+    filter: 'resolved'
   };
 
   var els = {
@@ -557,39 +663,111 @@ document.addEventListener('DOMContentLoaded', async function () {
     courts: document.getElementById('stat-courts'),
     updated: document.getElementById('stat-updated'),
     rulings: document.getElementById('stat-rulings'),
-    indexTitle: document.getElementById('case-index-title'),
-    caseList: document.getElementById('case-list'),
-    controls: document.getElementById('case-controls'),
-    more: document.getElementById('case-more'),
-    less: document.getElementById('case-less'),
-    count: document.getElementById('case-count')
+    note: document.getElementById('archive-note')
   };
 
-  els.more.addEventListener('click', function () {
-    var start = els.caseList.childElementCount;
-    appendCases(start + CASE_BATCH_SIZE);
-    var first = els.caseList.children[start];
-    var title = first.querySelector('.case-title');
-    title.tabIndex = -1;
-    title.focus({preventScroll: true});
-    first.scrollIntoView({block: 'nearest', behavior: 'instant'});
-  });
+  // Each tab keeps its own page and expanded card when switching views.
+  function createList(prefix, titleId) {
+    const list = {
+      tab: document.getElementById(titleId),
+      panel: document.getElementById(prefix + '-panel'),
+      cards: document.getElementById(prefix + '-list'),
+      controls: document.getElementById(prefix + '-controls'),
+      more: document.getElementById(prefix + '-more'),
+      less: document.getElementById(prefix + '-less'),
+      count: document.getElementById(prefix + '-count'),
+      rows: [], expandedId: null
+    };
+    list.more.addEventListener('click', function () {
+      const start = list.cards.childElementCount;
+      appendCases(list, start + CASE_BATCH_SIZE);
+      const first = list.cards.children[start];
+      const title = first.querySelector('.case-title');
+      title.tabIndex = -1;
+      title.focus({preventScroll: true});
+      first.scrollIntoView({block: 'nearest', behavior: 'instant'});
+    });
+    list.less.addEventListener('click', function () {
+      while (list.cards.childElementCount > CASE_BATCH_SIZE) list.cards.lastElementChild.remove();
+      if (!list.cards.querySelector('.is-expanded')) list.expandedId = null;
+      updateCaseControls(list);
+      list.tab.focus({preventScroll: true});
+      list.tab.scrollIntoView({block: 'start', behavior: 'instant'});
+    });
+    return list;
+  }
 
-  els.less.addEventListener('click', function () {
-    while (els.caseList.childElementCount > CASE_BATCH_SIZE) {
-      els.caseList.lastElementChild.remove();
+  const index = createList('case', 'case-index-title');
+  const archive = createList('archive', 'archive-title');
+  let visibleList = index;
+  const filters = {
+    resolved: ['Judgments, dismissals and other case closures, newest first.', 'No closed lawsuits yet.'],
+    settled: ['The docket must confirm that the parties settled the entire lawsuit.', 'No confirmed settlements yet.'],
+    rulings: ['Court decisions in open and closed cases, newest first.', 'No significant rulings yet.']
+  };
+
+  function showList(list, filter) {
+    visibleList = list;
+    for (const view of [index, archive]) {
+      view.panel.hidden = view !== list;
+      view.tab.tabIndex = view === list ? 0 : -1;
+      view.tab.setAttribute('aria-selected', String(view === list));
     }
-    if (!els.caseList.querySelector('.is-expanded')) state.expandedId = null;
-    updateCaseControls();
-    els.indexTitle.focus({preventScroll: true});
-    els.indexTitle.scrollIntoView({block: 'start', behavior: 'instant'});
-  });
+    if (filter !== state.filter) {
+      state.filter = filter;
+      archive.expandedId = null;
+      if (state.archive) archive.cards.replaceChildren();
+    }
+    for (const name of Object.keys(filters)) {
+      document.getElementById('filter-' + name).setAttribute('aria-pressed', String(name === filter));
+    }
+    if (list === archive && state.archive && archive.rows !== state.archive[filter]) renderArchive();
+  }
+
+  // Use fragments so a reader can share a filter or return with Back.
+  function navigate(list, filter) {
+    if (list === visibleList && filter === state.filter) return;
+    const hash = list === index ? '' : filter === 'resolved' ? '#archive' : '#archive/' + filter;
+    window.history.pushState(null, '', window.location.pathname + window.location.search + hash);
+    showList(list, filter);
+  }
+  function readLocation() {
+    const match = /^#archive(?:\/(resolved|settled|rulings))?$/.exec(window.location.hash);
+    showList(match ? archive : index, match ? (match[1] || 'resolved') : state.filter);
+  }
+  for (const view of [index, archive]) {
+    view.tab.addEventListener('click', () => navigate(view, state.filter));
+    view.tab.addEventListener('keydown', function (event) {
+      if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      const next = event.key === 'Home' ? index : event.key === 'End' ? archive : view === index ? archive : index;
+      navigate(next, state.filter);
+      next.tab.focus();
+    });
+  }
+  for (const name of Object.keys(filters)) {
+    document.getElementById('filter-' + name).addEventListener('click', () => navigate(archive, name));
+  }
+  window.addEventListener('hashchange', readLocation);
+  readLocation();
+
+  function renderArchive() {
+    const filter = state.filter;
+    els.note.textContent = filters[filter][0];
+    renderCases(archive, state.archive[filter], filters[filter][1]);
+  }
+
+  function updateArchiveCounts() {
+    for (const name of Object.keys(filters)) {
+      document.getElementById(name + '-count').textContent = state.archive[name].length;
+    }
+  }
 
   var reader = document.getElementById('source-reader');
   var records = document.getElementById('source-records');
   reader.addEventListener('close', function () {
     records.replaceChildren();
-    var link = els.caseList.querySelector('.is-expanded .source-link');
+    var link = visibleList.cards.querySelector('.is-expanded .source-link');
     if (link) link.focus({preventScroll: true});
   });
 
@@ -606,13 +784,18 @@ document.addEventListener('DOMContentLoaded', async function () {
       cases.sort(sortCases);
       state.lastCheck = Date.now();
       if (JSON.stringify(cases) === JSON.stringify(state.cases)) return;
-      var current = els.caseList.querySelector('.is-expanded');
+      const superseded = supersededDockets(cases);
+      const groups = CaseArchive.build(cases, superseded);
+      var current = visibleList.cards.querySelector('.is-expanded');
       var top = current && current.getBoundingClientRect().top;
       var active = current && current.contains(document.activeElement) ? document.activeElement : null;
       state.cases = cases;
-      renderStats();
-      renderCases();
-      var card = els.caseList.querySelector('.is-expanded');
+      state.archive = groups;
+      renderStats(superseded);
+      updateArchiveCounts();
+      renderCases(index, cases);
+      if (visibleList === archive) renderArchive();
+      var card = visibleList.cards.querySelector('.is-expanded');
       if (card) {
         // The source reader is outside the list so it stays on the same record.
         if (active) {
@@ -622,7 +805,12 @@ document.addEventListener('DOMContentLoaded', async function () {
         if (current && top < innerHeight) window.scrollBy({top: card.getBoundingClientRect().top - top, behavior: 'instant'});
       }
     } catch (err) {
-      if (!state.cases.length) renderCases();
+      if (!state.cases.length) {
+        const message = 'The tracker could not load the docket data. Please refresh the page.';
+        els.note.textContent = '';
+        renderCases(index, [], message);
+        renderCases(archive, [], message);
+      }
       console.warn('Tracker data unavailable:', err);
     } finally {
       state.checking = false;
@@ -630,14 +818,14 @@ document.addEventListener('DOMContentLoaded', async function () {
   }
 
   function checkVisiblePage() {
-    if (!document.hidden && Date.now() - state.lastCheck >= 5 * 60 * 1000) refreshCases();
+    if (!document.hidden && Date.now() - state.lastCheck >= 5 * 60 * 1000) return refreshCases();
   }
   document.addEventListener('visibilitychange', checkVisiblePage);
   window.setInterval(checkVisiblePage, 15 * 60 * 1000);
   await refreshCases();
 
-  function countOpenCases(dockets) {
-    // Only the pipeline's verified whole-case links affect this statistic.
+  function supersededDockets(dockets) {
+    // Use the same whole-case transfer checks for both views and the counter.
     const byId = new Map();
     for (const docket of dockets) {
       const id = String(docket.courtlistener_docket_id || '');
@@ -671,96 +859,112 @@ document.addEventListener('DOMContentLoaded', async function () {
       }
       if (prior !== null) chain.forEach(docket => superseded.add(docket));
     }
-    return dockets.filter(docket => !superseded.has(docket) && docket.status !== 'resolved').length;
+    return superseded;
   }
 
-  function renderStats() {
-    els.active.textContent = countOpenCases(state.cases);
+  function renderStats(superseded) {
+    els.active.textContent = state.cases.filter(docket => !superseded.has(docket) && docket.status !== 'resolved').length;
     els.courts.textContent = new Set(state.cases.map(function (c) { return c.court; }).filter(Boolean)).size;
     els.updated.textContent = formatDate(latestActivityDate(state.cases)) || '\u2014';
-    els.rulings.textContent = state.cases.reduce(function (sum, c) {
-      return sum + ((c.key_rulings && c.key_rulings.length) || 0);
-    }, 0);
+    els.rulings.textContent = state.archive.rulings.length;
   }
 
-  function renderCases() {
-    if (!state.cases.length) {
-      els.caseList.innerHTML = '<div class="empty-state">No cases are currently available.</div>';
-      els.controls.hidden = true;
+  function rowId(list, row) {
+    if (list === index) return row.id;
+    return 'archive-' + state.filter + '-' + row.record.id + '-' + row.entry.entry_number;
+  }
+
+  function renderCases(list, rows, emptyMessage) {
+    list.rows = rows;
+    if (!rows.length) {
+      list.expandedId = null;
+      list.cards.innerHTML = '<div class="empty-state">' + escapeHtml(emptyMessage) + '</div>';
+      list.controls.hidden = true;
       return;
     }
-    // Preserve the current batch and any open case if a refresh reorders the index.
-    var openIndex = state.cases.findIndex(function (item) { return item.id === state.expandedId; });
-    if (openIndex === -1) state.expandedId = null;
-    var needed = Math.max(CASE_BATCH_SIZE, els.caseList.childElementCount, openIndex + 1);
-    els.caseList.replaceChildren();
-    appendCases(Math.ceil(needed / CASE_BATCH_SIZE) * CASE_BATCH_SIZE);
+    const openIndex = rows.findIndex(row => rowId(list, row) === list.expandedId);
+    if (openIndex === -1) list.expandedId = null;
+    const needed = Math.max(CASE_BATCH_SIZE, list.cards.childElementCount, openIndex + 1);
+    list.cards.replaceChildren();
+    appendCases(list, Math.ceil(needed / CASE_BATCH_SIZE) * CASE_BATCH_SIZE);
   }
 
-  function updateCaseControls() {
-    var visible = els.caseList.childElementCount;
-    var total = state.cases.length;
-    els.controls.hidden = total <= CASE_BATCH_SIZE;
-    els.more.hidden = visible >= total;
-    els.less.hidden = visible <= CASE_BATCH_SIZE;
-    els.count.textContent = visible + ' of ' + total + ' dockets';
+  function updateCaseControls(list) {
+    const visible = list.cards.childElementCount;
+    const total = list.rows.length;
+    list.controls.hidden = total <= CASE_BATCH_SIZE;
+    list.more.hidden = visible >= total;
+    list.less.hidden = visible <= CASE_BATCH_SIZE;
+    list.count.textContent = visible + ' of ' + total + (list === index ? ' dockets' : state.filter === 'rulings' ? ' rulings' : ' cases');
   }
 
-  function appendCases(limit) {
-    var cases = state.cases.slice(els.caseList.childElementCount, limit);
+  function appendCases(list, limit) {
+    const rows = list.rows.slice(list.cards.childElementCount, limit);
+    const cases = list === index ? rows : rows.map(row => row.record);
     var batch = document.createElement('template');
-    batch.innerHTML = cases.map(renderCaseCard).join('');
+    batch.innerHTML = rows.map((row, i) => renderCaseCard(cases[i], rowId(list, row), list === archive ? row : null)).join('');
     batch.content.querySelectorAll('.case-card').forEach(function (card, index) {
       var id = card.getAttribute('data-case-id');
-      setCaseOpen(card, state.expandedId === id);
+      setCaseOpen(card, list.expandedId === id);
       card.addEventListener('click', function (event) {
         if (event.target.closest('a, button, .case-expanded-panel') || window.getSelection().toString()) return;
-        toggleCase(id);
+        toggleCase(list, id);
       });
       var sources = card.querySelector('.source-link');
-      if (sources) sources.addEventListener('click', function () { openSources(cases[index]); });
+      if (sources) sources.addEventListener('click', function () {
+        openSources(cases[index], list === archive ? rows[index].entry : null);
+      });
       var toggle = card.querySelector('.case-toggle');
       toggle.addEventListener('click', function () {
-        toggleCase(id);
+        toggleCase(list, id);
       });
     });
-    els.caseList.appendChild(batch.content);
-    updateCaseControls();
+    list.cards.appendChild(batch.content);
+    updateCaseControls(list);
   }
 
-  function renderCaseCard(record) {
+  function renderCaseCard(record, id, event) {
+    const currentBrief = event && !event.summary && record.brief && record.brief.focus &&
+      String(record.brief.focus) !== String(event.entry.entry_number);
     var item = Object.assign({}, record, {
       name: DocketText.caption(record.name),
-      plain_language_summary: DocketText.card(record)
+      latestBrief: currentBrief ? DocketText.card(record) : '',
+      plain_language_summary: event
+        ? (event.summary ? DocketText.prose(event.summary) : publicEntryText(event.entry))
+        : DocketText.card(record)
     });
     var activityDays = buildActivityDays(item.docket_entries || []);
     var rulings = item.key_rulings || [];
-    var caseId = safeId(item.id || item.name || 'case');
+    var caseId = safeId(id || item.name || 'case');
     var titleId = 'case-title-' + caseId;
     var panelId = 'case-panel-' + caseId;
     var caseName = item.name || 'case';
     var postureTag = renderPostureTag(item.procedural_posture);
     var badge = item.status === 'resolved' ? 'Docket closed' : item.status === 'stayed' ? 'Stay recorded' : '';
     if (badge && normalizedLabel(badge) === normalizedLabel(item.procedural_posture)) postureTag = '';
-    return '<article class="case-card" data-case-id="' + escapeAttr(item.id) + '">' +
+    if (event) badge = '';
+    const stamp = event ? '<div class="archive-stamp"><time datetime="' + escapeAttr(event.date) + '">' +
+      escapeHtml(formatDate(event.date)) + '</time><span>' + escapeHtml(event.label) + '</span></div>' : '';
+    return '<article class="case-card' + (event ? ' archive-card' : '') + '" data-case-id="' + escapeAttr(id) + '">' +
+      stamp +
       '<div class="case-top">' +
         '<div>' +
           '<div class="case-title-row">' +
             '<h2 class="case-title" id="' + escapeAttr(titleId) + '">' + escapeHtml(item.name || 'Untitled case') + '</h2>' +
-            externalLink(item) +
+            (event ? '' : externalLink(item)) +
           '</div>' +
           '<div class="case-meta">' + escapeHtml([item.court, item.docket_number ? 'No. ' + item.docket_number : ''].filter(Boolean).join(' · ')) + '</div>' +
         '</div>' +
         '<div class="case-status-row">' +
           (badge ? '<span class="status-badge ' + escapeAttr(item.status) + '">' + escapeHtml(badge) + '</span>' : '') +
-          postureTag +
+          (event ? externalLink(item) : postureTag) +
           '<button type="button" class="case-toggle" aria-expanded="false" aria-controls="' + escapeAttr(panelId) + '" data-case-name="' + escapeAttr(caseName) + '" aria-label="Show case activity for ' + escapeAttr(caseName) + '">' +
             '<span>Details</span>' +
           '</button>' +
         '</div>' +
       '</div>' +
       '<p class="case-summary">' + escapeHtml(item.plain_language_summary || '') + '</p>' +
-      '<div class="case-updated">Last updated ' + escapeHtml(formatDate(item.last_updated) || item.last_updated || '') + '</div>' +
+      (event ? '' : '<div class="case-updated">Last updated ' + escapeHtml(formatDate(item.last_updated) || item.last_updated || '') + '</div>') +
       '<div class="case-expanded-panel" id="' + escapeAttr(panelId) + '" role="region" aria-labelledby="' + escapeAttr(titleId) + '" aria-hidden="true">' +
         '<div class="expanded-inner">' +
           renderBrief(item) +
@@ -775,13 +979,13 @@ document.addEventListener('DOMContentLoaded', async function () {
   }
 
   // One source reader per page. Only the opened case's source text enters the DOM.
-  function openSources(item) {
+  function openSources(item, featured) {
     var brief = item.brief || {};
     var refs = new Set([].concat(brief.focus || [], brief.refs || [], brief.issue_refs || [],
       brief.status_ref || [], brief.background ? brief.background.refs : [],
       (item.key_rulings || []).map(function (r) { return r.entry_number; })).map(String));
     var entries = (item.docket_entries || []).filter(function (e) { return e.raw_text; }).sort(sortActivityDaysDesc);
-    var cited = [], other = [];
+    var selected = [], cited = [], other = [];
     entries.forEach(function (entry) {
       var key = String(entry.entry_number || '');
       // Large record IDs are provider keys, not court-issued filing numbers.
@@ -792,14 +996,15 @@ document.addEventListener('DOMContentLoaded', async function () {
         heading += ' · <a href="' + escapeAttr(entry.source_url) + '" target="_blank" rel="noopener noreferrer">' +
           escapeHtml(entry.source_label) + '</a>';
       }
-      var list = refs.has(key) ? cited : other;
+      var list = featured && String(featured.entry_number) === key ? selected : refs.has(key) ? cited : other;
       list.push('<div class="activity-day" data-ref="' + escapeAttr(key) + '">' +
         '<div class="activity-date">' + heading + '</div>' +
         '<p class="activity-note">' + escapeHtml(entry.raw_text) + '</p></div>');
     });
     document.getElementById('source-case').textContent = DocketText.caption(item.name) + ' · CourtListener';
-    records.innerHTML = (cited.length ? '<h3 class="eyebrow">Cited entries</h3>' + cited.join('') : '') +
-      (cited.length && other.length ? '<h3 class="eyebrow">Other entries</h3>' : '') + other.join('');
+    records.innerHTML = (selected.length ? '<h3 class="eyebrow">Archive entry</h3>' + selected.join('') : '') +
+      (cited.length ? '<h3 class="eyebrow">Cited entries</h3>' + cited.join('') : '') +
+      ((selected.length || cited.length) && other.length ? '<h3 class="eyebrow">Other entries</h3>' : '') + other.join('');
     reader.showModal();
     reader.scrollTop = 0;
   }
@@ -815,6 +1020,7 @@ document.addEventListener('DOMContentLoaded', async function () {
     var sources = (item.docket_entries || []).some(function (e) { return e.raw_text; });
     return '<div class="expanded-section">' +
       '<span class="eyebrow">Case Brief</span>' +
+      line('Latest development', item.latestBrief) +
       line('Context', brief.issue) +
       (brief.background ? line('Earlier', brief.background.text) : '') +
       line('What this means', brief.effect) +
@@ -916,10 +1122,10 @@ document.addEventListener('DOMContentLoaded', async function () {
     '</a>';
   }
 
-  function toggleCase(id) {
-    state.expandedId = state.expandedId === id ? null : id;
-    els.caseList.querySelectorAll('.case-card').forEach(function (card) {
-      var open = card.getAttribute('data-case-id') === state.expandedId;
+  function toggleCase(list, id) {
+    list.expandedId = list.expandedId === id ? null : id;
+    list.cards.querySelectorAll('.case-card').forEach(function (card) {
+      var open = card.getAttribute('data-case-id') === list.expandedId;
       setCaseOpen(card, open);
     });
   }
