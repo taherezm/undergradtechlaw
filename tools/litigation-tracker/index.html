@@ -612,7 +612,7 @@ document.addEventListener('DOMContentLoaded', async function () {
     explainer.setAttribute('aria-expanded', String(!explanation.hidden));
   });
 
-  var CASE_BATCH_SIZE = 25;
+  const CASE_BATCH_SIZE = 10;
   var state = {
     cases: [],
     lastCheck: 0,

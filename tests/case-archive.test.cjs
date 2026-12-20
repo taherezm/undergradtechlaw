@@ -15,6 +15,36 @@ function closed(record) {
   return { ...record, status: 'resolved', brief: { status_ref: '90' }, docket_entries: [...record.docket_entries, end] };
 }
 
+test('index and archive load ten at a time and collapse to the first ten without changing totals', async () => {
+  const rows = Array.from({ length: 23 }, (_, i) => ({
+    ...suit(), id: 'case-' + i, courtlistener_docket_id: String(100 + i),
+    key_rulings: [entry(1, 'Order. This case is stayed.')]
+  }));
+  const { elements: ui } = await render(rows);
+  for (const prefix of ['case', 'archive']) {
+    if (prefix === 'archive') {
+      ui['archive-title'].click();
+      ui['filter-rulings'].click();
+    }
+    const list = ui[prefix + '-list'];
+    const more = ui[prefix + '-more'];
+    const less = ui[prefix + '-less'];
+    const first = list.children.map(card => card.id);
+    assert.equal(first.length, 10);
+    assert.equal(less.hidden, true);
+    more.click();
+    assert.equal(list.childElementCount, 20);
+    assert.equal(more.hidden, false);
+    more.click();
+    assert.equal(new Set(list.children.map(card => card.id)).size, 23);
+    assert.equal(more.hidden, true);
+    less.click();
+    assert.deepEqual(list.children.map(card => card.id), first);
+    assert.equal(ui['stat-active'].textContent, 23);
+    assert.equal(ui['stat-rulings'].textContent, 23);
+  }
+});
+
 test('the archive reads the published index, preserves open rulings and scopes subpoena closures', async () => {
   const before = JSON.stringify(cases);
   const { elements: ui, window } = await render(cases);
@@ -23,6 +53,7 @@ test('the archive reads the published index, preserves open rulings and scopes s
   assert.equal(window.location.hash, '#archive');
   assert.equal(ui['case-panel'].hidden, true);
   assert.equal(ui['archive-title']['aria-selected'], 'true');
+  for (let shown = 10; shown < ui['resolved-count'].textContent; shown += 10) ui['archive-more'].click();
   const resolved = ui['archive-list'].children;
   for (const id of ['72379655', '75052983', '73517096']) {
     assert.ok(resolved.some(row => row.card.includes(docket(id).courtlistener_url)));
@@ -38,7 +69,7 @@ test('the archive reads the published index, preserves open rulings and scopes s
   assert.equal(window.location.hash, '#archive/rulings');
   assert.equal(ui['stat-rulings'].textContent, rulings.length);
   assert.equal(ui['rulings-count'].textContent, rulings.length);
-  assert.equal(ui['archive-list'].children.length, Math.min(rulings.length, 25));
+  assert.equal(ui['archive-list'].children.length, Math.min(rulings.length, 10));
   ui['case-index-title'].click();
   assert.equal(ui['case-panel'].hidden, false);
   assert.equal(window.location.hash, '');

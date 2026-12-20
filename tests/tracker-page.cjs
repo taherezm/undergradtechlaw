@@ -22,10 +22,17 @@ async function render(rows, hash = '') {
       return elements[id] ??= {
         children: [],
         get childElementCount() { return this.children.length; },
+        get lastElementChild() { return this.children.at(-1); },
+        focus() {}, scrollIntoView() {},
         addEventListener(name, fn) { this[name] = fn; },
         setAttribute(name, value) { this[name] = value; },
         replaceChildren() { this.children = []; this.innerHTML = ''; },
-        appendChild(batch) { this.children.push(...batch.querySelectorAll()); },
+        appendChild(batch) {
+          for (const child of batch.querySelectorAll()) {
+            child.remove = () => this.children.splice(this.children.indexOf(child), 1);
+            this.children.push(child);
+          }
+        },
         querySelector() { return null; }, showModal() {}
       };
     },
@@ -38,8 +45,9 @@ async function render(rows, hash = '') {
           for (const [card, id] of markup.matchAll(/<article [^>]*data-case-id="([^"]+)"[\s\S]*?<\/article>/g)) {
             const source = { addEventListener(name, fn) { this[name] = fn; } };
             cards.push({
-              id, card, source, addEventListener() {}, getAttribute() { return id; },
+              id, card, source, addEventListener() {}, scrollIntoView() {}, getAttribute() { return id; },
               querySelector(selector) {
+                if (selector === '.case-title') return { focus() {} };
                 if (selector === '.case-toggle') return { addEventListener() {} };
                 return selector === '.source-link' && card.includes('class="source-link"') ? source : null;
               }
