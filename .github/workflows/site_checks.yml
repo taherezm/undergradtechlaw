@@ -20,5 +20,5 @@ jobs:
       - name: Validate static site
         run: python3 scripts/validate_site.py
 
-      - name: Check litigation tracker formatting
-        run: node --test tests/docket-text.test.cjs
+      - name: Test litigation tracker
+        run: node --test tests/*.test.cjs

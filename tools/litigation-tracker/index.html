@@ -488,12 +488,13 @@
         <div class="tracker-more-copy">
           <p>GitHub Actions runs a daily Python script that queries the CourtListener API for new cases. The script groups results by docket ID and screens case metadata and filing excerpts for a link between the technology and the claims. A routine notice requiring lawyers to disclose AI use is insufficient on its own.</p>
           <p>Twice a day, the tracker checks the RECAP index for recent activity. It gives priority to dockets with new filings and rotates through the rest in order of their last check. To catch late additions, each query starts two days before the last check for that docket. The script removes duplicates by entry number.</p>
+          <p>Open Cases includes stayed lawsuits. When both courts confirm a transfer, the latest receiving court's docket determines whether the lawsuit is open. You can still read each docket separately in the index.</p>
           <p>For substantive filings, Claude drafts a one-sentence summary using the new docket description and up to seven earlier entries from the same case. When an order cites a motion, the script looks for the original motion, responses and hearing notices. It checks each supporting quotation against the cited entry before publication. Routine filings and entries that fail validation appear as edited docket excerpts.</p>
           <p>Docket descriptions can record a ruling without explaining the judge’s reasoning. Select “View original entries” under Details to check the source text. Send corrections to <a href="mailto:undergradtechlaw@outlook.com">undergradtechlaw@outlook.com</a>.</p>
         </div>
       </details>
       <div class="stat-strip">
-        <span><strong id="stat-active" title="Dockets being monitored, including those with uncertain status">&mdash;</strong> Open Cases</span>
+        <span><strong id="stat-active" title="Open lawsuits, including stays. Verified transfers count once under the receiving docket.">&mdash;</strong> Open Cases</span>
         <span><strong id="stat-courts">&mdash;</strong> Courts</span>
         <span>Latest Activity <strong id="stat-updated">&mdash;</strong></span>
         <span><strong id="stat-rulings">&mdash;</strong> Significant Rulings</span>
@@ -635,8 +636,46 @@ document.addEventListener('DOMContentLoaded', async function () {
   window.setInterval(checkVisiblePage, 15 * 60 * 1000);
   await refreshCases();
 
+  function countOpenCases(dockets) {
+    // Only the pipeline's verified whole-case links affect this statistic.
+    const byId = new Map();
+    for (const docket of dockets) {
+      const id = String(docket.courtlistener_docket_id || '');
+      if (id) byId.set(id, byId.has(id) ? null : docket);
+    }
+
+    const previous = new Map();
+    function hasEntry(docket, ref) {
+      return ref && (docket.docket_entries || []).some(e => String(e.entry_number) === ref);
+    }
+    for (const sender of dockets) {
+      const link = sender.case_transfer;
+      if (!link || !link.to_docket_id || byId.get(String(sender.courtlistener_docket_id)) !== sender) continue;
+      const receiver = byId.get(String(link.to_docket_id));
+      if (!receiver || receiver === sender) continue;
+      if (!hasEntry(sender, link.order_entry) || !hasEntry(receiver, link.receipt_entry)) continue;
+      // null marks conflicting senders, while undefined ends a valid chain.
+      previous.set(receiver, previous.has(receiver) ? null : sender);
+    }
+
+    // Walk backwards from each terminal docket. A cycle or a dangling
+    // transfer has no terminal, so its dockets keep their individual counts.
+    const superseded = new Set();
+    for (const current of dockets) {
+      if (current.case_transfer || !previous.has(current)) continue;
+      const chain = [];
+      let prior = previous.get(current);
+      while (prior) {
+        chain.push(prior);
+        prior = previous.get(prior);
+      }
+      if (prior !== null) chain.forEach(docket => superseded.add(docket));
+    }
+    return dockets.filter(docket => !superseded.has(docket) && docket.status !== 'resolved').length;
+  }
+
   function renderStats() {
-    els.active.textContent = state.cases.filter(function (c) { return c.status !== 'resolved'; }).length;
+    els.active.textContent = countOpenCases(state.cases);
     els.courts.textContent = new Set(state.cases.map(function (c) { return c.court; }).filter(Boolean)).size;
     els.updated.textContent = formatDate(latestActivityDate(state.cases)) || '\u2014';
     els.rulings.textContent = state.cases.reduce(function (sum, c) {
@@ -664,7 +703,7 @@ document.addEventListener('DOMContentLoaded', async function () {
     els.controls.hidden = total <= CASE_BATCH_SIZE;
     els.more.hidden = visible >= total;
     els.less.hidden = visible <= CASE_BATCH_SIZE;
-    els.count.textContent = visible + ' of ' + total + ' cases';
+    els.count.textContent = visible + ' of ' + total + ' dockets';
   }
 
   function appendCases(limit) {
