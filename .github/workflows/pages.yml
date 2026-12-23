@@ -44,6 +44,8 @@ jobs:
           rm -rf _site
           mkdir _site
           rsync -a --exclude='.git' --exclude='.github' --exclude='.gitignore' --exclude='_site' ./ _site/
+          # Keep existing direct download links working from one manuscript source.
+          cp "_site/writing/AAR Constitutional Limits.md" "_site/writing/AAR Constitutional Limits.docx" _site/writing/reader.js _site/research/
           touch _site/.nojekyll
 
       - name: Configure Pages
