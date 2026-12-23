@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Litigation Tracker &middot; Undergraduate Technology Law at IU</title>
-<meta name="description" content="An AI and IP litigation tracker following federal cases about model training, generated output, software patents, trade secrets, platform disputes, and docket activity through an automated pipeline scheduled to run daily.">
+<title>Sidebar &middot; Undergraduate Technology Law at IU</title>
+<meta name="description" content="Sidebar follows U.S. federal cases involving AI, software and intellectual property. Read filing summaries, review rulings and open the original dockets.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/site-mark.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,16 +17,16 @@
 <link rel="canonical" href="https://www.undergradtechlaw.org/tools/litigation-tracker/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Undergraduate Technology Law at IU">
-<meta property="og:title" content="Litigation Tracker · Undergraduate Technology Law at IU">
-<meta property="og:description" content="An AI and IP litigation tracker following federal cases about model training, generated output, software patents, trade secrets, platform disputes, and docket activity through an automated pipeline scheduled to run daily.">
+<meta property="og:title" content="Sidebar · Undergraduate Technology Law at IU">
+<meta property="og:description" content="Sidebar follows U.S. federal cases involving AI, software and intellectual property. Read filing summaries, review rulings and open the original dockets.">
 <meta property="og:url" content="https://www.undergradtechlaw.org/tools/litigation-tracker/">
 <meta property="og:image" content="https://www.undergradtechlaw.org/assets/site-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Red slash mark for Undergraduate Technology Law at IU">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Litigation Tracker · Undergraduate Technology Law at IU">
-<meta name="twitter:description" content="An AI and IP litigation tracker following federal cases about model training, generated output, software patents, trade secrets, platform disputes, and docket activity through an automated pipeline scheduled to run daily.">
+<meta name="twitter:title" content="Sidebar · Undergraduate Technology Law at IU">
+<meta name="twitter:description" content="Sidebar follows U.S. federal cases involving AI, software and intellectual property. Read filing summaries, review rulings and open the original dockets.">
 <meta name="twitter:image" content="https://www.undergradtechlaw.org/assets/site-image.png">
 <meta name="twitter:image:alt" content="Red slash mark for Undergraduate Technology Law at IU">
 <link rel="stylesheet" href="../../site-chrome.css?v=hover-lift">
@@ -534,15 +534,15 @@
 </header>
 
 <main>
-  <section class="tracker-hero" data-screen-label="Litigation Tracker Hero">
+  <section class="tracker-hero" data-screen-label="Sidebar Hero">
     <div class="wrap">
-      <h1>Litigation Tracker</h1>
+      <h1>Sidebar</h1>
       <p class="lead">This index follows U.S. federal cases involving artificial intelligence, software and intellectual property. Case briefs draw on docket descriptions from CourtListener’s RECAP archive.</p>
       <details class="tracker-read-more">
-        <summary class="hover-lift"><span>How the tracker works</span></summary>
+        <summary class="hover-lift"><span>How Sidebar works</span></summary>
         <div class="tracker-more-copy">
           <p>GitHub Actions runs a daily Python script that queries the CourtListener API for new cases. The script groups results by docket ID and screens case metadata and filing excerpts for a link between the technology and the claims. A routine notice requiring lawyers to disclose AI use is insufficient on its own.</p>
-          <p>Twice a day, the tracker checks the RECAP index for recent activity. It gives priority to dockets with new filings and rotates through the rest in order of their last check. To catch late additions, each query starts two days before the last check for that docket. The script removes duplicates by entry number.</p>
+          <p>Twice a day, Sidebar checks the RECAP index for recent activity. It gives priority to dockets with new filings and rotates through the rest in order of their last check. To catch late additions, each query starts two days before the last check for that docket. The script removes duplicates by entry number.</p>
           <p>Open Cases includes stayed lawsuits. When both courts confirm a transfer, the latest receiving court's docket determines whether the lawsuit is open. You can still read each docket separately in the index.</p>
           <p>The Case Archive updates with the index. Resolved shows court records of closure and excludes separate subpoena proceedings. Settled requires an explicit record of a settlement covering the whole lawsuit. A settlement can appear before the court closes a case. Significant Rulings includes decisions in ongoing cases.</p>
           <p>For substantive filings, Claude drafts a one-sentence summary using the new docket description and up to seven earlier entries from the same case. When an order cites a motion, the script looks for the original motion, responses and hearing notices. It checks each supporting quotation against the cited entry before publication. Routine filings and entries that fail validation appear as edited docket excerpts.</p>
@@ -550,7 +550,7 @@
         </div>
         <div class="source-callout">
           <strong>Source code</strong>
-          <a href="https://github.com/taherezm/litigationtracker" target="_blank" rel="noopener noreferrer" aria-label="View the litigation tracker pipeline on GitHub" title="GitHub">
+          <a href="https://github.com/taherezm/litigationtracker" target="_blank" rel="noopener noreferrer" aria-label="View the Sidebar pipeline on GitHub" title="GitHub">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
           </a>
         </div>
@@ -566,7 +566,7 @@
 
   <section class="tracker-section" data-screen-label="Tracker">
     <div class="wrap">
-      <div class="tracker-tabs" role="tablist" aria-label="Litigation tracker">
+      <div class="tracker-tabs" role="tablist" aria-label="Sidebar">
         <button type="button" role="tab" id="case-index-title" aria-selected="true" aria-controls="case-panel">Case Index</button>
         <button type="button" role="tab" id="archive-title" aria-selected="false" aria-controls="archive-panel" tabindex="-1">Case Archive</button>
       </div>
@@ -757,7 +757,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       var response = await fetch('./cases.json', {cache: 'no-cache'});
       if (!response.ok) throw new Error('cases.json ' + response.status);
       var cases = await response.json();
-      if (!Array.isArray(cases) || !cases.length) throw new Error('Empty tracker response');
+      if (!Array.isArray(cases) || !cases.length) throw new Error('Empty Sidebar response');
       cases.sort(sortCases);
       state.lastCheck = Date.now();
       if (JSON.stringify(cases) === JSON.stringify(state.cases)) return;
@@ -783,12 +783,12 @@ document.addEventListener('DOMContentLoaded', async function () {
       }
     } catch (err) {
       if (!state.cases.length) {
-        const message = 'The tracker could not load the docket data. Please refresh the page.';
+        const message = 'Sidebar could not load the docket data. Please refresh the page.';
         els.note.textContent = '';
         renderCases(index, [], message);
         renderCases(archive, [], message);
       }
-      console.warn('Tracker data unavailable:', err);
+      console.warn('Sidebar data unavailable:', err);
     } finally {
       state.checking = false;
     }
