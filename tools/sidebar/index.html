@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidebar &middot; Undergraduate Technology Law at IU</title>
+<meta name="description" content="Sidebar follows U.S. federal cases involving AI, software and intellectual property. Read filing summaries, review rulings and open the original dockets.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/site-mark.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0B0D10">
+<link rel="canonical" href="https://www.undergradtechlaw.org/tools/sidebar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Undergraduate Technology Law at IU">
+<meta property="og:title" content="Sidebar · Undergraduate Technology Law at IU">
+<meta property="og:description" content="Sidebar follows U.S. federal cases involving AI, software and intellectual property. Read filing summaries, review rulings and open the original dockets.">
+<meta property="og:url" content="https://www.undergradtechlaw.org/tools/sidebar/">
+<meta property="og:image" content="https://www.undergradtechlaw.org/assets/site-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Red slash mark for Undergraduate Technology Law at IU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sidebar · Undergraduate Technology Law at IU">
+<meta name="twitter:description" content="Sidebar follows U.S. federal cases involving AI, software and intellectual property. Read filing summaries, review rulings and open the original dockets.">
+<meta name="twitter:image" content="https://www.undergradtechlaw.org/assets/site-image.png">
+<meta name="twitter:image:alt" content="Red slash mark for Undergraduate Technology Law at IU">
+<link rel="stylesheet" href="../../site-chrome.css?v=hover-lift">
+<style>
+  :root {
+    --gold: #c9a84c;
+    --resolved: #a8a59c;
+  }
+
+  button, input { font: inherit; }
+
+  .tracker-hero { padding-top: 112px; padding-bottom: 20px; }
+  .tracker-hero .eyebrow { display: block; margin-bottom: 24px; }
+  .tracker-hero .lead { margin: 24px 0 0; }
+  .tracker-read-more {
+    margin-top: 22px;
+    max-width: 780px;
+  }
+  .tracker-read-more summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--ink-dim);
+    cursor: pointer;
+    font-family: var(--serif);
+    font-size: 14px;
+    letter-spacing: 0;
+    list-style: none;
+    text-transform: none;
+    transition: color 200ms ease;
+  }
+  .tracker-read-more summary::-webkit-details-marker { display: none; }
+  .tracker-read-more summary:hover,
+  .tracker-read-more summary:focus-visible {
+    color: var(--ink);
+  }
+  .tracker-read-more summary:focus-visible {
+    outline: 1px solid rgba(201, 168, 76, 0.65);
+    outline-offset: 4px;
+  }
+  .tracker-more-copy {
+    margin-top: 22px;
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+  }
+  .tracker-more-copy p {
+    margin: 0;
+    max-width: 720px;
+    color: var(--ink-dim);
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .tracker-more-copy p + p { margin-top: 14px; }
+  .tracker-more-copy a {
+    color: var(--ink);
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  .tracker-more-copy a:hover { border-bottom-color: var(--ink-dim); }
+  .stat-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 34px;
+    margin-top: 36px;
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+    font-size: 13px;
+    color: var(--ink-dim);
+  }
+  .stat-strip strong { color: var(--ink); font-weight: 400; }
+  .source-callout,
+  .contributors {
+    margin: 18px 0 0;
+    color: var(--ink-dim);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .source-callout {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .source-callout strong,
+  .contributors strong {
+    color: var(--ink);
+    font-weight: 400;
+  }
+  .source-callout a {
+    color: var(--ink-faint);
+    width: 18px;
+    height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    transition: color 200ms ease, transform 200ms ease;
+  }
+  .source-callout a:hover {
+    color: var(--ink);
+    transform: translateY(-2px);
+  }
+  .source-callout svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    fill: currentColor;
+  }
+  .tracker-section { padding-top: 0; border-top: 0; }
+  .tracker-tabs { border-bottom: 1px solid var(--rule-strong); }
+  .tracker-tabs, .archive-filters { display: flex; gap: 24px; }
+  .tracker-tabs button, .archive-filters button {
+    background: transparent;
+    color: var(--ink-dim);
+    cursor: pointer;
+    min-height: 44px;
+    border: 0;
+    border-bottom: 1px solid transparent;
+    padding: 8px 0;
+    white-space: nowrap;
+    transition: color 180ms ease, border-color 180ms ease;
+  }
+  .tracker-tabs button { margin-bottom: -1px; font-size: 16px; }
+  .tracker-tabs button:hover, .archive-filters button:hover { color: var(--ink); }
+  .tracker-tabs [aria-selected="true"], .archive-filters [aria-pressed="true"] {
+    color: var(--ink);
+    border-bottom-color: #fff;
+  }
+  .tracker-tabs button:focus-visible, .archive-filters button:focus-visible {
+    outline: 1px solid #fff;
+    outline-offset: 3px;
+  }
+  .archive-filters { flex-wrap: wrap; row-gap: 0; padding-top: 8px; }
+  .archive-filters button { font-size: 14px; }
+  .archive-filters span { margin-left: 4px; color: var(--ink-dim); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .archive-note { color: var(--ink-dim); font-size: 14px; margin: 12px 0 20px; }
+  .archive-card {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    column-gap: 26px;
+  }
+  .archive-stamp { grid-column: 1; grid-row: 1 / 3; font-size: 15px; }
+  .archive-stamp span { display: block; margin-top: 6px; font-size: 13px; color: var(--gold); }
+  .archive-card .case-top, .archive-card .case-summary { grid-column: 2; }
+  .archive-card .case-meta, .archive-card .external-link { color: var(--ink-dim); }
+  .archive-card .case-status-row { flex-wrap: nowrap; }
+  .archive-card .case-status-row > * { min-height: 30px; white-space: nowrap; }
+  .archive-card .case-title { overflow-wrap: anywhere; }
+  .archive-card .case-expanded-panel { grid-column: 1 / -1; }
+  .archive-card .case-summary { display: block; overflow-wrap: anywhere; font-size: 14px; }
+  #archive-list { border-top: 1px solid var(--rule); }
+  #archive-list .empty-state { border: 0; padding: 28px 0; font-size: 15px; }
+
+  .case-index .eyebrow { display: block; margin-bottom: 20px; }
+
+  .case-controls:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 20px;
+    margin-top: 10px;
+  }
+  .case-controls button {
+    background: none;
+    border: 0;
+    padding: 10px 0;
+    min-height: 44px;
+    font-size: 15px;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .case-controls button:focus-visible {
+    outline: 1px solid var(--ink);
+    outline-offset: 3px;
+  }
+  .case-count { margin-left: auto; font-size: 13px; color: var(--ink-dim); }
+  .tracker-tabs button, .case-card { scroll-margin-top: 32px; }
+  .activity-badge {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .activity-badge.significant { color: var(--gold); }
+  .activity-badge.resolved { color: var(--resolved); }
+
+  .case-card {
+    border-bottom: 1px solid var(--rule);
+    padding: 20px 0;
+    cursor: pointer;
+    transition: background 360ms ease, border-color 360ms ease;
+  }
+  .case-card:hover,
+  .case-card.is-highlighted { background: var(--glass-bg-hover); }
+  .case-card.is-expanded { background: var(--glass-bg); }
+  .case-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 18px;
+    align-items: start;
+  }
+  .case-title-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+  .case-title {
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .external-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    justify-content: center;
+    min-height: 24px;
+    padding: 3px 8px;
+    border: 1px solid var(--glass-border);
+    color: var(--ink-faint);
+    font-family: var(--serif);
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: 1;
+    text-transform: none;
+    flex: 0 0 auto;
+    transition: background 200ms ease, border-color 200ms ease, color 200ms ease;
+  }
+  .external-link:hover {
+    background: var(--glass-bg-hover);
+    color: var(--ink);
+    border-color: var(--glass-border-hover);
+  }
+  .external-link:focus-visible {
+    outline: 1px solid rgba(201, 168, 76, 0.65);
+    outline-offset: 3px;
+  }
+  .case-meta {
+    margin-top: 7px;
+    color: var(--ink-faint);
+    font-size: 12px;
+  }
+  .case-status-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  .status-badge {
+    border: 1px solid var(--resolved);
+    color: var(--resolved);
+    font-size: 13px;
+    line-height: 1.2;
+    padding: 2px 8px;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  .posture-tag {
+    color: var(--ink-dim);
+    font-size: 12px;
+  }
+  .case-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 24px;
+    padding: 3px 8px;
+    background: transparent;
+    border: 1px solid var(--glass-border);
+    color: var(--ink-dim);
+    font-family: var(--serif);
+    font-size: 13px;
+    letter-spacing: 0;
+    line-height: 1;
+    text-transform: none;
+    cursor: pointer;
+    transition: background 200ms ease, border-color 200ms ease, color 200ms ease;
+  }
+  .case-toggle:hover,
+  .case-toggle:focus-visible {
+    background: var(--glass-bg-hover);
+    border-color: var(--glass-border-hover);
+    color: var(--ink);
+  }
+  .case-toggle:focus-visible {
+    outline: 1px solid rgba(201, 168, 76, 0.65);
+    outline-offset: 3px;
+  }
+  .case-summary {
+    margin: 14px 0 0;
+    color: var(--ink-dim);
+    font-size: 13px;
+    line-height: 1.55;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .case-updated {
+    margin-top: 14px;
+    color: var(--ink-faint);
+    font-size: 13px;
+  }
+  .case-card.is-expanded .case-summary {
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: unset;
+  }
+  .case-expanded-panel {
+    cursor: auto;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 300ms ease;
+  }
+  .expanded-inner {
+    padding-top: 24px;
+  }
+  .expanded-section + .expanded-section {
+    margin-top: 28px;
+    padding-top: 28px;
+    border-top: 1px solid var(--rule);
+  }
+  .expanded-section .eyebrow { margin-bottom: 14px; }
+  .expanded-section .activity-note { overflow-wrap: anywhere; }
+  .activity-note strong { color: var(--ink); font-weight: 400; margin-right: 6px; }
+  .source-link {
+    padding: 0;
+    background: none;
+    border: none;
+    color: var(--ink-dim);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .source-link:hover, .source-link:focus-visible { color: var(--ink); }
+  .brief-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .source-reader {
+    width: min(720px, 92vw);
+    max-height: 82vh;
+    max-height: 82dvh;
+    margin: auto;
+    padding: 0;
+    border: 1px solid var(--rule-strong);
+    background: var(--bg-elev);
+    color: var(--ink);
+    overscroll-behavior: contain;
+  }
+  .source-reader::backdrop { background: rgba(0, 0, 0, .72); }
+  body:has(.source-reader[open]) { overflow: hidden; }
+  .source-reader header {
+    position: sticky;
+    top: 0;
+    background: var(--bg-elev);
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+  }
+  .source-reader h2 { font-size: 18px; font-weight: 400; }
+  .source-list { padding: 0 20px 16px; overflow-wrap: anywhere; }
+  .source-list .eyebrow { margin-top: 18px; font-weight: 400; }
+  .source-list .activity-note { white-space: pre-wrap; }
+  .activity-day {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .activity-day:last-child { border-bottom: 0; }
+  .activity-date-row {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+  }
+  .activity-date {
+    color: var(--ink);
+    font-size: 14px;
+  }
+  .activity-note {
+    margin: 6px 0 0;
+    color: var(--ink-dim);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .ruling-entry {
+    border-left: 2px solid var(--gold);
+    padding: 10px 0 10px 14px;
+  }
+  .ruling-entry + .ruling-entry { margin-top: 14px; }
+  .ruling-date {
+    color: var(--ink-faint);
+    font-size: 12px;
+  }
+  .ruling-description {
+    margin-top: 6px;
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .ruling-summary {
+    margin-top: 6px;
+    color: var(--ink-dim);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .empty-state {
+    border-top: 1px solid var(--rule);
+    color: var(--ink-dim);
+    font-size: 13px;
+    padding: 20px 0;
+  }
+
+  footer {
+    border-top: 1px solid var(--rule);
+    padding: 32px 0;
+  }
+  .foot-row {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    font-family: var(--serif);
+    font-size: 13px;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink-faint);
+  }
+  .foot-row a { color: var(--ink-dim); }
+  .foot-row a:hover { color: var(--ink); }
+  .foot-row .links { display: flex; gap: 28px; }
+  .foot-row .disclosure {
+    font-family: var(--serif);
+    font-size: 12px;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink-faint);
+  }
+
+  @media (max-width: 640px) {
+    .tracker-hero {
+      padding-top: 84px;
+      padding-bottom: 16px;
+    }
+    .tracker-hero .lead,
+    .case-summary,
+    .activity-note,
+    .ruling-summary {
+      max-width: 100%;
+      overflow-wrap: break-word;
+    }
+    .stat-strip { gap: 8px 20px; }
+    .tracker-tabs, .archive-filters { column-gap: 18px; }
+    .tracker-tabs button { font-size: 15px; }
+    .source-callout { gap: 8px; }
+    .archive-note { margin-bottom: 16px; }
+    .archive-card { display: block; }
+    .archive-card .case-status-row { flex-wrap: wrap; }
+    .archive-card .case-status-row > * { min-height: 36px; padding: 6px 12px; font-size: 14px; }
+    .archive-stamp {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 14px;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+    .archive-stamp span { margin: 0; }
+    .case-top {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .case-title-row { align-items: flex-start; }
+    .case-title {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .case-status-row {
+      justify-content: flex-start;
+    }
+  }
+  @media (max-width: 380px) {
+    .tracker-tabs, .archive-filters { column-gap: 14px; }
+    .tracker-tabs button { font-size: 14px; }
+    .source-callout { font-size: 12px; gap: 6px; }
+    .archive-filters button { font-size: 13px; }
+    .archive-filters span { margin-left: 2px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+</div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="/" class="brand" aria-label="undergradtechlaw@iu"><span class="slash" aria-hidden="true"></span><span class="name" data-hover-label="UTL@iu">undergradtechlaw@iu</span></a>
+    <nav class="nav-links">
+      <a href="/#focus">Focus</a>
+      <a href="/#people">People</a>
+      <a href="/#contact">Contact</a>
+      <a href="/apply">Apply</a>
+      <a href="/writing/">Writing</a>
+      <a href="../" aria-current="page" style="color: var(--ink);">Tools</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tracker-hero" data-screen-label="Sidebar Hero">
+    <div class="wrap">
+      <h1>Sidebar</h1>
+      <p class="lead">This index follows U.S. federal cases involving artificial intelligence, software and intellectual property. Case briefs draw on docket descriptions from CourtListener’s RECAP archive.</p>
+      <details class="tracker-read-more">
+        <summary class="hover-lift"><span>How Sidebar works</span></summary>
+        <div class="tracker-more-copy">
+          <p>GitHub Actions runs a daily Python script that queries the CourtListener API for new cases. The script groups results by docket ID and screens case metadata and filing excerpts for a link between the technology and the claims. A routine notice requiring lawyers to disclose AI use is insufficient on its own.</p>
+          <p>Twice a day, Sidebar checks the RECAP index for recent activity. It gives priority to dockets with new filings and rotates through the rest in order of their last check. To catch late additions, each query starts two days before the last check for that docket. The script removes duplicates by entry number.</p>
+          <p>Open Cases includes stayed lawsuits. When both courts confirm a transfer, the latest receiving court's docket determines whether the lawsuit is open. You can still read each docket separately in the index.</p>
+          <p>The Case Archive updates with the index. Resolved shows court records of closure and excludes separate subpoena proceedings. Settled requires an explicit record of a settlement covering the whole lawsuit. A settlement can appear before the court closes a case. Significant Rulings includes decisions in ongoing cases.</p>
+          <p>For substantive filings, Claude drafts a one-sentence summary using the new docket description and up to seven earlier entries from the same case. When an order cites a motion, the script looks for the original motion, responses and hearing notices. It checks each supporting quotation against the cited entry before publication. Routine filings and entries that fail validation appear as edited docket excerpts.</p>
+          <p>Docket descriptions can record a ruling without explaining the judge’s reasoning. Select “View original entries” under Details to check the source text. Send corrections to <a href="mailto:undergradtechlaw@outlook.com">undergradtechlaw@outlook.com</a>.</p>
+        </div>
+        <div class="source-callout">
+          <strong>Source code</strong>
+          <a href="https://github.com/taherezm/litigationtracker" target="_blank" rel="noopener noreferrer" aria-label="View the Sidebar pipeline on GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.005 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </div>
+        <p class="contributors"><strong>Contributors:</strong> Taher, Ibrahim, Taila, Harun, Atharva, Karan, Shashank.</p>
+      </details>
+      <div class="stat-strip">
+        <span><strong id="stat-active" title="Open lawsuits, including stays. Verified transfers count once under the receiving docket.">&mdash;</strong> Open Cases</span>
+        <span><strong id="stat-courts">&mdash;</strong> Courts</span>
+        <span>Latest Activity <strong id="stat-updated">&mdash;</strong></span>
+        <span><strong id="stat-rulings">&mdash;</strong> Significant Rulings</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="tracker-section" data-screen-label="Tracker">
+    <div class="wrap">
+      <div class="tracker-tabs" role="tablist" aria-label="Sidebar">
+        <button type="button" role="tab" id="case-index-title" aria-selected="true" aria-controls="case-panel">Case Index</button>
+        <button type="button" role="tab" id="archive-title" aria-selected="false" aria-controls="archive-panel" tabindex="-1">Case Archive</button>
+      </div>
+
+      <div class="case-index" role="tabpanel" id="case-panel" aria-labelledby="case-index-title">
+        <div class="case-list" id="case-list"></div>
+        <div class="case-controls" id="case-controls" hidden>
+          <button class="hover-lift" type="button" id="case-more" aria-controls="case-list" hidden><span>View more</span></button>
+          <button class="hover-lift" type="button" id="case-less" aria-controls="case-list" hidden><span>View less</span></button>
+          <span class="case-count" id="case-count" role="status" aria-atomic="true"></span>
+        </div>
+      </div>
+
+      <div class="case-index" role="tabpanel" id="archive-panel" aria-labelledby="archive-title" hidden>
+        <div class="archive-filters" role="group" aria-label="Filter case archive">
+          <button type="button" id="filter-resolved" aria-pressed="true" aria-controls="archive-list">Resolved <span id="resolved-count">—</span></button>
+          <button type="button" id="filter-settled" aria-pressed="false" aria-controls="archive-list" hidden>Settled <span id="settled-count" hidden></span></button>
+          <button type="button" id="filter-rulings" aria-pressed="false" aria-controls="archive-list">Significant Rulings <span id="rulings-count">—</span></button>
+        </div>
+        <p class="archive-note" id="archive-note" role="status" aria-atomic="true">Loading the archive…</p>
+        <div class="case-list" id="archive-list"></div>
+        <div class="case-controls" id="archive-controls" hidden>
+          <button class="hover-lift" type="button" id="archive-more" aria-controls="archive-list" hidden><span>View more</span></button>
+          <button class="hover-lift" type="button" id="archive-less" aria-controls="archive-list" hidden><span>View less</span></button>
+          <span class="case-count" id="archive-count" role="status" aria-atomic="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="source-reader" id="source-reader" aria-labelledby="source-title" aria-describedby="source-case">
+  <header>
+    <h2 id="source-title">Original docket entries</h2>
+    <form method="dialog"><button type="submit" class="source-link" autofocus>Close</button></form>
+  </header>
+  <div class="source-list">
+    <p class="case-meta" id="source-case"></p>
+    <div id="source-records"></div>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap foot-row">
+    <span class="copyright">&copy; 2026 Undergraduate Technology Law at Indiana University</span>
+  </div>
+</footer>
+
+<script src="../../site.js"></script>
+<script src="./docket-text.js"></script>
+<script src="./case-archive.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async function () {
+  const CASE_BATCH_SIZE = 10;
+  var state = {
+    cases: [],
+    lastCheck: 0,
+    checking: false,
+    archive: null,
+    filter: 'resolved'
+  };
+
+  var els = {
+    active: document.getElementById('stat-active'),
+    courts: document.getElementById('stat-courts'),
+    updated: document.getElementById('stat-updated'),
+    rulings: document.getElementById('stat-rulings'),
+    note: document.getElementById('archive-note')
+  };
+
+  // Each tab keeps its own page and expanded card when switching views.
+  function createList(prefix, titleId) {
+    const list = {
+      tab: document.getElementById(titleId),
+      panel: document.getElementById(prefix + '-panel'),
+      cards: document.getElementById(prefix + '-list'),
+      controls: document.getElementById(prefix + '-controls'),
+      more: document.getElementById(prefix + '-more'),
+      less: document.getElementById(prefix + '-less'),
+      count: document.getElementById(prefix + '-count'),
+      rows: [], expandedId: null
+    };
+    list.more.addEventListener('click', function () {
+      const start = list.cards.childElementCount;
+      appendCases(list, start + CASE_BATCH_SIZE);
+      const first = list.cards.children[start];
+      const title = first.querySelector('.case-title');
+      title.tabIndex = -1;
+      title.focus({preventScroll: true});
+      first.scrollIntoView({block: 'nearest', behavior: 'instant'});
+    });
+    list.less.addEventListener('click', function () {
+      while (list.cards.childElementCount > CASE_BATCH_SIZE) list.cards.lastElementChild.remove();
+      if (!list.cards.querySelector('.is-expanded')) list.expandedId = null;
+      updateCaseControls(list);
+      list.tab.focus({preventScroll: true});
+      list.tab.scrollIntoView({block: 'start', behavior: 'instant'});
+    });
+    return list;
+  }
+
+  const index = createList('case', 'case-index-title');
+  const archive = createList('archive', 'archive-title');
+  let visibleList = index;
+  const filters = {
+    resolved: ['Judgments, dismissals and other case closures, newest first.', 'No closed lawsuits yet.'],
+    settled: ['The docket must confirm that the parties settled the entire lawsuit.', 'No confirmed settlements yet.'],
+    rulings: ['Court decisions in open and closed cases, newest first.', 'No significant rulings yet.']
+  };
+
+  function showList(list, filter) {
+    visibleList = list;
+    for (const view of [index, archive]) {
+      view.panel.hidden = view !== list;
+      view.tab.tabIndex = view === list ? 0 : -1;
+      view.tab.setAttribute('aria-selected', String(view === list));
+    }
+    if (filter !== state.filter) {
+      state.filter = filter;
+      archive.expandedId = null;
+      if (state.archive) archive.cards.replaceChildren();
+    }
+    updateArchiveFilters();
+    if (list === archive && state.archive && archive.rows !== state.archive[filter]) renderArchive();
+  }
+
+  // Use fragments so a reader can share a filter or return with Back.
+  function navigate(list, filter) {
+    if (list === visibleList && filter === state.filter) return;
+    const hash = list === index ? '' : filter === 'resolved' ? '#archive' : '#archive/' + filter;
+    window.history.pushState(null, '', window.location.pathname + window.location.search + hash);
+    showList(list, filter);
+  }
+  function readLocation() {
+    const match = /^#archive(?:\/(resolved|settled|rulings))?$/.exec(window.location.hash);
+    showList(match ? archive : index, match ? (match[1] || 'resolved') : state.filter);
+  }
+  for (const view of [index, archive]) {
+    view.tab.addEventListener('click', () => navigate(view, state.filter));
+    view.tab.addEventListener('keydown', function (event) {
+      if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      const next = event.key === 'Home' ? index : event.key === 'End' ? archive : view === index ? archive : index;
+      navigate(next, state.filter);
+      next.tab.focus();
+    });
+  }
+  for (const name of Object.keys(filters)) {
+    document.getElementById('filter-' + name).addEventListener('click', () => navigate(archive, name));
+  }
+  window.addEventListener('hashchange', readLocation);
+  readLocation();
+
+  function renderArchive() {
+    const filter = state.filter;
+    els.note.textContent = filters[filter][0];
+    renderCases(archive, state.archive[filter], filters[filter][1]);
+  }
+
+  function updateArchiveFilters() {
+    for (const name of Object.keys(filters)) {
+      const button = document.getElementById('filter-' + name);
+      const count = document.getElementById(name + '-count');
+      const selected = name === state.filter;
+      const emptySettled = name === 'settled' && (!state.archive || !state.archive.settled.length);
+      // Preserve direct links to the Settled view, even before its first result.
+      button.hidden = emptySettled && !selected;
+      button.setAttribute('aria-pressed', String(selected));
+      count.hidden = emptySettled;
+      if (state.archive) count.textContent = state.archive[name].length;
+    }
+  }
+
+  var reader = document.getElementById('source-reader');
+  var records = document.getElementById('source-records');
+  reader.addEventListener('close', function () {
+    records.replaceChildren();
+    var link = visibleList.cards.querySelector('.is-expanded .source-link');
+    if (link) link.focus({preventScroll: true});
+  });
+
+  // The scheduled job publishes the complete case file. Revalidate open tabs
+  // without changing the reader's place or clearing the last good data on error.
+  async function refreshCases() {
+    if (state.checking) return;
+    state.checking = true;
+    try {
+      var response = await fetch('./cases.json', {cache: 'no-cache'});
+      if (!response.ok) throw new Error('cases.json ' + response.status);
+      var cases = await response.json();
+      if (!Array.isArray(cases) || !cases.length) throw new Error('Empty Sidebar response');
+      cases.sort(sortCases);
+      state.lastCheck = Date.now();
+      if (JSON.stringify(cases) === JSON.stringify(state.cases)) return;
+      const superseded = supersededDockets(cases);
+      const groups = CaseArchive.build(cases, superseded);
+      var current = visibleList.cards.querySelector('.is-expanded');
+      var top = current && current.getBoundingClientRect().top;
+      var active = current && current.contains(document.activeElement) ? document.activeElement : null;
+      state.cases = cases;
+      state.archive = groups;
+      renderStats(superseded);
+      updateArchiveFilters();
+      renderCases(index, cases);
+      if (visibleList === archive) renderArchive();
+      var card = visibleList.cards.querySelector('.is-expanded');
+      if (card) {
+        // The source reader is outside the list so it stays on the same record.
+        if (active) {
+          var target = card.querySelector(active.classList.contains('source-link') ? '.source-link' : '.case-toggle');
+          if (target) target.focus({preventScroll: true});
+        }
+        if (current && top < innerHeight) window.scrollBy({top: card.getBoundingClientRect().top - top, behavior: 'instant'});
+      }
+    } catch (err) {
+      if (!state.cases.length) {
+        const message = 'Sidebar could not load the docket data. Please refresh the page.';
+        els.note.textContent = '';
+        renderCases(index, [], message);
+        renderCases(archive, [], message);
+      }
+      console.warn('Sidebar data unavailable:', err);
+    } finally {
+      state.checking = false;
+    }
+  }
+
+  function checkVisiblePage() {
+    if (!document.hidden && Date.now() - state.lastCheck >= 5 * 60 * 1000) return refreshCases();
+  }
+  document.addEventListener('visibilitychange', checkVisiblePage);
+  window.setInterval(checkVisiblePage, 15 * 60 * 1000);
+  await refreshCases();
+
+  function supersededDockets(dockets) {
+    // Use the same whole-case transfer checks for both views and the counter.
+    const byId = new Map();
+    for (const docket of dockets) {
+      const id = String(docket.courtlistener_docket_id || '');
+      if (id) byId.set(id, byId.has(id) ? null : docket);
+    }
+
+    const previous = new Map();
+    function hasEntry(docket, ref) {
+      return ref && (docket.docket_entries || []).some(e => String(e.entry_number) === ref);
+    }
+    for (const sender of dockets) {
+      const link = sender.case_transfer;
+      if (!link || !link.to_docket_id || byId.get(String(sender.courtlistener_docket_id)) !== sender) continue;
+      const receiver = byId.get(String(link.to_docket_id));
+      if (!receiver || receiver === sender) continue;
+      if (!hasEntry(sender, link.order_entry) || !hasEntry(receiver, link.receipt_entry)) continue;
+      // null marks conflicting senders, while undefined ends a valid chain.
+      previous.set(receiver, previous.has(receiver) ? null : sender);
+    }
+
+    // Walk backwards from each terminal docket. A cycle or a dangling
+    // transfer has no terminal, so its dockets keep their individual counts.
+    const superseded = new Set();
+    for (const current of dockets) {
+      if (current.case_transfer || !previous.has(current)) continue;
+      const chain = [];
+      let prior = previous.get(current);
+      while (prior) {
+        chain.push(prior);
+        prior = previous.get(prior);
+      }
+      if (prior !== null) chain.forEach(docket => superseded.add(docket));
+    }
+    return superseded;
+  }
+
+  function renderStats(superseded) {
+    els.active.textContent = state.cases.filter(docket => !superseded.has(docket) && docket.status !== 'resolved').length;
+    els.courts.textContent = new Set(state.cases.map(function (c) { return c.court; }).filter(Boolean)).size;
+    els.updated.textContent = formatDate(latestActivityDate(state.cases)) || '\u2014';
+    els.rulings.textContent = state.archive.rulings.length;
+  }
+
+  function rowId(list, row) {
+    if (list === index) return row.id;
+    return 'archive-' + state.filter + '-' + row.record.id + '-' + row.entry.entry_number;
+  }
+
+  function renderCases(list, rows, emptyMessage) {
+    list.rows = rows;
+    if (!rows.length) {
+      list.expandedId = null;
+      list.cards.innerHTML = '<div class="empty-state">' + escapeHtml(emptyMessage) + '</div>';
+      list.controls.hidden = true;
+      return;
+    }
+    const openIndex = rows.findIndex(row => rowId(list, row) === list.expandedId);
+    if (openIndex === -1) list.expandedId = null;
+    const needed = Math.max(CASE_BATCH_SIZE, list.cards.childElementCount, openIndex + 1);
+    list.cards.replaceChildren();
+    appendCases(list, Math.ceil(needed / CASE_BATCH_SIZE) * CASE_BATCH_SIZE);
+  }
+
+  function updateCaseControls(list) {
+    const visible = list.cards.childElementCount;
+    const total = list.rows.length;
+    list.controls.hidden = total <= CASE_BATCH_SIZE;
+    list.more.hidden = visible >= total;
+    list.less.hidden = visible <= CASE_BATCH_SIZE;
+    list.count.textContent = visible + ' of ' + total + (list === index ? ' dockets' : state.filter === 'rulings' ? ' rulings' : ' cases');
+  }
+
+  function appendCases(list, limit) {
+    const rows = list.rows.slice(list.cards.childElementCount, limit);
+    const cases = list === index ? rows : rows.map(row => row.record);
+    var batch = document.createElement('template');
+    batch.innerHTML = rows.map((row, i) => renderCaseCard(cases[i], rowId(list, row), list === archive ? row : null)).join('');
+    batch.content.querySelectorAll('.case-card').forEach(function (card, index) {
+      var id = card.getAttribute('data-case-id');
+      setCaseOpen(card, list.expandedId === id);
+      card.addEventListener('click', function (event) {
+        if (event.target.closest('a, button, .case-expanded-panel') || window.getSelection().toString()) return;
+        toggleCase(list, id);
+      });
+      var sources = card.querySelector('.source-link');
+      if (sources) sources.addEventListener('click', function () {
+        openSources(cases[index], list === archive ? rows[index].entry : null);
+      });
+      var toggle = card.querySelector('.case-toggle');
+      toggle.addEventListener('click', function () {
+        toggleCase(list, id);
+      });
+    });
+    list.cards.appendChild(batch.content);
+    updateCaseControls(list);
+  }
+
+  function renderCaseCard(record, id, event) {
+    const currentBrief = event && !event.summary && record.brief && record.brief.focus &&
+      String(record.brief.focus) !== String(event.entry.entry_number);
+    var item = Object.assign({}, record, {
+      name: DocketText.caption(record.name),
+      latestBrief: currentBrief ? DocketText.card(record) : '',
+      plain_language_summary: event
+        ? (event.summary ? DocketText.prose(event.summary) : publicEntryText(event.entry))
+        : DocketText.card(record)
+    });
+    var activityDays = buildActivityDays(item.docket_entries || []);
+    var rulings = item.key_rulings || [];
+    var caseId = safeId(id || item.name || 'case');
+    var titleId = 'case-title-' + caseId;
+    var panelId = 'case-panel-' + caseId;
+    var caseName = item.name || 'case';
+    var postureTag = renderPostureTag(item.procedural_posture);
+    var badge = item.status === 'resolved' ? 'Docket closed' : item.status === 'stayed' ? 'Stay recorded' : '';
+    if (badge && normalizedLabel(badge) === normalizedLabel(item.procedural_posture)) postureTag = '';
+    if (event) badge = '';
+    const stamp = event ? '<div class="archive-stamp"><time datetime="' + escapeAttr(event.date) + '">' +
+      escapeHtml(formatDate(event.date)) + '</time><span>' + escapeHtml(event.label) + '</span></div>' : '';
+    return '<article class="case-card' + (event ? ' archive-card' : '') + '" data-case-id="' + escapeAttr(id) + '">' +
+      stamp +
+      '<div class="case-top">' +
+        '<div>' +
+          '<div class="case-title-row">' +
+            '<h2 class="case-title" id="' + escapeAttr(titleId) + '">' + escapeHtml(item.name || 'Untitled case') + '</h2>' +
+            (event ? '' : externalLink(item)) +
+          '</div>' +
+          '<div class="case-meta">' + escapeHtml([item.court, item.docket_number ? 'No. ' + item.docket_number : ''].filter(Boolean).join(' · ')) + '</div>' +
+        '</div>' +
+        '<div class="case-status-row">' +
+          (badge ? '<span class="status-badge ' + escapeAttr(item.status) + '">' + escapeHtml(badge) + '</span>' : '') +
+          (event ? externalLink(item) : postureTag) +
+          '<button type="button" class="case-toggle" aria-expanded="false" aria-controls="' + escapeAttr(panelId) + '" data-case-name="' + escapeAttr(caseName) + '" aria-label="Show case activity for ' + escapeAttr(caseName) + '">' +
+            '<span>Details</span>' +
+          '</button>' +
+        '</div>' +
+      '</div>' +
+      '<p class="case-summary">' + escapeHtml(item.plain_language_summary || '') + '</p>' +
+      (event ? '' : '<div class="case-updated">Last updated ' + escapeHtml(formatDate(item.last_updated) || item.last_updated || '') + '</div>') +
+      '<div class="case-expanded-panel" id="' + escapeAttr(panelId) + '" role="region" aria-labelledby="' + escapeAttr(titleId) + '" aria-hidden="true">' +
+        '<div class="expanded-inner">' +
+          renderBrief(item) +
+          '<div class="expanded-section">' +
+            '<span class="eyebrow">Activity Dates</span>' +
+            renderActivityDays(activityDays) +
+          '</div>' +
+          renderRulings(rulings, item.docket_entries || []) +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  // One source reader per page. Only the opened case's source text enters the DOM.
+  function openSources(item, featured) {
+    var brief = item.brief || {};
+    var refs = new Set([].concat(brief.focus || [], brief.refs || [], brief.issue_refs || [],
+      brief.status_ref || [], brief.background ? brief.background.refs : [],
+      (item.key_rulings || []).map(function (r) { return r.entry_number; })).map(String));
+    var entries = (item.docket_entries || []).filter(function (e) { return e.raw_text; }).sort(sortActivityDaysDesc);
+    var selected = [], cited = [], other = [];
+    entries.forEach(function (entry) {
+      var key = String(entry.entry_number || '');
+      // Large record IDs are provider keys, not court-issued filing numbers.
+      var number = !entry.unnumbered && /^\d{1,5}$/.test(key) ? 'Entry ' + key : '';
+      var heading = escapeHtml([formatDate(entry.date), number].filter(Boolean).join(' · '));
+      // A blank docket description may be supported by a transferred copy or the filed order.
+      if (entry.source_label && /^https:\/\/(?:www\.courtlistener\.com\/docket\/\d+\/|storage\.courtlistener\.com\/recap\/)/.test(entry.source_url)) {
+        heading += ' · <a href="' + escapeAttr(entry.source_url) + '" target="_blank" rel="noopener noreferrer">' +
+          escapeHtml(entry.source_label) + '</a>';
+      }
+      var list = featured && String(featured.entry_number) === key ? selected : refs.has(key) ? cited : other;
+      list.push('<div class="activity-day" data-ref="' + escapeAttr(key) + '">' +
+        '<div class="activity-date">' + heading + '</div>' +
+        '<p class="activity-note">' + escapeHtml(entry.raw_text) + '</p></div>');
+    });
+    document.getElementById('source-case').textContent = DocketText.caption(item.name) + ' · CourtListener';
+    records.innerHTML = (selected.length ? '<h3 class="eyebrow">Archive entry</h3>' + selected.join('') : '') +
+      (cited.length ? '<h3 class="eyebrow">Cited entries</h3>' + cited.join('') : '') +
+      ((selected.length || cited.length) && other.length ? '<h3 class="eyebrow">Other entries</h3>' : '') + other.join('');
+    reader.showModal();
+    reader.scrollTop = 0;
+  }
+
+  function renderBrief(item) {
+    var brief = item.brief || {};
+    function line(label, value) {
+      return value ? '<p class="activity-note"><strong>' + escapeHtml(label) + '</strong> ' +
+        escapeHtml(DocketText.prose(value)) + '</p>' : '';
+    }
+    var provenance = brief.method === 'metadata' ? 'Case metadata only.' : brief.method === 'excerpt' ?
+      'Edited docket excerpts.' : brief.method === 'claude' ? 'Claude summary.' : 'AI-assisted brief.';
+    var sources = (item.docket_entries || []).some(function (e) { return e.raw_text; });
+    return '<div class="expanded-section">' +
+      '<span class="eyebrow">Case Brief</span>' +
+      line('Latest development', item.latestBrief) +
+      line('Context', brief.issue) +
+      (brief.background ? line('Earlier', brief.background.text) : '') +
+      line('What this means', brief.effect) +
+      line('What remains unclear', brief.limit) +
+      '<div class="case-meta brief-footer"><span>' + escapeHtml(provenance) +
+        (sources ? ' Docket descriptions may be incomplete.' : '') +
+        (item.docket_last_checked ? ' Last checked ' + escapeHtml(formatDate(item.docket_last_checked)) + '.' : '') +
+      '</span>' + (sources ? '<button type="button" class="source-link" aria-haspopup="dialog" ' +
+        'aria-controls="source-reader">View original entries</button>' : '') + '</div></div>';
+  }
+
+  function renderActivityDays(days) {
+    if (!days.length) {
+      return '<div class="empty-state">No activity dates logged yet.</div>';
+    }
+    return days.map(function (day) {
+      var label = significanceLabel(day.significance);
+      var badge = label ? '<div class="activity-badge ' + significanceClass(day.significance) + '">' + label + '</div>' : '';
+      var notes = day.notes.map(function (note) {
+        return '<p class="activity-note">' + escapeHtml(note) + '</p>';
+      }).join('');
+      return '<div class="activity-day">' +
+        '<div class="activity-date-row">' +
+          '<div class="activity-date">' + escapeHtml(formatDate(day.date) || day.date || '') + '</div>' +
+          badge +
+        '</div>' +
+        notes +
+      '</div>';
+    }).join('');
+  }
+
+  function buildActivityDays(entries) {
+    var byDate = Object.create(null);
+    entries.forEach(function (entry) {
+      var date = String(entry.date || '').trim();
+      if (!date) return;
+      if (!byDate[date]) {
+        byDate[date] = {
+          date: date,
+          count: 0,
+          notes: [],
+          significance: ''
+        };
+      }
+      byDate[date].count += 1;
+      var note = publicEntryText(entry);
+      if (note && !byDate[date].notes.includes(note)) byDate[date].notes.push(note);
+      byDate[date].significance = higherSignificance(byDate[date].significance, entry.significance);
+    });
+    return Object.keys(byDate).map(function (date) {
+      return byDate[date];
+    }).sort(sortActivityDaysDesc);
+  }
+
+  function publicEntryText(entry) {
+    if (!publicText(entry.summary)) return publicText(DocketText.entry({raw_text: entry.raw_text}));
+    return publicText(DocketText.entry(entry));
+  }
+
+  function publicText(value) {
+    var text = String(value == null ? '' : value).replace(/\s+/g, ' ').trim();
+    return isMissingEntryText(text) ? '' : text;
+  }
+
+  function isMissingEntryText(value) {
+    var text = String(value || '').toLowerCase();
+    return !text ||
+      text.indexOf('no docket entry text') !== -1 ||
+      text.indexOf('no entry text') !== -1 ||
+      text.indexOf('cannot summarize') !== -1 ||
+      text.indexOf('unable to summarize') !== -1;
+  }
+
+  function renderRulings(rulings, entries) {
+    if (!rulings.length) return '';
+    return '<div class="expanded-section">' +
+      '<span class="eyebrow">Key Rulings</span>' +
+      rulings.map(function (ruling) {
+        var entry = entries.find(function (e) { return String(e.entry_number) === String(ruling.entry_number); });
+        var text = publicEntryText(entry || ruling);
+        return '<div class="ruling-entry">' +
+          '<div class="ruling-date">' + escapeHtml(formatDate(ruling.date) || ruling.date || '') + '</div>' +
+          '<div class="ruling-description">' + escapeHtml(DocketText.prose(ruling.description)) + '</div>' +
+          '<div class="ruling-summary">' + escapeHtml(text) + '</div>' +
+        '</div>';
+      }).join('') +
+    '</div>';
+  }
+
+  function externalLink(item) {
+    if (!item.courtlistener_url) return '';
+    try {
+      var url = new URL(item.courtlistener_url);
+      if (url.protocol !== 'https:' || !['www.courtlistener.com', 'courtlistener.com'].includes(url.hostname) ||
+          !url.pathname.startsWith('/docket/' + item.courtlistener_docket_id + '/')) return '';
+    } catch (err) { return ''; }
+    return '<a class="external-link" href="' + escapeAttr(item.courtlistener_url) + '" target="_blank" rel="noopener noreferrer" aria-label="Open CourtListener docket for ' + escapeAttr(item.name || 'case') + '" title="Open docket">' +
+      '<span>View docket</span>' +
+    '</a>';
+  }
+
+  function toggleCase(list, id) {
+    list.expandedId = list.expandedId === id ? null : id;
+    list.cards.querySelectorAll('.case-card').forEach(function (card) {
+      var open = card.getAttribute('data-case-id') === list.expandedId;
+      setCaseOpen(card, open);
+    });
+  }
+
+  function setCaseOpen(card, open) {
+    var panel = card.querySelector('.case-expanded-panel');
+    var toggle = card.querySelector('.case-toggle');
+    if (!panel || !toggle) return;
+    var caseName = toggle.getAttribute('data-case-name') || 'case';
+    card.classList.toggle('is-expanded', open);
+    panel.setAttribute('aria-hidden', open ? 'false' : 'true');
+    panel.inert = !open;
+    panel.style.maxHeight = open ? 'none' : '0px';
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', (open ? 'Hide' : 'Show') + ' case activity for ' + caseName);
+  }
+
+  function mostRecentDate(values) {
+    return values.filter(Boolean).sort().pop() || '';
+  }
+
+  function latestActivityDate(cases) {
+    var dates = [];
+    (cases || []).forEach(function (item) {
+      if (item.date_filed) dates.push(item.date_filed);
+      (item.docket_entries || []).forEach(function (entry) {
+        if (entry.date) dates.push(entry.date);
+      });
+      (item.key_rulings || []).forEach(function (ruling) {
+        if (ruling.date) dates.push(ruling.date);
+      });
+    });
+    return mostRecentDate(dates);
+  }
+
+  function formatDate(value) {
+    if (!value) return '';
+    var date = new Date(value + (/^\d{4}-\d{2}-\d{2}$/.test(value) ? 'T00:00:00' : ''));
+    if (Number.isNaN(date.getTime())) return '';
+    return date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+  }
+
+  function sortCases(a, b) {
+    return String(b.last_updated || b.date_filed || '').localeCompare(String(a.last_updated || a.date_filed || ''));
+  }
+
+  function sortActivityDaysDesc(a, b) {
+    return String(b.date || '').localeCompare(String(a.date || ''));
+  }
+
+  function higherSignificance(current, next) {
+    if (current === 'case_resolved' || next === 'case_resolved') return 'case_resolved';
+    if (current === 'significant_ruling' || next === 'significant_ruling') return 'significant_ruling';
+    return current || next || '';
+  }
+
+  function renderPostureTag(posture) {
+    var postureText = DocketText.prose(posture);
+    if (!postureText) return '';
+
+    return '<span class="posture-tag">' + escapeHtml(postureText) + '</span>';
+  }
+
+  function normalizedLabel(value) {
+    return String(value || '').replace(/[_-]+/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
+  }
+
+  function significanceLabel(significance) {
+    if (significance === 'significant_ruling') return 'Significant Ruling';
+    if (significance === 'case_resolved') return 'Resolved';
+    return '';
+  }
+
+  function significanceClass(significance) {
+    if (significance === 'significant_ruling') return 'significant';
+    if (significance === 'case_resolved') return 'resolved';
+    return '';
+  }
+
+  function escapeHtml(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+
+  function escapeAttr(value) {
+    return escapeHtml(value);
+  }
+
+  function safeId(value) {
+    return String(value == null ? '' : value)
+      .toLowerCase()
+      .replace(/[^a-z0-9_-]+/g, '-')
+      .replace(/^-+|-+$/g, '') || 'case';
+  }
+
+});
+</script>
+</body>
+</html>

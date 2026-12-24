@@ -1,15 +1,15 @@
 const assert = require('node:assert/strict');
-const CaseArchive = require('../tools/litigation-tracker/case-archive.js');
+const CaseArchive = require('../tools/sidebar/case-archive.js');
 const fs = require('node:fs');
 const vm = require('node:vm');
-const DocketText = require('../tools/litigation-tracker/docket-text.js');
-const html = fs.readFileSync(require.resolve('../tools/litigation-tracker/index.html'), 'utf8');
+const DocketText = require('../tools/sidebar/docket-text.js');
+const html = fs.readFileSync(require.resolve('../tools/sidebar/index.html'), 'utf8');
 const script = html.match(/<script>\s*(document\.addEventListener\('DOMContentLoaded'[\s\S]*?)<\/script>/)[1];
 // Run the page's real refresh, statistics, card and source-reader code. Capture
 // the rendered HTML and the click handlers without a browser dependency.
 async function render(rows, hash = '') {
   const elements = {};
-  const location = new URL('https://example.com/tools/litigation-tracker/' + hash);
+  const location = new URL('https://example.com/tools/sidebar/' + hash);
   let ready, timer, now = Date.now();
   const window = {
     location, history: { pushState(a, b, url) { location.href = new URL(url, location).href; } },

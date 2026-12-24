@@ -46,6 +46,10 @@ jobs:
           rsync -a --exclude='.git' --exclude='.github' --exclude='.gitignore' --exclude='_site' ./ _site/
           # Keep existing direct download links working from one manuscript source.
           cp "_site/writing/AAR Constitutional Limits.md" "_site/writing/AAR Constitutional Limits.docx" _site/writing/reader.js _site/research/
+          # Keep old feed consumers, cached scripts and About bookmarks working.
+          cp _site/tools/sidebar/*.json _site/tools/sidebar/*.js _site/tools/litigation-tracker/
+          cp _site/tools/litigation-tracker/index.html _site/tools/litigation-tracker/about.html
+          cp _site/tools/litigation-tracker/index.html _site/tools/sidebar/about.html
           touch _site/.nojekyll
 
       - name: Configure Pages

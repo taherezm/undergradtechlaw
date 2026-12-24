@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const text = require('../tools/litigation-tracker/docket-text.js');
-const cases = require('../tools/litigation-tracker/cases.json');
+const text = require('../tools/sidebar/docket-text.js');
+const cases = require('../tools/sidebar/cases.json');
 const read = raw_text => text.entry({ raw_text, summary_method: 'excerpt' });
 
 test('Clerk markup, staff initials and system timestamps stay out of the reading copy', () => {

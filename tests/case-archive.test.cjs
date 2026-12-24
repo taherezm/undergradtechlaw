@@ -1,8 +1,8 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const CaseArchive = require('../tools/litigation-tracker/case-archive.js');
+const CaseArchive = require('../tools/sidebar/case-archive.js');
 const { render } = require('./tracker-page.cjs');
-const cases = require('../tools/litigation-tracker/cases.json');
+const cases = require('../tools/sidebar/cases.json');
 const docket = id => cases.find(c => c.courtlistener_docket_id === id);
 const entry = (number, text, date = '2026-07-14') =>
   ({ entry_number: String(number), raw_text: text, date, significance: 'minor_update' });

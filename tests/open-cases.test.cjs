@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { render } = require('./tracker-page.cjs');
-const cases = require('../tools/litigation-tracker/cases.json');
+const cases = require('../tools/sidebar/cases.json');
 const docket = id => cases.find(c => c.courtlistener_docket_id === id);
 
 test('Emmerich counts once and both courts retain their links and complete histories', async () => {
