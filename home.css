@@ -171,7 +171,7 @@
 }
 .researchers {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 12px;
 }
 .person {
@@ -232,8 +232,12 @@
   fill: currentColor;
 }
 .researchers .person {
+  grid-column: span 2;
   padding: 12px 14px;
   min-height: 0;
+}
+.researchers .person:nth-child(4n + 1):nth-last-child(3) {
+  grid-column: 2 / span 2;
 }
 .researchers .name {
   font-size: 17px;
@@ -244,6 +248,10 @@
 @media (max-width: 1000px) {
   .leaders { grid-template-columns: repeat(2, 1fr); }
   .researchers { grid-template-columns: repeat(2, 1fr); }
+  .researchers .person,
+  .researchers .person:nth-child(4n + 1):nth-last-child(3) {
+    grid-column: auto;
+  }
 }
 @media (max-width: 560px) {
   .leaders,
