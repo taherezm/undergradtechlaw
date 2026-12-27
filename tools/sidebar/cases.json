@@ -1137,7 +1137,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73034151/beaulier-v-roblox-corporation/",
     "last_updated": "2026-12-13",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -1443,7 +1443,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73043521/beaulier-v-nvidia-corporation/",
     "last_updated": "2026-09-02",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two separate motions",
@@ -4530,7 +4530,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294740/elsevier-inc-v-meta-platforms-inc/",
     "last_updated": "2026-09-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer ordered",
@@ -5086,7 +5086,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73384790/hobbs-v-meta-platforms-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Complaint filed",
@@ -5531,7 +5531,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73243293/seiu-pension-plan-master-trust-v-adobe-inc/",
     "last_updated": "2026-11-07",
     "discovered_date": "2026-05-31",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Related-case referral",
@@ -6445,7 +6445,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73399431/tesseract-systems-llc-v-soundhound-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Patent complaint",
@@ -6580,7 +6580,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72392052/poulin-holdings-llc-v-databricks-inc/",
     "last_updated": "2026-06-11",
     "discovered_date": "2026-06-01",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Patent complaint",
@@ -20062,7 +20062,7 @@
       "source_references": []
     },
     "plain_language_summary": "Gray v. Nadella · September 8, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -20268,7 +20268,7 @@
       ]
     },
     "plain_language_summary": "Sep 9, 2026 · Vicor filed a patent infringement complaint against Flex. The court posted its standing order on sealed filings and redacted public versions.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Filing procedures",
       "stage": "service_or_initial_admin",
@@ -20402,7 +20402,7 @@
       ]
     },
     "plain_language_summary": "Sep 10, 2026 · The Association of Corporate Counsel demanded a jury in its case against The Suite. The docket lists copyright number TX0009611029 and two numbers in a separate patent and trademark report.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Rights identified",
       "stage": "newly_filed",
@@ -20489,7 +20489,7 @@
       ]
     },
     "plain_language_summary": "Sep 15, 2026 · Miada Yousfi filed a complaint in Maryland against the defendants in the Meta case, attaching six exhibits.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
@@ -20626,7 +20626,7 @@
       ]
     },
     "plain_language_summary": "Sep 14, 2026 · The clerk issued a summons to Planner5D in Arbor Systems’s patent infringement action.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -20764,7 +20764,7 @@
       ]
     },
     "plain_language_summary": "Sep 14, 2026 · The clerk issued a summons to nDreams in Arbor Systems’s patent infringement action.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -21434,7 +21434,7 @@
       ]
     },
     "plain_language_summary": "Dec 11, 2026 · Plaintiffs filed a sur-reply in further partial opposition to Suno, Inc.'s motion to stay.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Briefing",
       "stage": "motion_practice",
@@ -21582,7 +21582,7 @@
       ]
     },
     "plain_language_summary": "Sep 17, 2026 · The clerk issued a summons to ASRock in ExactoJoin’s patent infringement action.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -21680,7 +21680,7 @@
       ]
     },
     "plain_language_summary": "Sep 28, 2026 · Emmanuel Bass named OpenAI, Anthropic, xAI, Sam Altman, Dario Amodei and Elon Musk in a single complaint.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
@@ -21822,7 +21822,7 @@
       ]
     },
     "plain_language_summary": "Sep 29, 2026 · PulseLink attached five patent exhibits and five claim charts to its complaint against NVIDIA. It requested a jury, and the clerk issued a summons.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Patent complaint",
       "stage": "service_or_initial_admin",
@@ -24892,7 +24892,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · The Cambronne plaintiffs filed executed waivers of service in their copyright case against SpaceX Super Intelligence entities. The complaint lists an exhibit of the plaintiffs’ works.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Service waived",
       "stage": "service_or_initial_admin",
@@ -25105,7 +25105,7 @@
       ]
     },
     "plain_language_summary": "Nov 25, 2026 · Judge Lin found the Eight Mile Style action against Suno related to three other cases.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Related cases",
       "stage": "motion_practice",
@@ -25556,7 +25556,7 @@
       ]
     },
     "plain_language_summary": "Nov 13, 2026 · Flinn sued OpenAI OpCo for patent infringement. The patent report lists five patents, and a returned summons records service on November 13.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Service recorded",
       "stage": "service_or_initial_admin",
@@ -25718,7 +25718,7 @@
       ]
     },
     "plain_language_summary": "Nov 30, 2026 · Judge Williams extended the time to respond to Flinn’s patent complaint against Anthropic to January 19, 2027.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Response extended",
       "stage": "motion_practice",
@@ -25949,7 +25949,7 @@
       ]
     },
     "plain_language_summary": "Nov 17, 2026 · LeBron James and LBJ Trademarks filed a complaint against PlayVision, Anish Gupta and Marc Zoghby.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Complaint filed",
       "stage": "newly_filed",
@@ -26099,7 +26099,7 @@
       ]
     },
     "plain_language_summary": "Dec 3, 2026 · Great Bowery, doing business as Trunk Archive, filed a copyright action naming Goodfire AI and ten unidentified defendants.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -26880,7 +26880,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-24"
+    "docket_last_checked": "2026-12-27"
   },
   {
     "id": "carlson-llc-v-anthropic-pbc",
@@ -28344,7 +28344,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-24"
+    "docket_last_checked": "2026-12-27"
   },
   {
     "id": "woulard-v-uncharted-labs-inc",
@@ -32371,7 +32371,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-24"
+    "docket_last_checked": "2026-12-27"
   },
   {
     "id": "ted-entertainment-inc-v-amazon-com-inc",
@@ -33234,7 +33234,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-24"
+    "docket_last_checked": "2026-12-27"
   },
   {
     "id": "newsweek-llc-v-openai-foundation",
@@ -33642,7 +33642,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-24"
+    "docket_last_checked": "2026-12-27"
   },
   {
     "id": "winspear-v-spacex-super-intelligence-corp",
