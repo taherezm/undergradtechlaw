@@ -3032,7 +3032,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
     "last_updated": "2026-12-21",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Motion moot",
@@ -7662,7 +7662,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/",
     "last_updated": "2026-12-18",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -10811,7 +10811,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72495765/doe-1-v-xai-corp/",
     "last_updated": "2026-12-17",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Two motions denied",
@@ -11044,7 +11044,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73488419/apress-media-llc-v-welib/",
     "last_updated": "2026-11-10",
     "discovered_date": "2026-06-16",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
       "current_posture": "Default judgment",
@@ -11452,7 +11452,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73494355/shakespeare-v-anthropic-pbc/",
     "last_updated": "2026-12-03",
     "discovered_date": "2026-06-21",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "case_intelligence": {
       "case_theory": "The complaint lists an exhibit of allegedly infringed works. The immediate dispute is whether discovery should wait.",
       "current_posture": "Discovery pause requested",
@@ -12160,7 +12160,7 @@
       ]
     },
     "plain_language_summary": "Aug 13, 2026 · Jamendo filed a voluntary dismissal notice in its action against Suno.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Dismissal notice",
       "stage": "motion_practice",
@@ -12903,7 +12903,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Abnormal AI answered Anthropic’s trademark and unfair competition complaint, Judge Kim scheduled a settlement conference for January 21, 2027.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Conference scheduled",
       "stage": "motion_practice",
@@ -13435,7 +13435,7 @@
       ]
     },
     "plain_language_summary": "Nov 23, 2026 · Judge Preska entered an order governing confidential material in Hachette’s case against Google after extending the briefing schedule.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Protective order",
       "stage": "discovery",
@@ -13801,7 +13801,7 @@
       ]
     },
     "plain_language_summary": "Nov 30, 2026 · The court reassigned Sony Music’s copyright case against Uncharted Labs, which does business as Udio.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Reassignment",
       "stage": "service_or_initial_admin",
@@ -14606,7 +14606,7 @@
       ]
     },
     "plain_language_summary": "Nov 13, 2026 · In Berliner’s stockholder derivative action, the court called for responses to a request by Kamille Rodney and the Treppel Family Trust to intervene and pause the case.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Intervention requested",
       "stage": "motion_practice",
@@ -17273,7 +17273,7 @@
       ]
     },
     "plain_language_summary": "Aug 19, 2026 · The pretrial order lists February 18, 2027 for discovery and March 25, 2027 for motions that could resolve claims in FALI Rehab’s case.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Pretrial schedule",
       "stage": "discovery",
@@ -17974,7 +17974,7 @@
       ]
     },
     "plain_language_summary": "Nov 16, 2026 · Judge Fitzgerald denied Luma AI’s dismissal motion as moot after the plaintiffs filed a first amended complaint.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Motion moot",
       "stage": "motion_to_dismiss",
@@ -18083,7 +18083,7 @@
       ]
     },
     "plain_language_summary": "Aug 24, 2026 · Wyoming Technology Licensing requested a jury in its case against FCA US and filed a notice of patent litigation with the patent office.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Patent action",
       "stage": "newly_filed",
@@ -18188,7 +18188,7 @@
       ]
     },
     "plain_language_summary": "Aug 24, 2026 · Wyoming Technology Licensing requested a jury in its case against Hyundai Motor America and filed a notice of patent litigation with the patent office.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Patent action",
       "stage": "newly_filed",
@@ -18325,7 +18325,7 @@
       ]
     },
     "plain_language_summary": "Aug 25, 2026 · The clerk issued a summons to Kialo in Convergence’s patent infringement action.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -18436,7 +18436,7 @@
       ]
     },
     "plain_language_summary": "Aug 26, 2026 · Outleads filed a patent infringement complaint and a proposed summons for Salesforce.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Patent complaint",
       "stage": "service_or_initial_admin",
@@ -19175,7 +19175,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · After Gerencia 360 Music filed its complaint against Suno, the clerk requested a copyright report and the court set an initial case management schedule.",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Case management",
       "stage": "service_or_initial_admin",
@@ -19433,7 +19433,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Lowery amended the complaint, Judge Kelley denied Suno’s first dismissal motion. Suno then filed a new motion challenging the amended complaint.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Renewed dismissal motion",
       "stage": "motion_to_dismiss",
@@ -19584,7 +19584,7 @@
       ]
     },
     "plain_language_summary": "Aug 31, 2026 · Many Worlds 2T Innovations demanded a jury after filing a patent infringement complaint against OpenAI OpCo.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Jury demand",
       "stage": "newly_filed",
@@ -19992,7 +19992,7 @@
       ]
     },
     "plain_language_summary": "Sep 28, 2026 · Judge Stein stayed proceedings and deadlines in the The Seattle Times action pending summary judgment rulings in other cases in the multidistrict litigation.",
-    "docket_last_checked": "2026-12-24",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Stay ordered",
       "stage": "stayed",
@@ -20951,7 +20951,7 @@
       ]
     },
     "plain_language_summary": "Sep 17, 2026 · The New York court reported the opening of Times Publishing’s copyright action against Microsoft and other defendants to the Register of Copyrights.",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -22370,7 +22370,7 @@
       ]
     },
     "plain_language_summary": "Nov 3, 2026 · Several organizations and individuals asked to be added as filers of a particular document on the USA Today docket.",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Additional filers requested",
       "stage": "motion_practice",
@@ -23476,7 +23476,7 @@
       ]
     },
     "plain_language_summary": "Nov 11, 2026 · Reservoir Media filed an amended complaint against Suno, followed by exhibits comparing the pleadings.",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Amended complaint",
       "stage": "motion_practice",
@@ -24181,7 +24181,7 @@
       ]
     },
     "plain_language_summary": "Dec 15, 2026 · “ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof…”",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Case schedule",
       "stage": "motion_practice",
@@ -25247,7 +25247,7 @@
       ]
     },
     "plain_language_summary": "Nov 10, 2026 · NVentures and NVIDIA sought to quash subpoenas. NVIDIA also requested a protective order as an alternative.",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Subpoenas challenged",
       "stage": "discovery",
@@ -26473,7 +26473,7 @@
       ]
     },
     "plain_language_summary": "Dec 9, 2026 · The Southern District of New York received Boone Newsmedia’s case from Mississippi following a conditional transfer order.",
-    "docket_last_checked": "2026-12-23",
+    "docket_last_checked": "2026-12-27",
     "brief": {
       "label": "Transfer received",
       "stage": "motion_practice",
@@ -29766,7 +29766,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-23"
+    "docket_last_checked": "2026-12-27"
   },
   {
     "id": "s-a-jamendo-v-nvidia-corporation",
@@ -33440,7 +33440,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-23"
+    "docket_last_checked": "2026-12-27"
   },
   {
     "id": "music-sales-corporation-d-b-a-wise-music-v-suno-inc",
