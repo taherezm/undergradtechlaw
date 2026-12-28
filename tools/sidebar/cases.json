@@ -205,7 +205,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73020880/beaulier-v-meta-platforms-inc/",
     "last_updated": "2026-12-26",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Case schedule",
@@ -527,7 +527,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73359710/tanzer-v-adobe-inc/",
     "last_updated": "2026-10-28",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "The complaint includes a jury demand.",
       "current_posture": "Discovery",
@@ -705,7 +705,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73352930/kwon-v-anthropic-pbc/",
     "last_updated": "2026-09-24",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Dismissal notice",
@@ -1761,7 +1761,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73061569/beaulier-v-microsoft-corporation/",
     "last_updated": "2026-08-27",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "The plaintiff filed a proposed class action.",
       "current_posture": "Dismissal briefing",
@@ -2263,7 +2263,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73145933/ted-entertainment-inc-v-apple-inc/",
     "last_updated": "2026-12-20",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -3032,7 +3032,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505713/chicken-soup-for-the-soul-llc-v-meta-platforms-inc/",
     "last_updated": "2026-12-21",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-27",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Motion moot",
@@ -3276,7 +3276,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73339887/cruz-v-anthropic-pbc/",
     "last_updated": "2026-09-15",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3464,7 +3464,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73294478/cognella-inc-v-anthropic-pbc/",
     "last_updated": "2026-09-19",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay and scheduling · stay order recorded",
@@ -3583,7 +3583,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73391100/david-vance-gardner-v-runway-ai-inc/",
     "last_updated": "2026-06-06",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Transfer received",
@@ -3753,7 +3753,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/73314131/chicken-soup-for-the-soul-llc-v-anthropic-pbc/",
     "last_updated": "2026-07-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Stay proposed",
@@ -17080,7 +17080,7 @@
       ]
     },
     "plain_language_summary": "Aug 20, 2026 · The clerk issued a summons to Arctic Wolf Networks in Taasera Licensing’s patent infringement action.",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "brief": {
       "label": "Summons issued",
       "stage": "service_or_initial_admin",
@@ -24181,7 +24181,7 @@
       ]
     },
     "plain_language_summary": "Dec 15, 2026 · “ORDER RE SCHEDULING AND INITIAL PRETRIAL CONFERENCE: This action having been assigned to me for all purposes, it is hereby, ORDERED as follows: 1. Counsel receiving this order shall promptly mail copies hereof…”",
-    "docket_last_checked": "2026-12-27",
+    "docket_last_checked": "2026-12-28",
     "brief": {
       "label": "Case schedule",
       "stage": "motion_practice",
@@ -24602,7 +24602,7 @@
       ]
     },
     "plain_language_summary": "Dec 15, 2026 · The court issued a scheduling and initial pretrial conference order directing counsel for all parties to confer regarding an agreed scheduling order and setting a videoconference if a consent order is not timely filed.",
-    "docket_last_checked": "2026-12-26",
+    "docket_last_checked": "2026-12-28",
     "brief": {
       "label": "Case schedule",
       "stage": "motion_practice",
@@ -24681,7 +24681,7 @@
       "source_references": []
     },
     "plain_language_summary": "Cognella, Inc. v. SpaceX Super Intelligence Corp. · November 4, 2026. Only the case record is available.",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-28",
     "brief": {
       "stage": "unknown",
       "label": "Case record only",
@@ -24762,7 +24762,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · “CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 2/18/2027 is RESET for 2/16/2027 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-28",
     "brief": {
       "label": "Docket administration",
       "stage": "service_or_initial_admin",
@@ -26099,7 +26099,7 @@
       ]
     },
     "plain_language_summary": "Dec 3, 2026 · Great Bowery, doing business as Trunk Archive, filed a copyright action naming Goodfire AI and ten unidentified defendants.",
-    "docket_last_checked": "2026-12-27",
+    "docket_last_checked": "2026-12-28",
     "brief": {
       "label": "Copyright filing",
       "stage": "newly_filed",
@@ -26228,7 +26228,7 @@
       ]
     },
     "plain_language_summary": "Dec 3, 2026 · XSELL Technologies sued Cresta Intelligence for patent infringement and demanded a jury. The court’s report identifies patent 10,586,237.",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-28",
     "brief": {
       "label": "Patent complaint",
       "stage": "newly_filed",
@@ -26598,7 +26598,7 @@
       ]
     },
     "plain_language_summary": "Dec 10, 2026 · King filed a class action complaint against Snowflake.",
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-28",
     "brief": {
       "label": "Proposed class action",
       "stage": "newly_filed",
@@ -26733,7 +26733,7 @@
       "status_ref": null,
       "coverage": "partial"
     },
-    "docket_last_checked": "2026-12-25"
+    "docket_last_checked": "2026-12-28"
   },
   {
     "id": "encyclopaedia-britannica-inc-v-anthropic-pbc",
@@ -27315,7 +27315,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-25"
+    "docket_last_checked": "2026-12-28"
   },
   {
     "id": "gilbert-v-anthropic-pbc",
@@ -27973,7 +27973,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-25"
+    "docket_last_checked": "2026-12-28"
   },
   {
     "id": "elvis-presley-enterprises-llc-v-suno-inc",
@@ -29036,7 +29036,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-25"
+    "docket_last_checked": "2026-12-28"
   },
   {
     "id": "bishop-v-uncharted-labs-inc",
@@ -29133,7 +29133,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-25"
+    "docket_last_checked": "2026-12-28"
   },
   {
     "id": "emmerich-newspapers-inc-v-microsoft-corporation",
@@ -29365,7 +29365,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-25",
+    "docket_last_checked": "2026-12-28",
     "case_transfer": {
       "to_docket_id": "75500386",
       "order_entry": "18",
@@ -30293,7 +30293,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-25"
+    "docket_last_checked": "2026-12-28"
   },
   {
     "id": "cognella-inc-v-meta-platforms-inc",
@@ -32371,7 +32371,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-27"
+    "docket_last_checked": "2026-12-28"
   },
   {
     "id": "ted-entertainment-inc-v-amazon-com-inc",
@@ -33541,7 +33541,7 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-26"
+    "docket_last_checked": "2026-12-28"
   },
   {
     "id": "music-sales-corporation-d-b-a-wise-music-v-anthropic-pbc",
@@ -33731,6 +33731,6 @@
         }
       ]
     },
-    "docket_last_checked": "2026-12-25"
+    "docket_last_checked": "2026-12-28"
   }
 ]
