@@ -67,3 +67,12 @@ test('multi-hop transfers follow the terminal docket and incomplete or conflicti
   assert.equal((await render([a, row('2'), row('2')])).count, 3);
   assert.equal((await render([a, { ...row('2'), docket_entries: [] }])).count, 2);
 });
+
+test('the case brief footer reads the same however the brief was produced', async () => {
+  const base = docket('74915508');
+  for (const method of ['record', 'claude', 'excerpt', 'metadata']) {
+    const { cards } = await render([{ ...base, brief: { ...base.brief, method }, docket_last_checked: '2026-12-29' }]);
+    const footer = cards[0].card.match(/brief-footer"><span>([^<]*)<\/span>/)[1];
+    assert.match(footer, /^Docket descriptions may be incomplete\. Last checked [A-Z][a-z]+ 29, 2026\.$/);
+  }
+});

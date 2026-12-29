@@ -997,8 +997,6 @@ document.addEventListener('DOMContentLoaded', async function () {
       return value ? '<p class="activity-note"><strong>' + escapeHtml(label) + '</strong> ' +
         escapeHtml(DocketText.prose(value)) + '</p>' : '';
     }
-    var provenance = brief.method === 'metadata' ? 'Case metadata only.' : brief.method === 'excerpt' ?
-      'Edited docket excerpts.' : brief.method === 'claude' ? 'Claude summary.' : 'AI-assisted brief.';
     var sources = (item.docket_entries || []).some(function (e) { return e.raw_text; });
     return '<div class="expanded-section">' +
       '<span class="eyebrow">Case Brief</span>' +
@@ -1007,9 +1005,9 @@ document.addEventListener('DOMContentLoaded', async function () {
       (brief.background ? line('Earlier', brief.background.text) : '') +
       line('What this means', brief.effect) +
       line('What remains unclear', brief.limit) +
-      '<div class="case-meta brief-footer"><span>' + escapeHtml(provenance) +
-        (sources ? ' Docket descriptions may be incomplete.' : '') +
-        (item.docket_last_checked ? ' Last checked ' + escapeHtml(formatDate(item.docket_last_checked)) + '.' : '') +
+      '<div class="case-meta brief-footer"><span>' +
+        (sources ? 'Docket descriptions may be incomplete. ' : '') +
+        (item.docket_last_checked ? 'Last checked ' + escapeHtml(formatDate(item.docket_last_checked)) + '.' : '') +
       '</span>' + (sources ? '<button type="button" class="source-link" aria-haspopup="dialog" ' +
         'aria-controls="source-reader">View original entries</button>' : '') + '</div></div>';
   }
