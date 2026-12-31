@@ -39600,5 +39600,139 @@
     },
     "docket_last_checked": "2026-12-29",
     "docket_full_reread": true
+  },
+  {
+    "id": "foskey-v-spotify-usa-inc",
+    "name": "Foskey v. Spotify USA Inc.",
+    "court": "District Court, S.D. Georgia",
+    "court_full": "District Court, S.D. Georgia",
+    "docket_number": "4:26-cv-00385",
+    "courtlistener_docket_id": "75579491",
+    "date_filed": "2026-12-29",
+    "claims": [
+      "copyright infringement",
+      "trademark"
+    ],
+    "legal_theories": [],
+    "status": "active",
+    "procedural_posture": "Case record only",
+    "parties": {
+      "plaintiff": "Foskey",
+      "defendant": "Spotify USA Inc."
+    },
+    "judges": [
+      "R. Stan Baker",
+      "Christopher L. Ray"
+    ],
+    "key_rulings": [],
+    "docket_entries": [],
+    "source": "courtlistener",
+    "courtlistener_url": "https://www.courtlistener.com/docket/75579491/foskey-v-spotify-usa-inc/",
+    "last_updated": "2026-12-31",
+    "discovered_date": "2026-12-31",
+    "brief": {
+      "stage": "unknown",
+      "label": "Case record only",
+      "method": "metadata",
+      "issue": "",
+      "development": "Foskey v. Spotify USA Inc. · December 29, 2026. Only the case record is available.",
+      "effect": "The caption and filing information identify the case.",
+      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
+      "refs": [],
+      "focus": null,
+      "date": null,
+      "latest": null,
+      "count": 0,
+      "coverage": "limited",
+      "status_ref": null,
+      "issue_refs": []
+    },
+    "plain_language_summary": "Foskey v. Spotify USA Inc. · December 29, 2026. Only the case record is available.",
+    "case_intelligence": {
+      "case_theory": "Specific allegations require the underlying filings.",
+      "current_posture": "Case record only",
+      "why_it_matters": "The caption and filing information identify the case.",
+      "latest_change": "Foskey v. Spotify USA Inc. · December 29, 2026. Only the case record is available.",
+      "latest_meaningful_event": "Foskey v. Spotify USA Inc. · December 29, 2026. Only the case record is available.",
+      "latest_meaningful_event_date": null,
+      "claim_category": "unknown",
+      "claims_asserted": [],
+      "ai_conduct_alleged": null,
+      "works_or_data_at_issue": null,
+      "technology_or_model_at_issue": null,
+      "procedural_stage": "unknown",
+      "pending_motion_or_next_event": null,
+      "related_cases": [],
+      "confidence_level": "low",
+      "missing_information": [
+        "The complaint and later filings are needed to assess the allegations and posture."
+      ],
+      "source_references": []
+    }
+  },
+  {
+    "id": "cody-dewayne-king-petitioner-v-united-states",
+    "name": "Cody Dewayne King, Petitioner v. United States",
+    "court": "Supreme Court of the United States",
+    "court_full": "Supreme Court of the United States",
+    "docket_number": "26-807",
+    "courtlistener_docket_id": "75583349",
+    "date_filed": "2026-12-29",
+    "claims": [
+      "copyright infringement"
+    ],
+    "legal_theories": [],
+    "status": "active",
+    "procedural_posture": "Case record only",
+    "parties": {
+      "plaintiff": "Cody Dewayne King, Petitioner",
+      "defendant": "United States"
+    },
+    "judges": [],
+    "key_rulings": [],
+    "docket_entries": [],
+    "source": "courtlistener",
+    "courtlistener_url": "https://www.courtlistener.com/docket/75583349/cody-dewayne-king-petitioner-v-united-states/",
+    "last_updated": "2026-12-31",
+    "discovered_date": "2026-12-31",
+    "brief": {
+      "stage": "unknown",
+      "label": "Case record only",
+      "method": "metadata",
+      "issue": "",
+      "development": "Cody Dewayne King, Petitioner v. United States · December 29, 2026. Only the case record is available.",
+      "effect": "The caption and filing information identify the case.",
+      "limit": "The complaint and later filings are needed to assess the allegations and posture.",
+      "refs": [],
+      "focus": null,
+      "date": null,
+      "latest": null,
+      "count": 0,
+      "coverage": "limited",
+      "status_ref": null,
+      "issue_refs": []
+    },
+    "plain_language_summary": "Cody Dewayne King, Petitioner v. United States · December 29, 2026. Only the case record is available.",
+    "case_intelligence": {
+      "case_theory": "Specific allegations require the underlying filings.",
+      "current_posture": "Case record only",
+      "why_it_matters": "The caption and filing information identify the case.",
+      "latest_change": "Cody Dewayne King, Petitioner v. United States · December 29, 2026. Only the case record is available.",
+      "latest_meaningful_event": "Cody Dewayne King, Petitioner v. United States · December 29, 2026. Only the case record is available.",
+      "latest_meaningful_event_date": null,
+      "claim_category": "unknown",
+      "claims_asserted": [],
+      "ai_conduct_alleged": null,
+      "works_or_data_at_issue": null,
+      "technology_or_model_at_issue": null,
+      "procedural_stage": "unknown",
+      "pending_motion_or_next_event": null,
+      "related_cases": [],
+      "confidence_level": "low",
+      "missing_information": [
+        "The complaint and later filings are needed to assess the allegations and posture."
+      ],
+      "source_references": []
+    }
   }
 ]
