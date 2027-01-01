@@ -2581,14 +2581,417 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "489282922",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "487900767",
+        "date": "2026-11-18",
+        "raw_text": "CASE REFERRED to Magistrate Judge Thomas S. Hixson for Discovery. (shy, COURT STAFF) (Filed on 11/18/2026)",
+        "summary": "“CASE REFERRED to Magistrate Judge Thomas S. Hixson for Discovery. (shy, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "487900767",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "79",
+        "date": "2026-12-14",
+        "raw_text": "Stipulation and Proposed Order",
+        "summary": "CourtListener lists this filing as “Stipulation and Proposed Order”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "489090944",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "78",
+        "date": "2026-12-10",
+        "raw_text": "Stipulation without Proposed Order",
+        "summary": "CourtListener lists this filing as “Stipulation without Proposed Order”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "488705346",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "75",
+        "date": "2026-11-24",
+        "raw_text": "AMENDED COMPLAINT against All Defendants. Filed by Matt Fisher. (Nath, Rohit) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+        "summary": "Matt Fisher filed an amended complaint against all defendants in this action.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486797515",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "75",
+            "quote": "AMENDED COMPLAINT against All Defendants. Filed by Matt Fisher."
+          }
+        ]
+      },
+      {
+        "entry_number": "74",
+        "date": "2026-11-18",
+        "raw_text": "NOTICE OF REFERRAL FOR DISCOVERY. Signed by Judge Thomas S. Hixson on 11/18/2026. (tshlc1, COURT STAFF) (Filed on 11/18/2026) (Entered: 11/18/2026)",
+        "summary": "“NOTICE OF REFERRAL FOR DISCOVERY. Signed by Judge Thomas S. Hixson on 11/18/2026. (tshlc1, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486070893",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "73",
+        "date": "2026-11-17",
+        "raw_text": "ORDER REFERRING CASE for random assignment to a United States Magistrate Judge for Discovery purposes. Signed by Judge Richard Seeborg on 11/17/2026. (klh, COURT STAFF) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "Judge Richard Seeborg referred the case between Ted Entertainment, Inc. and Apple, Inc. to a United States Magistrate Judge for discovery purposes.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485996255",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "73",
+            "quote": "ORDER REFERRING CASE for random assignment to a United States Magistrate Judge for Discovery purposes. Signed by Judge Richard Seeborg on 11/17/2026."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-21834710.). Filed by Ted Entertainment, Inc.."
+          },
+          {
+            "ref": "68",
+            "quote": "Initial Case Management Conference held on 11/5/2026. Parties shall meet and confer and submit a stipulation on discovery limits by 11/13/2026."
+          }
+        ]
+      },
+      {
+        "entry_number": "72",
+        "date": "2026-11-17",
+        "raw_text": "CASE MANAGEMENT SCHEDULING ORDER. Signed by Judge Richard Seeborg on 11/17/2026. Amended Pleadings due by 2/11/2027. Close of Fact Discovery due by 9/24/2027. Designation of Experts due by 11/3/2027.Rebuttal Reports due by 12/17/2027.Close of Expert Discovery due by 1/28/2028.Case Management Statement due by 5/25/2028. Motion for Class Certification due by 2/23/2028. Responses to Motion for Class Certification due by 3/29/2028. Replies to Motion for Class Certification due by 4/19/2028.Motion for Class Certification Hearing set for 5/11/2028 01:30 PM in San Francisco, Courtroom 12, 19th Floor before Judge Richard Seeborg. Further Case Management Conference set for 6/1/2028 10:00 AM before Judge Richard Seeborg in San Francisco, - Videoconference Only. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/rs Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names and emails must be sent to the CRD at rscrd@cand.uscourts.gov no later than 5/30/2028 by 2:00 PM.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (klh, COURT STAFF) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "“CASE MANAGEMENT SCHEDULING ORDER. Signed by Judge Richard Seeborg on 11/17/2026. Amended Pleadings due by 2/11/2027. Close of Fact Discovery due by 9/24/2027. Designation of Experts due by 11/3/2027.Rebuttal…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485996303",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "71",
+        "date": "2026-11-17",
+        "raw_text": "Order. Signed 11/16/2026 by Judge Richard Seeborg granting 70 Motion for Pro Hac Vice for Amy Gregory for Matt Fisher.(klh, COURT STAFF) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "“Order. Signed 11/16/2026 by Judge Richard Seeborg granting 70 Motion for Pro Hac Vice for Amy Gregory for Matt Fisher.(klh, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485989885",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "70",
+        "date": "2026-11-17",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22735189.) filed by Matt Fisher. (Attachments: # 1 Certificate of Good Standing)(Gregory, Amy) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22735189.) filed by Matt Fisher.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485972905",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "69",
+        "date": "2026-11-13",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER JOINT filed by Matt Fisher. (Gervais, Michael) (Filed on 11/13/2026) (Entered: 11/13/2026)",
+        "summary": "Matt Fisher filed a joint stipulation with proposed order regarding discovery limits, as directed by the court at the initial case management conference.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485615134",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "69",
+            "quote": "STIPULATION WITH PROPOSED ORDER JOINT filed by Matt Fisher."
+          },
+          {
+            "ref": "68",
+            "quote": "Parties shall meet and confer and submit a stipulation on discovery limits by 11/13/2026."
+          }
+        ]
+      },
+      {
+        "entry_number": "68",
+        "date": "2026-11-05",
+        "raw_text": "Minute Entry for ZOOM proceedings held before Judge Richard Seeborg: Initial Case Management Conference held on 11/5/2026. Parties shall meet and confer and submit a stipulation on discovery limits by 11/13/2026. Court to issue scheduling order. Zoom Recording Time: Not Recorded/ Not Reported. Total Time: 10:07-10:28 (21 M). Plaintiff Attorney: Michael Gervais, Tom Kherkher, Rohit Nath, Jarrell Ellzey. Defendant Attorney: Andrew Gass, Elana Nightingale Dawson, Josh Simmons. (This is a text-only entry generated by the court. There is no document associated with this entry.) (klh, COURT STAFF) (Date Filed: 11/5/2026) (Entered: 11/05/2026)",
+        "summary": "The court held an initial case management conference with counsel for Ted Entertainment, Inc. and Apple, Inc. and directed the parties to meet and confer and submit a stipulation on discovery limits.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "487900766",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "68",
+            "quote": "Initial Case Management Conference held on 11/5/2026. Parties shall meet and confer and submit a stipulation on discovery limits by 11/13/2026. Court to issue scheduling order."
+          }
+        ]
+      },
+      {
+        "entry_number": "67",
+        "date": "2026-11-05",
+        "raw_text": "Order. Signed 11/5/2026 by Judge Richard Seeborg granting 66 Motion for Pro Hac Vice for Alexander W. Aiken.(klh, COURT STAFF) (Filed on 11/5/2026) (Entered: 11/05/2026)",
+        "summary": "“Order. Signed 11/5/2026 by Judge Richard Seeborg granting 66 Motion for Pro Hac Vice for Alexander W. Aiken.(klh, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "484521402",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "66",
+        "date": "2026-11-04",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22684099.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Attachments: # 1 Certificate of Good Standing)(Aiken, Alexander) (Filed on 11/4/2026) (Entered: 11/04/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22684099.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc..”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "484449474",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "65",
+        "date": "2026-10-30",
+        "raw_text": "CLERK'S NOTICE REQUIRING ADVANCE REGISTRATION OF COUNSEL. Advanced notice is required of counsel who wish to be identified by the court as making an appearance on 11/5/2026 at 10:00 AM.Please submit a joint list of attorney names, and the party(ies) they represent, to rscrd@cand.uscourts.gov no later than 11/3/2026 by 2:00 PM. (This is a text-only entry generated by the court. There is no document associated with this entry.) (klh, COURT STAFF) (Filed on 10/30/2026) (Entered: 10/30/2026)",
+        "summary": "“CLERK'S NOTICE REQUIRING ADVANCE REGISTRATION OF COUNSEL. Advanced notice is required of counsel who wish to be identified by the court as making an appearance on 11/5/2026 at 10:00 AM.Please submit a joint…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "484367100",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "64",
+        "date": "2026-10-29",
+        "raw_text": "JOINT CASE MANAGEMENT STATEMENT AND RULE 26(F) REPORT filed by Matt Fisher. (Gervais, Michael) (Filed on 10/29/2026) (Entered: 10/29/2026)",
+        "summary": "“JOINT CASE MANAGEMENT STATEMENT AND RULE 26(F) REPORT filed by Matt Fisher. (Gervais, Michael)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "483604279",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "63",
+        "date": "2026-10-27",
+        "raw_text": "NOTICE of Voluntary Dismissal by Ted Entertainment, Inc. (Bar-Nissim, Rom) (Filed on 10/27/2026) (Entered: 10/27/2026)",
+        "summary": "Ted Entertainment, Inc. filed a notice of voluntary dismissal of its claims against Apple, Inc.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "483119490",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "63",
+            "quote": "NOTICE of Voluntary Dismissal by Ted Entertainment, Inc."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-21834710.). Filed by Ted Entertainment, Inc."
+          }
+        ]
+      },
+      {
+        "entry_number": "59",
+        "date": "2026-10-05",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on Oct. 1, 2026 before Judge Richard Seeborg by Apple, Inc., for Court Reporter Megan Strawn. (Simmons, Joshua) (Filed on 10/5/2026) (Entered: 10/05/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on Oct. 1, 2026 before Judge Richard Seeborg by Apple, Inc., for Court Reporter Megan Strawn. (Simmons, Joshua)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480596432",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "58",
+        "date": "2026-10-02",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on October 1, 2026 before Judge Richard Seeborg by Matt Fisher, Ted Entertainment, Inc., for Court Reporter Megan Strawn. (McCollum, Morgan) (Filed on 10/2/2026) (Entered: 10/02/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on October 1, 2026 before Judge Richard Seeborg by Matt Fisher, Ted Entertainment, Inc., for Court Reporter Megan Strawn. (McCollum, Morgan)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480333300",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "53",
+        "date": "2026-09-25",
+        "raw_text": "Order. Signed 9/25/2026 by Judge Richard Seeborg granting 52 Motion for Pro Hac Vice for Justin A. Nelson.(klh, COURT STAFF) (Filed on 9/25/2026) (Entered: 09/25/2026)",
+        "summary": "“Order. Signed 9/25/2026 by Judge Richard Seeborg granting 52 Motion for Pro Hac Vice for Justin A. Nelson.(klh, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479483552",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "52",
+        "date": "2026-09-24",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22509836.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Attachments: # 1 Exhibit Certificate of Good Standing in the Supreme Court of Texas, # 2 Exhibit Certificate of Good Standing in the District of Columbia Bar)(Nelson, Justin) (Filed on 9/24/2026) (Entered: 09/24/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22509836.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc..”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479339385",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "51",
+        "date": "2026-09-24",
+        "raw_text": "CLERK'S NOTICE REQUIRING ADVANCE REGISTRATION OF COUNSEL.Advanced notice is required of counsel who wish to be identified by the court as making an appearance or will be participating in the argument at the in-person hearing on 10/1/2026 at 2:30 PM. Please submit a joint list of attorney names, and the party(ies) they represent, to rscrd@cand.uscourts.gov no later than 9/29/2026 by 2:00 PM. (This is a text-only entry generated by the court. There is no document associated with this entry.) (klh, COURT STAFF) (Filed on 9/24/2026) (Entered: 09/24/2026)",
+        "summary": "“CLERK'S NOTICE REQUIRING ADVANCE REGISTRATION OF COUNSEL.Advanced notice is required of counsel who wish to be identified by the court as making an appearance or will be participating in the argument at the…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480189000",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "50",
+        "date": "2026-09-23",
+        "raw_text": "NOTICE of Voluntary Dismissal CORRECTION OF DOCKET # 49 by Golfholics, Inc. (Nath, Rohit) (Filed on 9/23/2026) (Entered: 09/23/2026)",
+        "summary": "Golfholics, Inc. filed a notice of voluntary dismissal as a correction of an earlier docket entry.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479202942",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "50",
+            "quote": "NOTICE of Voluntary Dismissal CORRECTION OF DOCKET # 49 by Golfholics, Inc."
+          }
+        ]
+      },
+      {
+        "entry_number": "49",
+        "date": "2026-09-23",
+        "raw_text": "PLEASE DISREGARD. FILED IN ERROR. See 50 NOTICE of Voluntary Dismissal by Golfholics, Inc. (Nath, Rohit) (Filed on 9/23/2026) Modified on 9/24/2026 (klh, COURT STAFF). (Entered: 09/23/2026)",
+        "summary": "“PLEASE DISREGARD. FILED IN ERROR. See 50 NOTICE of Voluntary Dismissal by Golfholics, Inc. (Nath, Rohit)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479161938",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "48",
+        "date": "2026-09-21",
+        "raw_text": "CLERK'S NOTICE RE TIME CHANGE. Motion Hearing as to 35 MOTION to Dismiss Amended Complaint set for 10/1/2026 at 1:30 PM will now be heard at 02:30 PM in San Francisco, Courtroom 12, 19th Floor before Judge Richard Seeborg. (This is a text-only entry generated by the court. There is no document associated with this entry.)(Related documents(s) 35 )(klh, COURT STAFF) (Filed on 9/21/2026) (Entered: 09/21/2026)",
+        "summary": "“CLERK'S NOTICE RE TIME CHANGE. Motion Hearing as to 35 MOTION to Dismiss Amended Complaint set for 10/1/2026 at 1:30 PM will now be heard at 02:30 PM in San Francisco, Courtroom 12, 19th Floor before Judge…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480188998",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "47",
+        "date": "2026-09-09",
+        "raw_text": "REPLY (re 35 MOTION to Dismiss Amended Complaint ) filed byApple, Inc.. (Cendali, Dale) (Filed on 9/9/2026) (Entered: 09/09/2026)",
+        "summary": "Apple, Inc. filed a reply in support of its motion to dismiss the amended complaint filed by Ted Entertainment, Inc.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477460006",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "47",
+            "quote": "REPLY (re 35 MOTION to Dismiss Amended Complaint ) filed byApple, Inc.."
+          },
+          {
+            "ref": "35",
+            "quote": "MOTION to Dismiss Amended Complaint filed by Apple, Inc.."
+          },
+          {
+            "ref": "29",
+            "quote": "AMENDED COMPLAINT against All Defendants. Filed by Ted Entertainment, Inc.."
+          },
+          {
+            "ref": "46",
+            "quote": "OPPOSITION/RESPONSE (re 35 MOTION to Dismiss Amended Complaint ) filed byMatt Fisher, Golfholics, Inc., Ted Entertainment, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "39",
+        "date": "2026-08-06",
+        "raw_text": "CLERKS NOTICE CONTINUING CASE MGMT CONFERENCE AND SETTING ZOOM HEARING. Case Management Statement due by 10/29/2026. Initial Case Management Conference set for 8/20/2026 is continued to 11/5/2026 10:00 AM before Judge Richard Seeborg in San Francisco, - Videoconference Only. This proceeding will be held via a Zoom webinar.Webinar Access: All counsel, members of the public, and media may access the webinar information at https://www.cand.uscourts.gov/rs Court Appearances: Advanced notice is required of counsel or parties who wish to be identified by the court as making an appearance or will be participating in the argument at the hearing. A list of names and emails must be sent to the CRD at rscrd@cand.uscourts.gov no later than 11/3/2026 by 2:00 PM.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited.Zoom Guidance and Setup: https://cand.uscourts.gov/zoom. (This is a text-only entry generated by the court. There is no document associated with this entry.) (klh, COURT STAFF) (Filed on 8/6/2026) (Entered: 08/06/2026)",
+        "summary": "“CLERKS NOTICE CONTINUING CASE MGMT CONFERENCE AND SETTING ZOOM HEARING. Case Management Statement due by 10/29/2026. Initial Case Management Conference set for 8/20/2026 is continued to 11/5/2026 10:00 AM…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "473814012",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "31",
+        "date": "2026-07-21",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22240072.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Kherkher, Tom) (Filed on 7/21/2026) (Entered: 07/21/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22240072.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Kherkher, Tom)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "471654974",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "30",
+        "date": "2026-07-21",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22240046.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Ellzey, Jarrett) (Filed on 7/21/2026) (Entered: 07/21/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22240046.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Ellzey, Jarrett)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "471655048",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "29",
+        "date": "2026-07-14",
+        "raw_text": "AMENDED COMPLAINT against All Defendants. Filed by Ted Entertainment, Inc.. (Bar-Nissim, Rom) (Filed on 7/14/2026) (Entered: 07/14/2026)",
+        "summary": "Ted Entertainment, Inc. filed an amended complaint against all defendants.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "470748395",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "29",
+            "quote": "AMENDED COMPLAINT against All Defendants. Filed by Ted Entertainment, Inc.."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-21834710.). Filed by Ted Entertainment, Inc.."
+          }
+        ]
+      },
+      {
+        "entry_number": "14",
+        "date": "2026-05-14",
+        "raw_text": "STIPULATION To Extend Defendant Apple Inc.'s Time to Respond to Complaint filed by Ted Entertainment, Inc.. (Bar-Nissim, Rom) (Filed on 5/14/2026) (Entered: 05/14/2026)",
+        "summary": "Ted Entertainment, Inc. filed a stipulation to extend defendant Apple Inc.'s time to respond to the complaint.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "464095293",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "14",
+            "quote": "STIPULATION To Extend Defendant Apple Inc.'s Time to Respond to Complaint filed by Ted Entertainment, Inc."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against All Defendants ( Filing fee $ 405, receipt number ACANDC-21834710.). Filed by Ted Entertainment, Inc."
+          }
+        ]
+      },
+      {
+        "entry_number": "13",
+        "date": "2026-05-07",
+        "raw_text": "CERTIFICATE OF SERVICE by Ted Entertainment, Inc. re 4 Summons Issued, 1 Complaint, 6 Consent/Declination to Proceed Before a US Magistrate Judge, 2 Proposed Summons, 7 Clerk's Notice of Impending Reassignment - Text Only,,, 10 Order of Recusal, 5 Initial Case Management Scheduling Order with ADR Deadlines (Bar-Nissim, Rom) (Filed on 5/7/2026) (Entered: 05/07/2026)",
+        "summary": "“CERTIFICATE OF SERVICE by Ted Entertainment, Inc. re 4 Summons Issued, 1 Complaint, 6 Consent/Declination to Proceed Before a US Magistrate Judge, 2 Proposed Summons, 7 Clerk's Notice of Impending Reassignment…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "463349100",
+        "summary_method": "excerpt"
       }
     ],
     "plain_language_summary": "Dec 15, 2026 · “ORDER by Judge Thomas S. Hixson Granting 79 NOTICE OF AGREEMENT AND JOINT STIPULATION. (amg, COURT STAFF)”",
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/73145933/ted-entertainment-inc-v-apple-inc/",
-    "last_updated": "2026-12-20",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-05-27",
-    "docket_last_checked": "2026-12-28",
+    "docket_last_checked": "2027-01-01",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -2650,7 +3053,7 @@
       ],
       "date": "2026-12-15",
       "latest": "2026-12-15",
-      "count": 51,
+      "count": 82,
       "status_ref": null,
       "coverage": "partial",
       "background": {
@@ -2664,8 +3067,7 @@
         ],
         "date": "2026-10-09"
       }
-    },
-    "docket_full_reread": true
+    }
   },
   {
     "id": "chicken-soup-for-the-soul-llc-v-meta-platforms-inc",
@@ -12261,7 +12663,7 @@
     "courtlistener_url": "https://www.courtlistener.com/docket/72505829/bmg-rights-management-us-llc-v-anthropic-pbc/",
     "last_updated": "2027-01-01",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-27",
+    "docket_last_checked": "2027-01-01",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
       "current_posture": "Court entry",
@@ -12332,9 +12734,7 @@
         ],
         "date": "2026-11-11"
       }
-    },
-    "docket_full_reread": true,
-    "docket_backlog": true
+    }
   },
   {
     "id": "anthropic-pbc-v-u-s-department-of-war",
@@ -16190,7 +16590,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Two motions denied",
+    "procedural_posture": "Court entry",
     "parties": {
       "plaintiff": "Doe 1",
       "defendant": "X.AI Corp."
@@ -16534,34 +16934,745 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "489285215",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "110",
+        "date": "2026-12-01",
+        "raw_text": "Transcript",
+        "summary": "CourtListener lists this filing as “Transcript”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "487454032",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "107",
+        "date": "2026-10-26",
+        "raw_text": "NOTICE by Stability AI U.S. Services Corporation, Stability AI, Inc. of Withdrawal of Motion to Sever [ECF No. 77]. (Chaput, Isaac) (Filed on 10/26/2026) (Entered: 10/26/2026)",
+        "summary": "“NOTICE by Stability AI U.S. Services Corporation, Stability AI, Inc. of Withdrawal of Motion to Sever [ECF No. 77]. (Chaput, Isaac)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482883872",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "106",
+        "date": "2026-10-23",
+        "raw_text": "ORDER Granting 104 Stipulation to Sever Stability and Consolidate and Coordinate Actions as to X.AI. Signed by Judge P. Casey Pitts on 10/23/2026. (nmc, COURT STAFF) (Filed on 10/23/2026) (Entered: 10/23/2026)",
+        "summary": "“ORDER Granting 104 Stipulation to Sever Stability and Consolidate and Coordinate Actions as to X.AI. Signed by Judge P. Casey Pitts on 10/23/2026. (nmc, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482685480",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "105",
+        "date": "2026-10-23",
+        "raw_text": "Notice of Withdrawal of Motion to Consolidate Actions (Martin, Annika) (Filed on 10/23/2026) (Entered: 10/23/2026)",
+        "summary": "“Notice of Withdrawal of Motion to Consolidate Actions (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482685531",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "104",
+        "date": "2026-10-22",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER TO SEVER STABILITY AND CONSOLIDATE AND COORDINATE ACTIONS AS TO X.AI filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. (Martin, Annika) (Filed on 10/22/2026) (Entered: 10/22/2026)",
+        "summary": "“STIPULATION WITH PROPOSED ORDER TO SEVER STABILITY AND CONSOLIDATE AND COORDINATE ACTIONS AS TO X.AI filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482570588",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "103",
+        "date": "2026-10-22",
+        "raw_text": "ORDER REGARDING PLAINTIFF'S MOTION FOR APPOINTMENT OF INTERIM CO-LEAD COUNSEL. Signed by Judge P. Casey Pitts on 10/22/2026. (nmc, COURT STAFF) (Filed on 10/22/2026) (Entered: 10/22/2026)",
+        "summary": "The court issued an order regarding plaintiffs' motion for appointment of interim co-lead counsel.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482552220",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "103",
+            "quote": "ORDER REGARDING PLAINTIFF'S MOTION FOR APPOINTMENT OF INTERIM CO-LEAD COUNSEL. Signed by Judge P. Casey Pitts on 10/22/2026."
+          }
+        ]
+      },
+      {
+        "entry_number": "98",
+        "date": "2026-10-16",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 10/15/2026 before Judge P. Casey Pitts by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5, for Court Reporter Summer Fisher. (Martin, Annika) (Filed on 10/16/2026) (Entered: 10/16/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 10/15/2026 before Judge P. Casey Pitts by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5, for Court Reporter Summer Fisher. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481845167",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "97",
+        "date": "2026-10-16",
+        "raw_text": "TRANSCRIPT ORDER for proceedings held on 10/15/2026 before Judge P. Casey Pitts by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC, for Court Reporter Summer Fisher. (Sawyer, Adrian) (Filed on 10/16/2026) (Entered: 10/16/2026)",
+        "summary": "“TRANSCRIPT ORDER for proceedings held on 10/15/2026 before Judge P. Casey Pitts by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC, for Court Reporter Summer Fisher. (Sawyer, Adrian)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481804423",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "77",
+        "date": "2026-10-09",
+        "raw_text": "MOTION to Sever BASED ON IMPROPER JOINDER OF DEFENDANTS (Fed. R. Civ. P. 20, 21) filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. Motion Hearing set for 12/10/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. Responses due by 10/23/2026. Replies due by 10/30/2026. (Attachments: # 1 Proposed Order)(Chaput, Isaac) (Filed on 10/9/2026) (Entered: 10/09/2026)",
+        "summary": "“MOTION to Sever BASED ON IMPROPER JOINDER OF DEFENDANTS (Fed. R. Civ. P. 20, 21) filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. Motion Hearing set for 12/10/2026 10:00 AM in San Jose,…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481173284",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "76",
+        "date": "2026-10-09",
+        "raw_text": "ORDER Granting 73 Administrative Motion for Leave to File Joint Sur-Reply. Signed by Judge P. Casey Pitts on 10/9/2026. (nmc, COURT STAFF) (Filed on 10/9/2026) (Entered: 10/09/2026)",
+        "summary": "“ORDER Granting 73 Administrative Motion for Leave to File Joint Sur-Reply. Signed by Judge P. Casey Pitts on 10/9/2026. (nmc, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481166873",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "75",
+        "date": "2026-10-09",
+        "raw_text": "MOTION to Consolidate Cases filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Motion Hearing set for 11/19/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. Responses due by 10/23/2026. Replies due by 10/30/2026. (Attachments: # 1 Declaration DECLARATION OF ZACHARY YURIK IN SUPPORT OF PLAINTIFFS' MOTION TO CONSOLIDATE ACTIONS, # 2 Proposed Order [PROPOSED] ORDER GRANTING MOTION TO CONSOLIDATE ACTIONS)(Phillips, Taleah) (Filed on 10/9/2026) (Entered: 10/09/2026)",
+        "summary": "“MOTION to Consolidate Cases filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Motion Hearing set for 11/19/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. Responses due by 10/23/2026.…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481162960",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "74",
+        "date": "2026-10-08",
+        "raw_text": "MOTION to Consolidate Cases filed by Jane Doe 2, Jane Doe 3, Jane Doe 1, Jane Doe 4, Jane Doe 5. Motion Hearing set for 11/19/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. Responses due by 10/22/2026. Replies due by 10/29/2026. (Attachments: # 1 Declaration of Annika K. Martin, # 2 Proposed Order)(Martin, Annika) (Filed on 10/8/2026) (Entered: 10/08/2026)",
+        "summary": "“MOTION to Consolidate Cases filed by Jane Doe 2, Jane Doe 3, Jane Doe 1, Jane Doe 4, Jane Doe 5. Motion Hearing set for 11/19/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts.…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481056367",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "73",
+        "date": "2026-10-08",
+        "raw_text": "ADMINISTRATIVE MOTION FOR LEAVE TO FILE SUR-REPLY AND PLAINTIFFS' AGREED PROPOSAL FOR RESOLUTION OF MOTION TO APPOINT INTERIM CO-LEAD CLASS COUNSEL re 41 MOTION to Appoint Lead Plaintiff and Lead Counsel filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Responses due by 10/13/2026. (Attachments: # 1 Annika K. Martin Declaration, # 2 Proposed Order)(Martin, Annika) (Filed on 10/8/2026) (Entered: 10/08/2026)",
+        "summary": "“ADMINISTRATIVE MOTION FOR LEAVE TO FILE SUR-REPLY AND PLAINTIFFS' AGREED PROPOSAL FOR RESOLUTION OF MOTION TO APPOINT INTERIM CO-LEAD CLASS COUNSEL re 41 MOTION to Appoint Lead Plaintiff and Lead Counsel filed…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481051396",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "72",
+        "date": "2026-10-08",
+        "raw_text": "JOINT CASE MANAGEMENT STATEMENT filed by Jane Doe 2, Jane Doe 3, Jane Doe 1, Jane Doe 4, Jane Doe 5. (Martin, Annika) (Filed on 10/8/2026) (Entered: 10/08/2026)",
+        "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Jane Doe 2, Jane Doe 3, Jane Doe 1, Jane Doe 4, Jane Doe 5. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481038669",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "71",
+        "date": "2026-10-08",
+        "raw_text": "ADMINISTRATIVE MOTION to Continue Initial Case Management Conference filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. Responses due by 10/13/2026. (Attachments: # 1 Declaration of Isaac D. Chaput, # 2 Proposed Order)(Chaput, Isaac) (Filed on 10/8/2026) (Entered: 10/08/2026)",
+        "summary": "“ADMINISTRATIVE MOTION to Continue Initial Case Management Conference filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. Responses due by 10/13/2026.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481022466",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "69",
+        "date": "2026-09-29",
+        "raw_text": "ORDER Granting 66 Stipulation Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene. Signed by Judge P. Casey Pitts on 9/29/2026.Motion Hearing set for 10/15/2026 at 02:00 PM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. (nmc, COURT STAFF) (Filed on 9/29/2026) (Entered: 09/29/2026)",
+        "summary": "“ORDER Granting 66 Stipulation Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene. Signed by Judge P. Casey Pitts on 9/29/2026.Motion Hearing set for…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479844535",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "68",
+        "date": "2026-09-28",
+        "raw_text": "NOTICE of Appearance filed by Sarah Robin London on behalf of Jane Doe 1 (London, Sarah) (Filed on 9/28/2026) (Entered: 09/28/2026)",
+        "summary": "“NOTICE of Appearance filed by Sarah Robin London on behalf of Jane Doe 1 (London, Sarah)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480939893",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "67",
+        "date": "2026-09-28",
+        "raw_text": "Declaration of Dena C. Sharp in Support of 66 STIPULATION WITH PROPOSED ORDER Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene filed byJane Doe 1. (Related document(s) 66 ) (Sharp, Dena) (Filed on 9/28/2026) (Entered: 09/28/2026)",
+        "summary": "“Declaration of Dena C. Sharp in Support of 66 STIPULATION WITH PROPOSED ORDER Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene filed byJane Doe 1.…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479677665",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "66",
+        "date": "2026-09-28",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene filed by Jane Doe 1. (Sharp, Dena) (Filed on 9/28/2026) (Entered: 09/28/2026)",
+        "summary": "“STIPULATION WITH PROPOSED ORDER Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene filed by Jane Doe 1. (Sharp, Dena)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479658853",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "65",
+        "date": "2026-09-25",
+        "raw_text": "CLERK'S NOTICE RESETTING MOTION HEARING Motion Hearing as to 49 Motion For Order Directing Preservation of Evidence previously set for 10/8/2026 is RESETfor 10/15/2026 at 02:00 PM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. (This is a text-only entry generated by the court. There is no document associated with this entry.), Set/Reset Deadlines (lrt, COURT STAFF) (Filed on 9/25/2026) (Entered: 09/25/2026)",
+        "summary": "“CLERK'S NOTICE RESETTING MOTION HEARING Motion Hearing as to 49 Motion For Order Directing Preservation of Evidence previously set for 10/8/2026 is RESETfor 10/15/2026 at 02:00 PM in San Jose, Courtroom 8, 4th…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480939892",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "64",
+        "date": "2026-09-25",
+        "raw_text": "CLERK'S NOTICE ADVANCING HEARING ON MOTIONS TO INTERVENE. Motion Hearing as to 53, 54 Motions to Intervene previously set for 10/22/2026 is ADVANCED to 10/1/2026 at 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. The Court will hear arguments on the Motion to Appoint Lead Plaintiff and Lead Counsel (ECF No. 41 ) and the Motions to Intervene (ECF Nos. 53, 54 ) on 10/1/2026 at 10:00 AM. (This is a text-only entry generated by the court. There is no document associated with this entry.), Set/Reset Deadlines (lrt, COURT STAFF) (Filed on 9/25/2026) (Entered: 09/25/2026)",
+        "summary": "“CLERK'S NOTICE ADVANCING HEARING ON MOTIONS TO INTERVENE. Motion Hearing as to 53, 54 Motions to Intervene previously set for 10/22/2026 is ADVANCED to 10/1/2026 at 10:00 AM in San Jose, Courtroom 8, 4th Floor…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480939891",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "59",
+        "date": "2026-09-17",
+        "raw_text": "Rule 7.1 Disclosures by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC (Sawyer, Adrian) (Filed on 9/17/2026) (Entered: 09/17/2026)",
+        "summary": "“Rule 7.1 Disclosures by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC (Sawyer, Adrian)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "478456697",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "58",
+        "date": "2026-09-17",
+        "raw_text": "OPPOSITION/RESPONSE (re 49 MOTION For Order Directing Preservation of Evidence ) filed bySpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC. (Attachments: # 1 Declaration of Joel Kurtzberg, # 2 Exhibit 1, # 3 Exhibit 2, # 4 Exhibit 3)(Sawyer, Adrian) (Filed on 9/17/2026) (Entered: 09/17/2026)",
+        "summary": "SpaceXAI Corp, SpaceXAI LLC, and X.AI Holdings LLC filed an opposition to plaintiffs' motion for an order directing preservation of evidence.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "478456700",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "58",
+            "quote": "OPPOSITION/RESPONSE (re 49 MOTION For Order Directing Preservation of Evidence ) filed bySpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC."
+          },
+          {
+            "ref": "49",
+            "quote": "MOTION For Order Directing Preservation of Evidence filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5."
+          }
+        ]
+      },
+      {
+        "entry_number": "57",
+        "date": "2026-09-17",
+        "raw_text": "NOTICE of Appearance filed by Adrian Sawyer on behalf of SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC (Sawyer, Adrian) (Filed on 9/17/2026) (Entered: 09/17/2026)",
+        "summary": "“NOTICE of Appearance filed by Adrian Sawyer on behalf of SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC (Sawyer, Adrian)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479408006",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "56",
+        "date": "2026-09-17",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22482836.) filed by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC. (Attachments: # 1 Certificate of Good Standing)(Torres, Ivan) (Filed on 9/17/2026) (Entered: 09/17/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22482836.) filed by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "478454958",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "55",
+        "date": "2026-09-17",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22482827.) filed by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC. (Attachments: # 1 Certificate of Good Standing)(Kurtzberg, Joel) (Filed on 9/17/2026) (Entered: 09/17/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22482827.) filed by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "478454968",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "52",
+        "date": "2026-09-10",
+        "raw_text": "NOTICE by Jane Doe 1 Motion to Relate Cases (Attachments: # 1 Declaration, # 2 Proposed Order)(Gonzalez, Marco) (Filed on 9/10/2026) (Entered: 09/10/2026)",
+        "summary": "“NOTICE by Jane Doe 1 Motion to Relate Cases”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477597599",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "51",
+        "date": "2026-09-08",
+        "raw_text": "ORDER Granting 50 Joint Stipulation re Extension to File Response. Signed by Judge P. Casey Pitts on 9/8/2026. (nmc, COURT STAFF) (Filed on 9/8/2026) (Entered: 09/08/2026)",
+        "summary": "“ORDER Granting 50 Joint Stipulation re Extension to File Response. Signed by Judge P. Casey Pitts on 9/8/2026. (nmc, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477214305",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "50",
+        "date": "2026-09-04",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER re 41 MOTION to Appoint Lead Plaintiff and Lead Counsel Extending Response Deadline (Joint Stipulation) filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. (Attachments: # 1 Declaration of Annika K. Martin in Support of Extending Deadline)(Martin, Annika) (Filed on 9/4/2026) (Entered: 09/04/2026)",
+        "summary": "“STIPULATION WITH PROPOSED ORDER re 41 MOTION to Appoint Lead Plaintiff and Lead Counsel Extending Response Deadline (Joint Stipulation) filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477039841",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "49",
+        "date": "2026-09-03",
+        "raw_text": "MOTION For Order Directing Preservation of Evidence filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Motion Hearing set for 10/8/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. Responses due by 9/17/2026. Replies due by 9/24/2026. (Attachments: # 1 Annika K. Martin Declaration in Support of Preservation Order with Exhibits, # 2 Proposed Preservation Order)(Martin, Annika) (Filed on 9/3/2026) (Entered: 09/03/2026)",
+        "summary": "“MOTION For Order Directing Preservation of Evidence filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Motion Hearing set for 10/8/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "476852523",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "48",
+        "date": "2026-08-27",
+        "raw_text": "NOTICE by Jane Doe 1 of Filing of Administrative Motion to Consider Whether Cases Should Be Related (Attachments: # 1 Exhibit A)(Polk, Adam) (Filed on 8/27/2026) (Entered: 08/27/2026)",
+        "summary": "“NOTICE by Jane Doe 1 of Filing of Administrative Motion to Consider Whether Cases Should Be Related”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "476109077",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "47",
+        "date": "2026-08-27",
+        "raw_text": "Corporate Disclosure Statement by Stability AI U.S. Services Corporation, Stability AI, Inc. identifying Corporate Parent Stability AI, Inc. for Stability AI U.S. Services Corporation. (Chaput, Isaac) (Filed on 8/27/2026) (Entered: 08/27/2026)",
+        "summary": "“Corporate Disclosure Statement by Stability AI U.S. Services Corporation, Stability AI, Inc. identifying Corporate Parent Stability AI, Inc. for Stability AI U.S. Services Corporation. (Chaput, Isaac)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "476106628",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "46",
+        "date": "2026-08-27",
+        "raw_text": "STIPULATION REGARDING DEADLINE FOR DEFENDANTS RESPONSES TO PLAINTIFFS COMPLAINT filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. (Chaput, Isaac) (Filed on 8/27/2026) (Entered: 08/27/2026)",
+        "summary": "“STIPULATION REGARDING DEADLINE FOR DEFENDANTS RESPONSES TO PLAINTIFFS COMPLAINT filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. (Chaput, Isaac)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "476105790",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "45",
+        "date": "2026-08-27",
+        "raw_text": "NOTICE of Appearance filed by Cecilia Bobbitt on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Bobbitt, Cecilia) (Filed on 8/27/2026) (Entered: 08/27/2026)",
+        "summary": "“NOTICE of Appearance filed by Cecilia Bobbitt on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Bobbitt, Cecilia)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477172592",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "44",
+        "date": "2026-08-27",
+        "raw_text": "NOTICE of Appearance filed by Isaac Daniel Chaput on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Chaput, Isaac) (Filed on 8/27/2026) (Entered: 08/27/2026)",
+        "summary": "“NOTICE of Appearance filed by Isaac Daniel Chaput on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Chaput, Isaac)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477172591",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "43",
+        "date": "2026-08-27",
+        "raw_text": "NOTICE of Appearance filed by Emily Johnson Henn on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Henn, Emily) (Filed on 8/27/2026) (Entered: 08/27/2026)",
+        "summary": "“NOTICE of Appearance filed by Emily Johnson Henn on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Henn, Emily)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477172590",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "42",
+        "date": "2026-08-25",
+        "raw_text": "NOTICE of Appearance filed by Elizabeth Joan Cabraser on behalf of Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5 (Cabraser, Elizabeth) (Filed on 8/25/2026) (Entered: 08/25/2026)",
+        "summary": "“NOTICE of Appearance filed by Elizabeth Joan Cabraser on behalf of Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5 (Cabraser, Elizabeth)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477172589",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "41",
+        "date": "2026-08-24",
+        "raw_text": "MOTION to Appoint Lead Plaintiff and Lead Counsel filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Motion Hearing set for 10/1/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. Responses due by 9/8/2026. Replies due by 9/15/2026. (Attachments: # 1 Declaration of Annika K. Martin, # 2 Exhibit 1 - Beasley Allen Firm Resume, # 3 Exhibit 2 - Miles Bio, # 4 Exhibit 3 - Hawthorne Bio, # 5 Exhibit 4 - Evans Bio)(Martin, Annika) (Filed on 8/24/2026) (Entered: 08/24/2026)",
+        "summary": "“MOTION to Appoint Lead Plaintiff and Lead Counsel filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Motion Hearing set for 10/1/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "475639797",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "40",
+        "date": "2026-08-24",
+        "raw_text": "NOTICE by Jane Doe I - NOTICE of Filing of Administrative Motion to Consider Whether Cases Should Be Related (Salahi, Yaman) (Filed on 8/24/2026) (Entered: 08/24/2026)",
+        "summary": "“NOTICE by Jane Doe I - NOTICE of Filing of Administrative Motion to Consider Whether Cases Should Be Related (Salahi, Yaman)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "475634328",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "39",
+        "date": "2026-08-12",
+        "raw_text": "SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. Stability AI U.S. Services Corporation served on 8/6/2026, answer due 8/27/2026. (Martin, Annika) (Filed on 8/12/2026) (Entered: 08/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. Stability AI U.S. Services Corporation served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "474258098",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "38",
+        "date": "2026-08-12",
+        "raw_text": "SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. Stability AI, Inc. served on 8/6/2026, answer due 8/27/2026. (Martin, Annika) (Filed on 8/12/2026) (Entered: 08/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. Stability AI, Inc. served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "474258120",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "37",
+        "date": "2026-08-12",
+        "raw_text": "SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI Corp. served on 8/6/2026, answer due 8/27/2026. (Martin, Annika) (Filed on 8/12/2026) (Entered: 08/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI Corp. served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "474258132",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "36",
+        "date": "2026-08-12",
+        "raw_text": "SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI LLC served on 8/6/2026, answer due 8/27/2026. (Martin, Annika) (Filed on 8/12/2026) (Entered: 08/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI LLC served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "474256225",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "35",
+        "date": "2026-08-12",
+        "raw_text": "SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI Holdings LLC served on 8/6/2026, answer due 8/27/2026. (Martin, Annika) (Filed on 8/12/2026) (Entered: 08/12/2026)",
+        "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI Holdings LLC served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "474256290",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "34",
+        "date": "2026-08-07",
+        "raw_text": "ORDER Granting *as modified* 33 Administrative Motion to Continue Initial Case Management Conference. Signed by Judge P. Casey Pitts on 8/7/2026. Joint Case Management Statement due by 10/8/2026. Initial Case Management Conference set for 10/15/2026 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. (nmc, COURT STAFF) (Filed on 8/7/2026) (Entered: 08/07/2026)",
+        "summary": "“ORDER Granting *as modified* 33 Administrative Motion to Continue Initial Case Management Conference. Signed by Judge P. Casey Pitts on 8/7/2026. Joint Case Management Statement due by 10/8/2026. Initial Case…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "473706429",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "33",
+        "date": "2026-08-05",
+        "raw_text": "ADMINISTRATIVE MOTION to Continue the Initial Case Management Conference filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Responses due by 8/10/2026. (Attachments: # 1 Proposed Order)(Martin, Annika) (Filed on 8/5/2026) (Entered: 08/05/2026)",
+        "summary": "“ADMINISTRATIVE MOTION to Continue the Initial Case Management Conference filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Responses due by 8/10/2026.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "473419335",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "32",
+        "date": "2026-08-04",
+        "raw_text": "Summons Issued as to Stability AI U.S. Services Corporation, Stability AI, Inc., X.AI Corp., X.AI Holdings LLC, X.AI LLC. (jnk, COURT STAFF) (Filed on 8/4/2026) (Entered: 08/04/2026)",
+        "summary": "“Summons Issued as to Stability AI U.S. Services Corporation, Stability AI, Inc., X.AI Corp., X.AI Holdings LLC, X.AI LLC. (jnk, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "473241535",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "31",
+        "date": "2026-08-03",
+        "raw_text": "ORDER Granting Administrative Motion to Proceed Under Pseudonym. Signed by Judge P. Casey Pitts on 8/3/2026. (nmc, COURT STAFF) (Filed on 8/3/2026) (Entered: 08/03/2026)",
+        "summary": "“ORDER Granting Administrative Motion to Proceed Under Pseudonym. Signed by Judge P. Casey Pitts on 8/3/2026. (nmc, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "473070365",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "29",
+        "date": "2026-07-07",
+        "raw_text": "Certificate of Interested Entities by Jane Doe 4, Jane Doe 5 (Martin, Annika) (Filed on 7/7/2026) (Entered: 07/07/2026)",
+        "summary": "“Certificate of Interested Entities by Jane Doe 4, Jane Doe 5 (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "470025459",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "28",
+        "date": "2026-07-07",
+        "raw_text": "Proposed Summons. (Martin, Annika) (Filed on 7/7/2026) (Entered: 07/07/2026)",
+        "summary": "“Proposed Summons. (Martin, Annika)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "470021184",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "27",
+        "date": "2026-07-07",
+        "raw_text": "ADMINISTRATIVE MOTION TO PROCEED UNDER PSEUDONYM filed by Jane Doe 4, Jane Doe 5. Responses due by 7/13/2026. (Attachments: # 1 Proposed Order)(Martin, Annika) (Filed on 7/7/2026) (Entered: 07/07/2026)",
+        "summary": "“ADMINISTRATIVE MOTION TO PROCEED UNDER PSEUDONYM filed by Jane Doe 4, Jane Doe 5. Responses due by 7/13/2026.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "470021401",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "26",
+        "date": "2026-07-07",
+        "raw_text": "AMENDED COMPLAINT against X.AI Corp., X.AI LLC. Filed by Jane Doe 1, Jane Doe 3, Jane Doe 2, Jane Doe 4, Jane Doe 5. (Attachments: # 1 Redline Complaint)(Martin, Annika) (Filed on 7/7/2026) (Entered: 07/07/2026)",
+        "summary": "“AMENDED COMPLAINT against X.AI Corp., X.AI LLC. Filed by Jane Doe 1, Jane Doe 3, Jane Doe 2, Jane Doe 4, Jane Doe 5.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "469947223",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "25",
+        "date": "2026-06-17",
+        "raw_text": "ORDER GRANTING ADMINISTRATIVE MOTION FOR EXTENSION TO SERVE SUMMONS AND COMPLAINT re 23 ADMINISTRATIVE MOTION for Extension of Time to Serve Summons and Complaint filed by Jane Doe 2, Jane Doe 1, Jane Doe 3. Signed by Judge P. Casey Pitts on 06/17/2026. (erm, COURT STAFF) (Filed on 6/17/2026) (Entered: 06/17/2026)",
+        "summary": "“ORDER GRANTING ADMINISTRATIVE MOTION FOR EXTENSION TO SERVE SUMMONS AND COMPLAINT re 23 ADMINISTRATIVE MOTION for Extension of Time to Serve Summons and Complaint filed by Jane Doe 2, Jane Doe 1, Jane Doe 3.…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "467939683",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "24",
+        "date": "2026-06-16",
+        "raw_text": "CLERK'S NOTICE CONTINUING Initial Case Management Conference set for 6/18/2026, to 8/13/2026, at 01:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case Management Statement due by 8/6/2026. (This is a text-only entry generated by the court. There is no document associated with this entry.) (lmh, COURT STAFF) (Filed on 6/16/2026). (Entered: 06/16/2026)",
+        "summary": "“CLERK'S NOTICE CONTINUING Initial Case Management Conference set for 6/18/2026, to 8/13/2026, at 01:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case Management Statement due by 8/6/2026. (This is a…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "471106090",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-06-12",
+        "raw_text": "ADMINISTRATIVE MOTION for Extension of Time to Serve Summons and Complaint filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 6/16/2026. (Attachments: # 1 Declaration of Annika K. Martin, # 2 Proposed Order)(Martin, Annika) (Filed on 6/12/2026). (Entered: 06/12/2026)",
+        "summary": "“ADMINISTRATIVE MOTION for Extension of Time to Serve Summons and Complaint filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 6/16/2026.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "467334041",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-06-10",
+        "raw_text": "RE-NOTICE OF ADMINISTRATIVE MOTION Proceed Under Pseudonym re 4 ADMINISTRATIVE MOTION Proceed Under Pseudonym Re-Notice filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 6/15/2026. (Attachments: # 1 Motion to Proceed under Pseudonym, # 2 Proposed Order)(Martin, Annika) (Filed on 6/10/2026) Modified text on 6/12/2026 (dhm, COURT STAFF). (Entered: 06/10/2026)",
+        "summary": "“RE-NOTICE OF ADMINISTRATIVE MOTION Proceed Under Pseudonym re 4 ADMINISTRATIVE MOTION Proceed Under Pseudonym Re-Notice filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 6/15/2026.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "467020791",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "21",
+        "date": "2026-06-09",
+        "raw_text": "NOTICE of Appearance filed by Michelle A. Lamy on behalf of Jane Doe 1, Jane Doe 2, Jane Doe 3 (Lamy, Michelle) (Filed on 6/9/2026) (Entered: 06/09/2026)",
+        "summary": "“NOTICE of Appearance filed by Michelle A. Lamy on behalf of Jane Doe 1, Jane Doe 2, Jane Doe 3 (Lamy, Michelle)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "471106089",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "12",
+        "date": "2026-03-20",
+        "raw_text": "CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because a party has not consented to the jurisdiction of a Magistrate Judge. You will be informed by separate notice of the district judge to whom this case is reassigned. ALL HEARING DATES PRESENTLY SCHEDULED BEFORE THE CURRENT MAGISTRATE JUDGE ARE VACATED AND WILL BE RE-NOTICED FOR HEARING BEFORE THE JUDGE TO WHOM THIS CASE IS REASSIGNED. This is a text only docket entry; there is no document associated with this notice. (lmh, COURT STAFF) (Filed on 3/20/2026) (Entered: 03/20/2026)",
+        "summary": "“CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because a party has not consented to the jurisdiction…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "458332062",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-03-19",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21775478.) Filing fee previously paid on 03/19/2026 filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. (Attachments: # 1 Certificate of Good Standing)(Martin, Annika) (Filed on 3/19/2026) (Entered: 03/19/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21775478.) Filing fee previously paid on 03/19/2026 filed by Jane Doe 1, Jane Doe 2, Jane Doe 3.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457888007",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-03-19",
+        "raw_text": "CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by Jane Doe 1, Jane Doe 2, Jane Doe 3.. (Baehr-Jones, Vanessa) (Filed on 3/19/2026) (Entered: 03/19/2026)",
+        "summary": "“CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by Jane Doe 1, Jane Doe 2, Jane Doe 3.. (Baehr-Jones, Vanessa)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457877971",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-03-19",
+        "raw_text": "Certificate of Interested Entities by Jane Doe 1, Jane Doe 2, Jane Doe 3 (Baehr-Jones, Vanessa) (Filed on 3/19/2026) (Entered: 03/19/2026)",
+        "summary": "“Certificate of Interested Entities by Jane Doe 1, Jane Doe 2, Jane Doe 3 (Baehr-Jones, Vanessa)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457878018",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-03-19",
+        "raw_text": "Administrative Motion to Relate by Jane Doe 1, Jane Doe 2, Jane Doe 3 (Attachments: # 1 Proposed Order, # 2 Certificate/Proof of Service)(Baehr-Jones, Vanessa) (Filed on 3/19/2026) Modified on 3/20/2026 (anj, COURT STAFF). (Entered: 03/19/2026)",
+        "summary": "“Administrative Motion to Relate by Jane Doe 1, Jane Doe 2, Jane Doe 3”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457870023",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-03-18",
+        "raw_text": "TEXT-ONLY ORDER by Judge Susan van Keulen on 3/18/2026: The 3 Administrative Motion to Relate Case is TERMINATED WITHOUT PREJUDICE. Pursuant to Civil Local Rule 3-12(b), a motion to relate cases is to be filed in the lowest-numbered case, with a copy of the motion filed in each apparently related action using the Notice (Other) event in ECF. (This is a text-only entry generated by the court. There is no document associated with this entry.) (svklc1, COURT STAFF) (Filed on 3/18/2026) (Entered: 03/18/2026)",
+        "summary": "“TEXT-ONLY ORDER by Judge Susan van Keulen on 3/18/2026: The 3 Administrative Motion to Relate Case is TERMINATED WITHOUT PREJUDICE. Pursuant to Civil Local Rule 3-12(b), a motion to relate cases is to be filed…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457795711",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-03-17",
+        "raw_text": "Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 6/9/2026. Initial Case Management Conference set for 6/16/2026 09:30 AM in San Jose, - Videoconference Only. (anj, COURT STAFF) (Filed on 3/17/2026) (Entered: 03/17/2026)",
+        "summary": "“Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 6/9/2026. Initial Case Management Conference set for 6/16/2026 09:30 AM in San Jose, - Videoconference Only. (anj,…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457453989",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-03-17",
+        "raw_text": "Case assigned to Magistrate Judge Susan van Keulen. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A New Civil Case at http://cand.uscourts.gov/ecf/caseopening.Standing orders can be downloaded from the court's web page at www.cand.uscourts.gov/judges. Upon receipt, the summons will be issued and returned electronically. A scheduling order will be sent by Notice of Electronic Filing (NEF) within two business days. Consent/Declination due by 3/31/2026. (mkh, COURT STAFF) (Filed on 3/17/2026) (Entered: 03/17/2026)",
+        "summary": "“Case assigned to Magistrate Judge Susan van Keulen. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457621815",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-03-16",
+        "raw_text": "ADMINISTRATIVE MOTION Proceed Under Pseudonym filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 3/20/2026. (Attachments: # 1 Proposed Order)(Baehr-Jones, Vanessa) (Filed on 3/16/2026) (Entered: 03/16/2026)",
+        "summary": "“ADMINISTRATIVE MOTION Proceed Under Pseudonym filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 3/20/2026.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457365151",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-03-16",
+        "raw_text": "MOTION to Relate Case filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. (Attachments: # 1 Certificate/Proof of Service, # 2 Proposed Order)(Baehr-Jones, Vanessa) (Filed on 3/16/2026) (Entered: 03/16/2026)",
+        "summary": "“MOTION to Relate Case filed by Jane Doe 1, Jane Doe 2, Jane Doe 3.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457285132",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-03-16",
+        "raw_text": "Proposed Summons. (Attachments: # 1 Proposed Summons - X.AI LLC)(Baehr-Jones, Vanessa) (Filed on 3/16/2026) (Entered: 03/16/2026)",
+        "summary": "“Proposed Summons.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457285256",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-03-16",
+        "raw_text": "COMPLAINT with Jury Demand against X.AI Corp., X.AI LLC ( Filing fee $ 405, receipt number ACANDC-21757506.). Filed by Jane Doe 1, Jane Doe 3, Jane Doe 2. (Baehr-Jones, Vanessa) (Filed on 3/16/2026) Modified on 3/17/2026 (anj, COURT STAFF). (Entered: 03/16/2026)",
+        "summary": "“COMPLAINT with Jury Demand against X.AI Corp., X.AI LLC ( Filing fee $ 405, receipt number ACANDC-21757506.). Filed by Jane Doe 1, Jane Doe 3, Jane Doe 2. (Baehr-Jones, Vanessa)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "457281375",
+        "summary_method": "excerpt"
       }
     ],
-    "plain_language_summary": "Oct 15, 2026 · After hearing argument, Judge Pitts denied both the request for an evidence preservation order and the request to pause the case pending a transfer decision.",
+    "plain_language_summary": "Oct 23, 2026 · “ORDER Granting 104 Stipulation to Sever Stability and Consolidate and Coordinate Actions as to X.AI. Signed by Judge P. Casey Pitts on 10/23/2026. (nmc, COURT STAFF)”",
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/72495765/doe-1-v-xai-corp/",
-    "last_updated": "2026-12-17",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-06-06",
-    "docket_last_checked": "2026-12-27",
+    "docket_last_checked": "2027-01-01",
     "case_intelligence": {
-      "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Two motions denied",
-      "why_it_matters": "The defendants did not secure their requested temporary pause. The court also declined to issue the requested preservation order.",
-      "latest_change": "After hearing argument, Judge Pitts denied both the request for an evidence preservation order and the request to pause the case pending a transfer decision.",
-      "latest_meaningful_event": "After hearing argument, Judge Pitts denied both the request for an evidence preservation order and the request to pause the case pending a transfer decision.",
-      "latest_meaningful_event_date": "2026-10-15",
+      "case_theory": "The complaint includes a jury demand.",
+      "current_posture": "Court entry",
+      "why_it_matters": "The entry records court activity.",
+      "latest_change": "“ORDER Granting 104 Stipulation to Sever Stability and Consolidate and Coordinate Actions as to X.AI. Signed by Judge P. Casey Pitts on 10/23/2026. (nmc, COURT STAFF)”",
+      "latest_meaningful_event": "“ORDER Granting 104 Stipulation to Sever Stability and Consolidate and Coordinate Actions as to X.AI. Signed by Judge P. Casey Pitts on 10/23/2026. (nmc, COURT STAFF)”",
+      "latest_meaningful_event_date": "2026-10-23",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
       "works_or_data_at_issue": null,
       "technology_or_model_at_issue": null,
-      "procedural_stage": "significant_ruling",
+      "procedural_stage": "unknown",
       "pending_motion_or_next_event": null,
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The hearing entry gives no reasons for the denials and does not decide the underlying transfer question."
+        "The order or minutes are needed to determine the precise scope and effect."
       ],
       "source_references": [
+        {
+          "entry_number": "1",
+          "date": "2026-03-16"
+        },
         {
           "entry_number": "70",
           "date": "2026-10-07"
@@ -16569,30 +17680,42 @@
         {
           "entry_number": "96",
           "date": "2026-10-15"
+        },
+        {
+          "entry_number": "106",
+          "date": "2026-10-23"
         }
       ]
     },
     "brief": {
-      "label": "Two motions denied",
-      "stage": "significant_ruling",
-      "method": "record",
-      "issue": "",
-      "issue_refs": [],
-      "development": "After hearing argument, Judge Pitts denied both the request for an evidence preservation order and the request to pause the case pending a transfer decision.",
-      "effect": "The defendants did not secure their requested temporary pause. The court also declined to issue the requested preservation order.",
-      "limit": "The hearing entry gives no reasons for the denials and does not decide the underlying transfer question.",
-      "focus": "96",
-      "refs": [
-        "96",
-        "70"
+      "label": "Court entry",
+      "stage": "unknown",
+      "method": "excerpt",
+      "issue": "The complaint includes a jury demand.",
+      "issue_refs": [
+        "1"
       ],
-      "date": "2026-10-15",
+      "development": "“ORDER Granting 104 Stipulation to Sever Stability and Consolidate and Coordinate Actions as to X.AI. Signed by Judge P. Casey Pitts on 10/23/2026. (nmc, COURT STAFF)”",
+      "effect": "The entry records court activity.",
+      "limit": "The order or minutes are needed to determine the precise scope and effect.",
+      "focus": "106",
+      "refs": [
+        "106"
+      ],
+      "date": "2026-10-23",
       "latest": "2026-12-14",
-      "count": 42,
+      "count": 111,
       "status_ref": null,
-      "coverage": "partial"
-    },
-    "docket_full_reread": true
+      "coverage": "partial",
+      "background": {
+        "text": "After hearing argument, Judge Pitts denied both the request for an evidence preservation order and the request to pause the case pending a transfer decision.",
+        "refs": [
+          "96",
+          "70"
+        ],
+        "date": "2026-10-15"
+      }
+    }
   },
   {
     "id": "semantic-engines-llc-v-microsoft-corporation",
@@ -19673,11 +20796,112 @@
         "summary": "“Minute Entry for proceedings held by Zoom before Magistrate Judge Sallie Kim: Scheduling Conference held on 12/8/2026. Settlement Conference set for 1/21/2027 at 9:30 AM in San Francisco, Courtroom C, 15th…”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "37",
+        "date": "2026-12-28",
+        "raw_text": "Notice of Change of Address",
+        "summary": "CourtListener lists this filing as “Notice of Change of Address”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490593232",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "34",
+        "date": "2026-11-25",
+        "raw_text": "NOTICE OF VIDEO SCHEDULING CONFERENCE FOR SETTLEMENT CONFERENCE. Scheduling Conference set for 12/8/2026 at 9:00 AM in San Francisco - Videoconference Only before Magistrate Judge Sallie Kim. Signed by Judge Sallie Kim on 11/25/2026. (bxl, COURT STAFF) (Filed on 11/25/2026) (Entered: 11/25/2026)",
+        "summary": "“NOTICE OF VIDEO SCHEDULING CONFERENCE FOR SETTLEMENT CONFERENCE. Scheduling Conference set for 12/8/2026 at 9:00 AM in San Francisco - Videoconference Only before Magistrate Judge Sallie Kim. Signed by Judge…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486979154",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "32",
+        "date": "2026-11-13",
+        "raw_text": "ORDER REFERRING CASE to Magistrate Judge Kim for Settlement. Signed by Judge Vince Chhabria on 11/13/2026. (bxs, COURT STAFF) (Filed on 11/13/2026) (Entered: 11/13/2026)",
+        "summary": "“ORDER REFERRING CASE to Magistrate Judge Kim for Settlement. Signed by Judge Vince Chhabria on 11/13/2026. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485599592",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "24",
+        "date": "2026-09-29",
+        "raw_text": "Corporate Disclosure Statement by Abnormal AI, Inc. identifying Other Affiliate Greylock Partners, Other Affiliate Menlo Ventures for Abnormal AI, Inc.. (Kim, Phillip) (Filed on 9/29/2026) (Entered: 09/29/2026)",
+        "summary": "“Corporate Disclosure Statement by Abnormal AI, Inc. identifying Other Affiliate Greylock Partners, Other Affiliate Menlo Ventures for Abnormal AI, Inc.. (Kim, Phillip)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "479866269",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-09-08",
+        "raw_text": "Order by Judge Vince Chhabria granting 22 Motion for Pro Hac Vice as to Sydney Cooper. (bxs, COURT STAFF) (Filed on 9/8/2026) (Entered: 09/08/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 22 Motion for Pro Hac Vice as to Sydney Cooper. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477233147",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-09-08",
+        "raw_text": "MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22431806.) filed by Anthropic, PBC. (Attachments: # 1 Certificate of Good Standing)(Cooper, Sydney) (Filed on 9/8/2026) (Entered: 09/08/2026)",
+        "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22431806.) filed by Anthropic, PBC.”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477228417",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "21",
+        "date": "2026-09-04",
+        "raw_text": "Order by Judge Vince Chhabria granting 20 Stipulation REGARDING EXTENSION OF PARTIES DEADLINES TO FILE ADR CERTIFICATIONS, MEET AND CONFER PURSUANT TO FED. R. CIV. P. 26(f), AND MAKE INITIAL DISCLOSURES. (bxs, COURT STAFF) (Filed on 9/4/2026) (Entered: 09/04/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 20 Stipulation REGARDING EXTENSION OF PARTIES DEADLINES TO FILE ADR CERTIFICATIONS, MEET AND CONFER PURSUANT TO FED. R. CIV. P. 26(f), AND MAKE INITIAL DISCLOSURES. (bxs,…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477053991",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "20",
+        "date": "2026-09-02",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER filed by Abnormal AI, Inc.. (Attachments: # 1 Declaration OF PHILLIP L. KIM IN SUPPORT OF STIPULATION AND [PROPOSED] ORDER REGARDING EXTENSION OF PARTIES DEADLINES TO FILE ADR CERTIFICATIONS, MEET AND CONFER PURSUANT TO FED. R. CIV. P. 26(f), AND MAKE INITIAL DISCLOSURES)(Kim, Phillip) (Filed on 9/2/2026) (Entered: 09/02/2026)",
+        "summary": "“STIPULATION WITH PROPOSED ORDER filed by Abnormal AI, Inc..”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "476746347",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "18",
+        "date": "2026-08-10",
+        "raw_text": "Order by Judge Vince Chhabria granting 17 Stipulation Regarding Acceptance of Service and Defendant's Deadline to Respond to the Complaint. (bxs, COURT STAFF) (Filed on 8/10/2026) (Entered: 08/10/2026)",
+        "summary": "“Order by Judge Vince Chhabria granting 17 Stipulation Regarding Acceptance of Service and Defendant's Deadline to Respond to the Complaint. (bxs, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "473912739",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "17",
+        "date": "2026-07-23",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER Regarding Acceptance of Service and Defendant's Deadline to Respond to the Complaint filed by Anthropic, PBC. (Liou, Joyce) (Filed on 7/23/2026) (Entered: 07/23/2026)",
+        "summary": "“STIPULATION WITH PROPOSED ORDER Regarding Acceptance of Service and Defendant's Deadline to Respond to the Complaint filed by Anthropic, PBC. (Liou, Joyce)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "471963653",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/73566709/anthropic-pbc-v-abnormal-ai-inc/",
-    "last_updated": "2026-12-10",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-07-06",
     "case_intelligence": {
       "case_theory": "Anthropic alleges trademark infringement, unfair competition and false designation of origin.",
@@ -19718,7 +20942,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Abnormal AI answered Anthropic’s trademark and unfair competition complaint, Judge Kim scheduled a settlement conference for January 21, 2027.",
-    "docket_last_checked": "2026-12-29",
+    "docket_last_checked": "2027-01-01",
     "brief": {
       "label": "Conference scheduled",
       "stage": "motion_practice",
@@ -19738,12 +20962,11 @@
         "35"
       ],
       "date": "2026-12-08",
-      "latest": "2026-12-08",
-      "count": 28,
+      "latest": "2026-12-28",
+      "count": 38,
       "status_ref": null,
       "coverage": "partial"
-    },
-    "docket_full_reread": true
+    }
   },
   {
     "id": "hachette-book-group-inc-v-google-llc",
@@ -27405,11 +28628,103 @@
             "quote": "Initial Case Management Conference held on 12/16/2026.Parties to file a joint statement regarding the use of a special master by 1/11/2027. Further Case Management Conference set for 3/10/2027 at 01:30 PM in San Jose, - Videoconference Only."
           }
         ]
+      },
+      {
+        "entry_number": "62",
+        "date": "2026-12-23",
+        "raw_text": "Notice (Other)",
+        "summary": "CourtListener lists this filing as “Notice (Other)”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490303963",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "61",
+        "date": "2026-12-18",
+        "raw_text": "Transcript",
+        "summary": "CourtListener lists this filing as “Transcript”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "489662902",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "57",
+        "date": "2026-12-11",
+        "raw_text": "NOTICE of Withdrawal filed by Grace Yu-Ting Yang, no longer appearing on behalf of Benjamin Mann in this case (Yang, Grace) (Filed on 12/11/2026) (Entered: 12/11/2026)",
+        "summary": "“NOTICE of Withdrawal filed by Grace Yu-Ting Yang, no longer appearing on behalf of Benjamin Mann in this case (Yang, Grace)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "489474361",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "56",
+        "date": "2026-12-11",
+        "raw_text": "NOTICE of Withdrawal filed by Grace Yu-Ting Yang, no longer appearing on behalf of Dario Amodei in this case (Yang, Grace) (Filed on 12/11/2026) (Entered: 12/11/2026)",
+        "summary": "“NOTICE of Withdrawal filed by Grace Yu-Ting Yang, no longer appearing on behalf of Dario Amodei in this case (Yang, Grace)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "489474360",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "53",
+        "date": "2026-11-24",
+        "raw_text": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options regarding Benjamin Mann (Yang, Grace) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+        "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options regarding Benjamin Mann (Yang, Grace)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486860351",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "52",
+        "date": "2026-11-24",
+        "raw_text": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options regarding Dario Amodei (Yang, Grace) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+        "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options regarding Dario Amodei (Yang, Grace)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486860361",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "51",
+        "date": "2026-11-24",
+        "raw_text": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options on Behalf of SMP Plaintiffs (Hailey, Nicholas) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+        "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options on Behalf of SMP Plaintiffs (Hailey, Nicholas)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486756956",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "50",
+        "date": "2026-11-24",
+        "raw_text": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options on behalf of WCM Plaintiffs (Hailey, Nicholas) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+        "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options on behalf of WCM Plaintiffs (Hailey, Nicholas)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486757032",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "44",
+        "date": "2026-10-16",
+        "raw_text": "NOTICE of Filing Objection to Joint Case Management Statement Filed in Related Cases by Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music Royalty Fund III, LP, Round Hill Royalty Fund III Plus, LP, GFP Co-Invest, LP, RH Carlin Holdings LLC (Attachments: # 1 Exhibit A)(Busch, Richard) (Filed on 10/16/2026) Modified on 10/21/2026 (kmg, COURT STAFF). (Entered: 10/16/2026)",
+        "summary": "“NOTICE of Filing Objection to Joint Case Management Statement Filed in Related Cases by Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "481870310",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/74720572/sony-music-publishing-us-llc-v-anthropic-pbc/",
-    "last_updated": "2026-12-17",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-08-29",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
@@ -27450,7 +28765,7 @@
       ]
     },
     "plain_language_summary": "Dec 16, 2026 · The court held an initial case management conference and directed the parties to file a joint statement regarding the use of a special master, with a further case management conference scheduled.",
-    "docket_last_checked": "2026-12-28",
+    "docket_last_checked": "2027-01-01",
     "brief": {
       "label": "Case schedule",
       "stage": "motion_practice",
@@ -27465,8 +28780,8 @@
         "58"
       ],
       "date": "2026-12-16",
-      "latest": "2026-12-17",
-      "count": 53,
+      "latest": "2026-12-23",
+      "count": 62,
       "status_ref": null,
       "coverage": "partial",
       "background": {
@@ -27478,8 +28793,7 @@
         ],
         "date": "2026-11-12"
       }
-    },
-    "docket_full_reread": true
+    }
   },
   {
     "id": "gerencia-360-music-inc-v-suno-inc",
@@ -28240,11 +29554,242 @@
         "summary": "“MOTION to Dismiss the Amended Complaint by Suno, Inc..(Gass, Andrew)”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "41",
+        "date": "2026-12-11",
+        "raw_text": "Extension of Time",
+        "summary": "CourtListener lists this filing as “Extension of Time”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "488832754",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "37",
+        "date": "2026-12-02",
+        "raw_text": "AFFIDAVIT in Support re 36 MOTION for Extension of Time to January 8, 2027 to Respond to Amended Complaint and for Order Setting a Briefing Schedule and Page Limits filed by Suno, Inc.. (Gass, Andrew) (Entered: 12/02/2026)",
+        "summary": "Suno, Inc. filed an affidavit in support of its motion for an extension of time to respond to the amended complaint and for an order setting a briefing schedule and page limits.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "487646525",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "37",
+            "quote": "AFFIDAVIT in Support re 36 MOTION for Extension of Time to January 8, 2027 to Respond to Amended Complaint and for Order Setting a Briefing Schedule and Page Limits filed by Suno, Inc."
+          },
+          {
+            "ref": "36",
+            "quote": "MOTION for Extension of Time to January 8, 2027 to Respond to Amended Complaint and for Order Setting a Briefing Schedule and Page Limits by Suno, Inc."
+          },
+          {
+            "ref": "33",
+            "quote": "AMENDED COMPLAINT (FIRST) against Unknown Defendants, Suno, Inc.Filed by William Pollak, Andrew Choi, Reichel Carleton Lewis Kealiinaniaimokuokalani, David Longstreth, Julia Coln Craig, Joyce Moore, Emily Strayer, Carl Craig, Laurel Mass, Lydia Loveless"
+          }
+        ]
+      },
+      {
+        "entry_number": "36",
+        "date": "2026-12-02",
+        "raw_text": "MOTION for Extension of Time to January 8, 2027 to Respond to Amended Complaint and for Order Setting a Briefing Schedule and Page Limits by Suno, Inc..(Gass, Andrew) (Entered: 12/02/2026)",
+        "summary": "Suno, Inc. moved for an extension of time to respond to the amended complaint filed by plaintiffs and for an order setting a briefing schedule and page limits.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "487646529",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "36",
+            "quote": "MOTION for Extension of Time to January 8, 2027 to Respond to Amended Complaint and for Order Setting a Briefing Schedule and Page Limits by Suno, Inc."
+          },
+          {
+            "ref": "33",
+            "quote": "AMENDED COMPLAINT (FIRST) against Unknown Defendants, Suno, Inc.Filed by William Pollak, Andrew Choi, Reichel Carleton Lewis Kealiinaniaimokuokalani, David Longstreth, Julia Coln Craig, Joyce Moore, Emily Strayer, Carl Craig, Laurel Mass, Lydia Loveless"
+          },
+          {
+            "ref": "34",
+            "quote": "In light of Plaintiff's Amended Complaint, Defendant Suno, Inc.'s Motion to Dismiss [Dkt. 29] is DENIED."
+          }
+        ]
+      },
+      {
+        "entry_number": "35",
+        "date": "2026-11-30",
+        "raw_text": "NOTICE of Withdrawal of Appearance by Lucy Prather (Prather, Lucy) (Entered: 11/30/2026)",
+        "summary": "“NOTICE of Withdrawal of Appearance by Lucy Prather (Prather, Lucy)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "487260850",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "32",
+        "date": "2026-11-03",
+        "raw_text": "NOTICE of Appearance by Brent Murphy on behalf of Suno, Inc. (Murphy, Brent) (Entered: 11/03/2026)",
+        "summary": "“NOTICE of Appearance by Brent Murphy on behalf of Suno, Inc. (Murphy, Brent)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "484300237",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "26",
+        "date": "2026-10-28",
+        "raw_text": "NOTICE of Appearance by Brittany N. Lovejoy on behalf of Suno, Inc. (Lovejoy, Brittany) (Entered: 10/28/2026)",
+        "summary": "“NOTICE of Appearance by Brittany N. Lovejoy on behalf of Suno, Inc. (Lovejoy, Brittany)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "483282286",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "25",
+        "date": "2026-10-28",
+        "raw_text": "NOTICE of Appearance by Joseph Wetzel on behalf of Suno, Inc. (Wetzel, Joseph) (Entered: 10/28/2026)",
+        "summary": "“NOTICE of Appearance by Joseph Wetzel on behalf of Suno, Inc. (Wetzel, Joseph)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "483282292",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "24",
+        "date": "2026-10-28",
+        "raw_text": "NOTICE of Appearance by Andrew Gass on behalf of Suno, Inc. (Gass, Andrew) (Entered: 10/28/2026)",
+        "summary": "“NOTICE of Appearance by Andrew Gass on behalf of Suno, Inc. (Gass, Andrew)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "483282318",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-10-28",
+        "raw_text": "District Judge Angel Kelley: ELECTRONIC ORDER entered APPROVING re 21 Stipulation Regarding Motion to Dismiss Briefing Schedule and Page Limits. Defendant's motion to dismiss shall be filed by November 3, 2026; Plaintiff's opposition shall be filed by December 1, 2026; and Defendant's reply shall be filed by December 15, 2026.Any future request for an extension of time shall be made by motion. (MAL) (Entered: 10/28/2026)",
+        "summary": "“District Judge Angel Kelley: ELECTRONIC ORDER entered APPROVING re 21 Stipulation Regarding Motion to Dismiss Briefing Schedule and Page Limits. Defendant's motion to dismiss shall be filed by November 3,…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "484286344",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-10-28",
+        "raw_text": "District Judge Angel Kelley: ELECTRONIC ORDER entered GRANTING 20 Motion for Leave to Appear Pro Hac Vice Added Andrew M. Gass, Joseph R. Wetzel, and Brittany N. Lovejoy. Attorneys admitted Pro Hac Vice must have an individual PACER account, not a shared firm account, to electronically file in the District of Massachusetts. To register for a PACER account, go the Pacer website at https://pacer.uscourts.gov/register-account. You must put the docket number under ADDITIONAL FILER INFORMATION on your form when registering or it will be rejected.Pro Hac Vice Admission Request Instructions https://www.mad.uscourts.gov/caseinfo/nextgen-pro-hac-vice.htm.A Notice of Appearance must be entered on the docket by the newly admitted attorney. (CEH) (Entered: 10/28/2026)",
+        "summary": "“District Judge Angel Kelley: ELECTRONIC ORDER entered GRANTING 20 Motion for Leave to Appear Pro Hac Vice Added Andrew M. Gass, Joseph R. Wetzel, and Brittany N. Lovejoy. Attorneys admitted Pro Hac Vice must…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "484286342",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "21",
+        "date": "2026-10-27",
+        "raw_text": "STIPULATION Regarding Motion to Dismiss Briefing Schedule and Page Limits by Suno, Inc.. (Fellig, Shloime) (Entered: 10/27/2026)",
+        "summary": "Suno, Inc. filed a stipulation regarding the briefing schedule and page limits for a motion to dismiss.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "483055926",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "21",
+            "quote": "STIPULATION Regarding Motion to Dismiss Briefing Schedule and Page Limits by Suno, Inc."
+          }
+        ]
+      },
+      {
+        "entry_number": "20",
+        "date": "2026-10-27",
+        "raw_text": "MOTION for Leave to Appear Pro Hac Vice for admission of Andrew M. Gass, Joseph R. Wetzel, and Brittany N. Lovejoy Filing fee: $ 375, receipt number AMADC-12140780 by Suno, Inc.. (Attachments: # 1 Exhibit Certification of Andrew M. Gass in Support of Motion for Admission Pro Hac Vice, # 2 Exhibit Certification of Joseph R. Wetzel in Support of Motion for Admission Pro Hac Vice, # 3 Exhibit Certification of Brittany N. Lovejoy in Support of Motion for Admission Pro Hac Vice)(Fellig, Shloime) (Entered: 10/27/2026)",
+        "summary": "“MOTION for Leave to Appear Pro Hac Vice for admission of Andrew M. Gass, Joseph R. Wetzel, and Brittany N. Lovejoy Filing fee: $ 375, receipt number AMADC-12140780 by Suno, Inc..”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482989622",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "19",
+        "date": "2026-10-05",
+        "raw_text": "District Judge Angel Kelley: ORDER entered. Standing Order Regarding Motion Practice. (CEH) (Entered: 10/05/2026)",
+        "summary": "District Judge Angel Kelley entered a Standing Order Regarding Motion Practice.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480539992",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "19",
+            "quote": "District Judge Angel Kelley: ORDER entered. Standing Order Regarding Motion Practice."
+          }
+        ]
+      },
+      {
+        "entry_number": "18",
+        "date": "2026-10-05",
+        "raw_text": "ELECTRONIC NOTICE of Case Assignment. District Judge Angel Kelley assigned to case. If the trial Judge issues an Order of Reference of any matter in this case to a Magistrate Judge, the matter will be transmitted to Magistrate Judge Paul G. Levenson. (JAM) (Entered: 10/05/2026)",
+        "summary": "“ELECTRONIC NOTICE of Case Assignment. District Judge Angel Kelley assigned to case. If the trial Judge issues an Order of Reference of any matter in this case to a Magistrate Judge, the matter will be…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482473910",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "17",
+        "date": "2026-10-05",
+        "raw_text": "Refusal to Consent to Proceed Before a US Magistrate Judge. . (Austin, Audrey) (Entered: 10/05/2026)",
+        "summary": "“Refusal to Consent to Proceed Before a US Magistrate Judge. . (Austin, Audrey)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480502220",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "16",
+        "date": "2026-10-01",
+        "raw_text": "CORPORATE DISCLOSURE STATEMENT by Suno, Inc.. (Fellig, Shloime) (Entered: 10/01/2026)",
+        "summary": "“CORPORATE DISCLOSURE STATEMENT by Suno, Inc.. (Fellig, Shloime)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480228839",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "15",
+        "date": "2026-10-01",
+        "raw_text": "NOTICE of Appearance by Shloime Fellig on behalf of Suno, Inc. (Fellig, Shloime) (Entered: 10/01/2026)",
+        "summary": "“NOTICE of Appearance by Shloime Fellig on behalf of Suno, Inc. (Fellig, Shloime)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "480228842",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "14",
+        "date": "2026-09-11",
+        "raw_text": "WAIVER OF SERVICE Returned Executed by David Lowery, Jason Isbell, Guy Forsyth, Eduardo Calle. Suno, Inc. waiver sent on 9/4/2026, answer due 11/3/2026. (Austin, Audrey) (Entered: 09/11/2026)",
+        "summary": "“WAIVER OF SERVICE Returned Executed by David Lowery, Jason Isbell, Guy Forsyth, Eduardo Calle. Suno, Inc. waiver sent on 9/4/2026, answer due 11/3/2026. (Austin, Audrey)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "477651814",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "12",
+        "date": "2026-09-03",
+        "raw_text": "NOTICE of Appearance by Lucy Prather on behalf of Eduardo Calle, Guy Forsyth, Jason Isbell, David Lowery (Prather, Lucy) (Entered: 09/03/2026)",
+        "summary": "“NOTICE of Appearance by Lucy Prather on behalf of Eduardo Calle, Guy Forsyth, Jason Isbell, David Lowery (Prather, Lucy)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "476877729",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/74728439/lowery-v-suno-inc/",
-    "last_updated": "2026-12-10",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-09-01",
     "case_intelligence": {
       "case_theory": "Which complaint is at issue? The second motion targets the version filed on November 24.",
@@ -28285,7 +29830,7 @@
       ]
     },
     "plain_language_summary": "Dec 8, 2026 · After Lowery amended the complaint, Judge Kelley denied Suno’s first dismissal motion. Suno then filed a new motion challenging the amended complaint.",
-    "docket_last_checked": "2026-12-27",
+    "docket_last_checked": "2027-01-01",
     "brief": {
       "label": "Renewed dismissal motion",
       "stage": "motion_to_dismiss",
@@ -28307,12 +29852,11 @@
         "39"
       ],
       "date": "2026-12-08",
-      "latest": "2026-12-08",
-      "count": 21,
+      "latest": "2026-12-11",
+      "count": 40,
       "status_ref": null,
       "coverage": "partial"
-    },
-    "docket_full_reread": true
+    }
   },
   {
     "id": "many-worlds-2t-innovations-llc-v-openai-opco-llc",
@@ -30248,11 +31792,21 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "488748318",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "27",
+        "date": "2026-10-23",
+        "raw_text": "District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting 26 Motion for Leave to Appear Pro Hac Vice Added Mariah N. Rivera. Attorneys admitted Pro Hac Vice must have an individual upgraded PACER account, not a shared firm account, to electronically file in the District of Massachusetts. Counsel may need to link their CM/ECF account to their upgraded individual pacer account. Instructions on how to link CM/ECF accounts to upgraded pacer account can be found at https://www.mad.uscourts.gov/caseinfo/nextgen-current-pacer-accounts.htm#link-account. (CAM) (Entered: 10/23/2026)",
+        "summary": "“District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting 26 Motion for Leave to Appear Pro Hac Vice Added Mariah N. Rivera. Attorneys admitted Pro Hac Vice must have an individual upgraded PACER…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "483637233",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/74812464/umg-recordings-inc-v-suno-inc/",
-    "last_updated": "2026-12-14",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-09-18",
     "case_intelligence": {
       "case_theory": "The docket includes a copyright filing report.",
@@ -30297,7 +31851,7 @@
       ]
     },
     "plain_language_summary": "Dec 11, 2026 · Plaintiffs filed a sur-reply in further partial opposition to Suno, Inc.'s motion to stay.",
-    "docket_last_checked": "2026-12-27",
+    "docket_last_checked": "2027-01-01",
     "brief": {
       "label": "Briefing",
       "stage": "motion_practice",
@@ -30316,7 +31870,7 @@
       ],
       "date": "2026-12-11",
       "latest": "2026-12-11",
-      "count": 47,
+      "count": 48,
       "status_ref": null,
       "coverage": "partial",
       "background": {
@@ -30328,8 +31882,7 @@
         ],
         "date": "2026-12-10"
       }
-    },
-    "docket_full_reread": true
+    }
   },
   {
     "id": "exactojoin-llc-v-asrock-incorporation",
@@ -33253,11 +34806,141 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "489029205",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "13",
+        "date": "2026-12-09",
+        "raw_text": "STIPULATION JOINT STIPULATION TO STAY META PLATFORMS, INC.S DEADLINE TO RESPOND TO COMPLAINTS [CIV. L. R. 6-1(A)] filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth) (Filed on 12/9/2026) (Entered: 12/09/2026)",
+        "summary": "“STIPULATION JOINT STIPULATION TO STAY META PLATFORMS, INC.S DEADLINE TO RESPOND TO COMPLAINTS [CIV. L. R. 6-1(A)] filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "488468242",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "12",
+        "date": "2026-12-08",
+        "raw_text": "NOTICE of Appearance filed by Weinstein R. Mark on behalf of Meta Platforms, Inc. (Mark, Weinstein) (Filed on 12/8/2026) (Entered: 12/08/2026)",
+        "summary": "“NOTICE of Appearance filed by Weinstein R. Mark on behalf of Meta Platforms, Inc. (Mark, Weinstein)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "489029204",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-12-04",
+        "raw_text": "JOINT CASE MANAGEMENT STATEMENT filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth) (Filed on 12/4/2026) (Entered: 12/04/2026)",
+        "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "487990865",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-12-04",
+        "raw_text": "NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms, Inc. (Stameshkin, Elizabeth) (Filed on 12/4/2026) (Entered: 12/04/2026)",
+        "summary": "“NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms, Inc. (Stameshkin, Elizabeth)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "489029203",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-11-17",
+        "raw_text": "WAIVER OF SERVICE Returned Executed filed by Patrick Parr, Nayomi Munaweera, Kevin Haworth, Raymond Bolton, Sergiy Klymchuk, Bryan Fry, Diane Anderson-Minshall, Robert Sheard, Nicholas Galemmo, James Alan Ledin, Jaquira Diaz, Nils F. Schott, Antoine Trzcinski, Richard Krevolin, Elizabeth Karmel, Gerald Lamb, Cintra Wilson, Jeff Ryan, Phillip Hammack, Kenneth De Jong, Arkady Shemyakin, Mark Jewell, Hakan Butuner, Thaddeus Metz, Christopher Pexa, David Collier-Brown, John Steen, Steven Shaviro, Keith Schengili-Roberts, George Hayhoe, Tapan Sengupta, Kara Cooney, Graeme Hirst, Daniel Larson, Charles Blackstone, James Sieckmann, Damien Riggs, Terry Pinkard, Frank Antenori, Shaun Sinclair, William Brozo, Kate Wisel, Scott Ryan, Ray Cologon, Ethan de Seife, Tarek Shamma, Kim Skildum-Reid, Victor Ricciardi, Rob Brooks, Robin Aufses, Andrew Pavelich, Barrett Watten, Sherif Sedky, Marco Portales, Michael Schindlbeck, Christopher Greenlaw, Jeremy Stolow, Susan Best. Service waived by Meta Platforms, Inc. waiver sent on 10/20/2026, answer due 12/21/2026. (Brannen, Elizabeth) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "“WAIVER OF SERVICE Returned Executed filed by Patrick Parr, Nayomi Munaweera, Kevin Haworth, Raymond Bolton, Sergiy Klymchuk, Bryan Fry, Diane Anderson-Minshall, Robert Sheard, Nicholas Galemmo, James Alan…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485990163",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-10-29",
+        "raw_text": "Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 10/29/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC; :26-cv-04053-VC; 3:26-cv-06793-VC. Initial Case Management Conference held via Zoom on 10/29/2026 in case 3:26-cv-11415-VC; 3:26-cv-11420-VC; 3:26-cv-12126-VC; 3:26-cv-12115-VC. Court denies without prejudice Sullivan plaintiffs' motion to appoint interim lead counsel. Court revokes Boies Schiller's status as interim class counsel in the Kadrey case. Court will revisit appointment of interim class counsel. Court deems the parties to have requested that the cases be related: 3:26-cv-12100-LJC Winspear et al. v. Meta Platforms, Inc., 3:26-cv-12131-CRB Reno et al v. Meta Platforms, Inc., and 5:26-cv-12137-BLF Levine et al v. Meta Platforms, Inc. Court orders the cases related. Court issues an Order to Show Cause as to why the five recently filed individual cases should not be dismissed for improper joinder. Responses due 12/11/2026.Parties in the Kadrey case to begin class discovery. Parties in the Sullivan, Elsevier and the Hobbs cases to file a stipulation with their proposed briefing schedule for the Motion for Summary Judgment/Motion for Class Certification. Court permits Entrepreneur Media and the Three Cs to file amended complaints. Amended Complaints to be filed by 11/6/2026. Initial copies should be sent to Meta by 11/3/2026. Further Case Management Conference set for 12/11/2026 at 1:30 PM by Videoconference Only. Case Management Statement due by 12/4/2026. Total Time in Court: 1 hour, 39 minutes.Court Reporter: Marla Knox.Plaintiffs Attorneys: Margaux Poueymirou, David Simons, Daniel Hutchinson (Kadrey), Lee Linderman, Moez Kaba (Entrepreneur), Elizabeth Brannen (Chicken Soup, Cambronne, Cognella), David Slarskey, Phillip Gasperetti (Sullivan), Derek Loeser, Ben Gould, Matt Oppenheim, Jeff Gould, Jim Pastore, Megan Banigan (Elsevier), David Stone (Hobbs).Defendants Attorneys: Karen Dunn, Phil Morton, Kyle Smith, Meryl Governski, Jessica Phillips. (This is a text-only entry generated by the court. There is no document associated with this entry.) (ejk, COURT STAFF) (Date Filed: 10/29/2026) (Entered: 11/02/2026)",
+        "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 10/29/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC;…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "484240760",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "6",
+        "date": "2026-10-28",
+        "raw_text": "ORDER RELATING CASES 26-cv-11420-PHK, 26-cv-12115-ASK, & 26-cv-12126-AMO. Signed by Judge Vince Chhabria on 10/28/2026. (bxs, COURT STAFF) (Filed on 10/28/2026) (Entered: 10/28/2026)",
+        "summary": "The court issued an order relating three cases in the Sheard v. Meta Platforms, Inc. matter.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "483316143",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "6",
+            "quote": "ORDER RELATING CASES 26-cv-11420-PHK, 26-cv-12115-ASK, & 26-cv-12126-AMO. Signed by Judge Vince Chhabria on 10/28/2026."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT (Filing fee $405, receipt number ACANDC-22611950.) against Meta Platforms, Inc.. Filed by Patrick Parr, Nayomi Munaweera, Kevin Haworth, Raymond Bolton"
+          }
+        ]
+      },
+      {
+        "entry_number": "5",
+        "date": "2026-10-23",
+        "raw_text": "Judicial Referral for Purpose of Determining Relationship of Cases re 23-cv-3417 VC and 26-cv-12126 AMO. Signed by Judge Araceli Martinez-Olguin on 10/23/2026. (ads, COURT STAFF) (Filed on 10/23/2026)Any non-CM/ECF Participants have been served by First Class Mail to the addresses of record listed on the Notice of Electronic Filing (NEF) (Entered: 10/23/2026)",
+        "summary": "“Judicial Referral for Purpose of Determining Relationship of Cases re 23-cv-3417 VC and 26-cv-12126 AMO. Signed by Judge Araceli Martinez-Olguin on 10/23/2026. (ads, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482662829",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "4",
+        "date": "2026-10-20",
+        "raw_text": "Case assigned to Judge Araceli Martinez-Olguin. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and all other new case documents upon the opposing parties. For information, visit E-Filing A New Civil Case at http://cand.uscourts.gov/ecf/caseopening.Standing orders can be downloaded from the court's web page at www.cand.uscourts.gov/judges. Upon receipt, the summons will be issued and returned electronically. A scheduling order will be sent by Notice of Electronic Filing (NEF) within two business days. (mbc, COURT STAFF) (Filed on 10/20/2026) (Entered: 10/20/2026)",
+        "summary": "“Case assigned to Judge Araceli Martinez-Olguin. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "484240756",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "3",
+        "date": "2026-10-20",
+        "raw_text": "Certificate of Interested Entities by Diane Anderson-Minshall, Frank Antenori, Robin Aufses, Susan Best, Charles Blackstone, Raymond Bolton, Rob Brooks, William Brozo, Hakan Butuner, David Collier-Brown, Ray Cologon, Kara Cooney, Kenneth De Jong, Jaquira Diaz, Bryan Fry, Nicholas Galemmo, Christopher Greenlaw, Phillip Hammack, Kevin Haworth, George Hayhoe, Graeme Hirst, Mark Jewell, Elizabeth Karmel, Sergiy Klymchuk, Richard Krevolin, Gerald Lamb, Daniel Larson, James Alan Ledin, Thaddeus Metz, Nayomi Munaweera, Patrick Parr, Andrew Pavelich, Christopher Pexa, Terry Pinkard, Marco Portales, Victor Ricciardi, Damien Riggs, Jeff Ryan, Scott Ryan, Keith Schengili-Roberts, Michael Schindlbeck, Nils F. Schott, Sherif Sedky, Tapan Sengupta, Tarek Shamma, Steven Shaviro, Robert Sheard, Arkady Shemyakin, James Sieckmann, Shaun Sinclair, Kim Skildum-Reid, John Steen, Jeremy Stolow, Antoine Trzcinski, Barrett Watten, Cintra Wilson, Kate Wisel, Ethan de Seife (Brannen, Elizabeth) (Filed on 10/20/2026) (Entered: 10/20/2026)",
+        "summary": "“Certificate of Interested Entities by Diane Anderson-Minshall, Frank Antenori, Robin Aufses, Susan Best, Charles Blackstone, Raymond Bolton, Rob Brooks, William Brozo, Hakan Butuner, David Collier-Brown, Ray…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482112377",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "2",
+        "date": "2026-10-19",
+        "raw_text": "REPORT on the filing or determination of an action regarding Copyrights (AO-121) (cc: form mailed to register). (Brannen, Elizabeth) (Filed on 10/19/2026) (Entered: 10/19/2026)",
+        "summary": "“REPORT on the filing or determination of an action regarding Copyrights (AO-121) (cc: form mailed to register). (Brannen, Elizabeth)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482044973",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "1",
+        "date": "2026-10-19",
+        "raw_text": "COMPLAINT (Filing fee $405, receipt number ACANDC-22611950.) against Meta Platforms, Inc.. Filed by Patrick Parr, Nayomi Munaweera, Kevin Haworth, Raymond Bolton, Sergiy Klymchuk, Bryan Fry, Diane Anderson-Minshall, Robert Sheard, Nicholas Galemmo, James Alan Ledin, Jaquira Diaz, Nils F. Schott, Antoine Trzcinski, Richard Krevolin, Elizabeth Karmel, Gerald Lamb, Cintra Wilson, Jeff Ryan, Phillip Hammack, Kenneth De Jong, Arkady Shemyakin, Mark Jewell, Hakan Butuner, Thaddeus Metz, Christopher Pexa, David Collier-Brown, John Steen, Steven Shaviro, Keith Schengili-Roberts, George Hayhoe, Tapan Sengupta, Kara Cooney, Graeme Hirst, Daniel Larson, Charles Blackstone, James Sieckmann, Damien Riggs, Terry Pinkard, Frank Antenori, Shaun Sinclair, William Brozo, Kate Wisel, Scott Ryan, Ray Cologon, Ethan de Seife, Tarek Shamma, Kim Skildum-Reid, Victor Ricciardi, Rob Brooks, Robin Aufses, Andrew Pavelich, Barrett Watten, Sherif Sedky, Marco Portales, Michael Schindlbeck, Christopher Greenlaw, Jeremy Stolow, Susan Best. (Attachments: # 1 Exhibit A)(Brannen, Elizabeth) (Filed on 10/19/2026) (Entered: 10/19/2026)",
+        "summary": "“COMPLAINT (Filing fee $405, receipt number ACANDC-22611950.) against Meta Platforms, Inc.. Filed by Patrick Parr, Nayomi Munaweera, Kevin Haworth, Raymond Bolton, Sergiy Klymchuk, Bryan Fry, Diane…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482032379",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/74985885/sheard-v-meta-platforms-inc/",
-    "last_updated": "2026-12-15",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-10-20",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
@@ -33290,7 +34973,7 @@
       ]
     },
     "plain_language_summary": "Dec 11, 2026 · Plaintiffs filed a response brief to the court's order to show cause regarding joinder.",
-    "docket_last_checked": "2026-12-28",
+    "docket_last_checked": "2027-01-01",
     "brief": {
       "label": "Briefing",
       "stage": "motion_practice",
@@ -33306,7 +34989,7 @@
       ],
       "date": "2026-12-11",
       "latest": "2026-12-11",
-      "count": 6,
+      "count": 18,
       "status_ref": null,
       "coverage": "partial",
       "background": {
@@ -33316,8 +34999,7 @@
         ],
         "date": "2026-10-30"
       }
-    },
-    "docket_full_reread": true
+    }
   },
   {
     "id": "reservoir-media-management-inc-v-suno-inc",
@@ -33502,7 +35184,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Related cases requested",
+    "procedural_posture": "Case schedule",
     "parties": {
       "plaintiff": "Reservoir Media Management, Inc.",
       "defendant": "Anthropic PBC"
@@ -33639,19 +35321,195 @@
         "summary": "“MOTION for leave to appear in Pro Hac Vice David Niemierzycki ( Filing fee $ 350, receipt number ACANDC-22843191.) filed by Reservoir Media Management (UK) Limited, Reservoir Media Management, Inc., Shapiro,…”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "488781960",
+        "date": "2026-11-10",
+        "raw_text": "CASE REFERRED to Magistrate Judge Virginia K. DeMarchi for Discovery. (chh, COURT STAFF) (Filed on 11/10/2026)",
+        "summary": "“CASE REFERRED to Magistrate Judge Virginia K. DeMarchi for Discovery. (chh, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "488781960",
+        "unnumbered": true,
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "30",
+        "date": "2026-12-23",
+        "raw_text": "Notice (Other)",
+        "summary": "CourtListener lists this filing as “Notice (Other)”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490303874",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "29",
+        "date": "2026-12-18",
+        "raw_text": "Transcript",
+        "summary": "CourtListener lists this filing as “Transcript”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "489662833",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "28",
+        "date": "2026-12-14",
+        "raw_text": "Copyright",
+        "summary": "CourtListener lists this filing as “Copyright”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "489064014",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "27",
+        "date": "2026-12-11",
+        "raw_text": "Order on Motion for Pro Hac Vice",
+        "summary": "CourtListener lists this filing as “Order on Motion for Pro Hac Vice”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "488844077",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "26",
+        "date": "2026-12-11",
+        "raw_text": "Order on Motion for Pro Hac Vice",
+        "summary": "CourtListener lists this filing as “Order on Motion for Pro Hac Vice”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "488844127",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "23",
+        "date": "2026-11-24",
+        "raw_text": "ORDER Granting Joint Stipulations Regarding Briefing Schedules for Motions to Dismiss (44) in 5:26-cv-08505-EKL; (22) in case 5:26-cv-12308-EKL; (12) in case 5:26-cv-12473-EKL. Signed by Judge Eumi K. Lee.(lrt, COURT STAFF) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+        "summary": "“ORDER Granting Joint Stipulations Regarding Briefing Schedules for Motions to Dismiss (44) in 5:26-cv-08505-EKL; (22) in case 5:26-cv-12308-EKL; (12) in case 5:26-cv-12473-EKL. Signed by Judge Eumi K.…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486861174",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "22",
+        "date": "2026-11-24",
+        "raw_text": "STIPULATION WITH PROPOSED ORDER Regarding Briefing Schedule for Motion to Dismiss (Joint) filed by Anthropic PBC. (Mehta, Sonal) (Filed on 11/24/2026) (Entered: 11/24/2026)",
+        "summary": "Anthropic PBC filed a joint stipulation with proposed order regarding a briefing schedule for a motion to dismiss the amended complaint filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, and Reservoir Media Management (UK) Limited.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486830196",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "22",
+            "quote": "STIPULATION WITH PROPOSED ORDER Regarding Briefing Schedule for Motion to Dismiss (Joint) filed by Anthropic PBC."
+          },
+          {
+            "ref": "17",
+            "quote": "AMENDED COMPLAINT against Anthropic PBC. Filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, Reservoir Media Management (UK) Limited."
+          }
+        ]
+      },
+      {
+        "entry_number": "21",
+        "date": "2026-11-18",
+        "raw_text": "CLERK'S NOTICE RESETTING CASE MANAGEMENT DEADLINES FOLLOWING REASSIGNMENT.Case Management Statement due by 2/24/2027. Initial Case Management Conference set for 3/10/2027 at 01:30 PM before Judge Eumi K. Lee. This proceeding will be held via a Zoom meeting.Court Appearances: Advanced notice is required of counsel or parties who will be present at the hearing. A list of names and emails must be sent to the CRD at eklcrd@cand.uscourts.gov no later than 3/8/2027 at 5:00 PM.Civ LR 77-3(d). Persons granted access to court proceedings held by telephone or videoconference are reminded that photographing, recording, and rebroadcasting of court proceedings, including screenshots or other visual copying of a hearing, is absolutely prohibited. (This is a text-only entry generated by the court. There is no document associated with this entry.)(lrt, COURT STAFF) (Filed on 11/18/2026) (Entered: 11/18/2026)",
+        "summary": "“CLERK'S NOTICE RESETTING CASE MANAGEMENT DEADLINES FOLLOWING REASSIGNMENT.Case Management Statement due by 2/24/2027. Initial Case Management Conference set for 3/10/2027 at 01:30 PM before Judge Eumi K. Lee.…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "488781962",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "20",
+        "date": "2026-11-18",
+        "raw_text": "Certificate of Interested Entities by Reservoir Media Management (UK) Limited, Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited identifying Corporate Parent Reservoir Media Management, Inc. for Reservoir Media Management, Inc.. (Busch, Richard) (Filed on 11/18/2026) (Entered: 11/18/2026)",
+        "summary": "“Certificate of Interested Entities by Reservoir Media Management (UK) Limited, Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited identifying Corporate Parent Reservoir Media Management, Inc.…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "486071142",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "19",
+        "date": "2026-11-17",
+        "raw_text": "ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge Eumi K. Lee. Judge Beth Labson Freeman no longer assigned to the case. Counsel are instructed that all future filings shall bear the updated judicial initials immediately after the case number. Counsel are reminded to verify the location of the judge on the court website. All hearing and trial dates presently scheduled are vacated. However, existing briefing schedules for motions remain unchanged. Motions must be renoticed for hearing before the judge to whom the case has been reassigned, but the renoticing of the hearing does not affect the prior briefing schedule. Other deadlines such as those for ADR compliance and discovery cutoff also remain unchanged. Mark B. Busby Clerk, United States District Court (This is a text-only entry generated by the court. There is no document associated with this entry.) (mxg, COURT STAFF) (Filed on 11/17/2026) (Entered: 11/17/2026)",
+        "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge Eumi K. Lee. Judge Beth Labson Freeman no longer assigned to the case. Counsel are instructed that all future filings shall…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "488781961",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "18",
+        "date": "2026-11-16",
+        "raw_text": "RELATED CASE ORDER. Case Nos. 26-cv-12308-BLF and 26-cv-12473-WHO are related to Case No. 24-cv-03811-EKL and shall be reassigned to Judge Eumi K. Lee. Signed by Judge Eumi K. Lee on 11/16/2026. (lrt, COURT STAFF) (Filed on 11/16/2026) (Entered: 11/16/2026)",
+        "summary": "“RELATED CASE ORDER. Case Nos. 26-cv-12308-BLF and 26-cv-12473-WHO are related to Case No. 24-cv-03811-EKL and shall be reassigned to Judge Eumi K. Lee. Signed by Judge Eumi K. Lee on 11/16/2026. (lrt, COURT…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485832490",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "17",
+        "date": "2026-11-11",
+        "raw_text": "AMENDED COMPLAINT against Anthropic PBC. Filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, Reservoir Media Management (UK) Limited. (Attachments: # 1 Exhibit A- Updated List of Works, # 2 Exhibit Red Line Comparison)(Busch, Richard) (Filed on 11/11/2026) (Entered: 11/11/2026)",
+        "summary": "Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, and Reservoir Media Management (UK) Limited filed an amended complaint against Anthropic PBC.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "485290160",
+        "summary_method": "claude",
+        "sources": [
+          {
+            "ref": "17",
+            "quote": "AMENDED COMPLAINT against Anthropic PBC. Filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, Reservoir Media Management (UK) Limited."
+          },
+          {
+            "ref": "1",
+            "quote": "COMPLAINT against Anthropic PBC ( Filing fee $ 405, receipt number ACANDC-22625731.). Filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, Reservoir Media Management (UK) Limited."
+          }
+        ]
+      },
+      {
+        "entry_number": "16",
+        "date": "2026-11-06",
+        "raw_text": "CLERKS NOTICE RESETTING CASE MANAGEMENT CONFERENCE FOLLOWING REASSIGNMENT. Joint Case Management Statement due by 4/1/2027. Initial Case Management Conference set for 4/8/2027, at 11:00 AM Videoconference Only before Judge Beth Labson Freeman.See Standing Order for All Judges of the Northern District of California: Contents of Case Management Statement, available at https://www.cand.uscourts.gov/rules/judges-standing-orders/The Court does not issue a revised Initial Case Management Scheduling Order with ADR Deadlines. Standing orders can be downloaded from the court's web page at https://www.cand.uscourts.gov/judges/blf/freeman-beth-l/ (This is a text-only entry generated by the court. There is no document associated with this entry.) (erm, COURT STAFF) (Filed on 11/6/2026) (Entered: 11/06/2026)",
+        "summary": "“CLERKS NOTICE RESETTING CASE MANAGEMENT CONFERENCE FOLLOWING REASSIGNMENT. Joint Case Management Statement due by 4/1/2027. Initial Case Management Conference set for 4/8/2027, at 11:00 AM Videoconference Only…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "488781959",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-10-26",
+        "raw_text": "WAIVER OF SERVICE Returned Executed filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, Reservoir Media Management (UK) Limited. Service waived by Anthropic PBC waiver sent on 10/26/2026, answer due 12/28/2026. (Busch, Richard) (Filed on 10/26/2026) (Entered: 10/26/2026)",
+        "summary": "“WAIVER OF SERVICE Returned Executed filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, Reservoir Media Management (UK) Limited. Service waived by Anthropic PBC waiver sent on…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "482883709",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75002159/reservoir-media-management-inc-v-anthropic-pbc/",
-    "last_updated": "2026-12-12",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-10-22",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Related cases requested",
-      "why_it_matters": "Related treatment could affect who manages the cases.",
-      "latest_change": "Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
-      "latest_meaningful_event": "Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
-      "latest_meaningful_event_date": "2026-11-03",
+      "current_posture": "Case schedule",
+      "why_it_matters": "The court addressed how the case will proceed.",
+      "latest_change": "“ORDER Granting Joint Stipulations Regarding Briefing Schedules for Motions to Dismiss (44) in 5:26-cv-08505-EKL; (22) in case 5:26-cv-12308-EKL; (12) in case 5:26-cv-12473-EKL. Signed by Judge Eumi K.…”",
+      "latest_meaningful_event": "“ORDER Granting Joint Stipulations Regarding Briefing Schedules for Motions to Dismiss (44) in 5:26-cv-08505-EKL; (22) in case 5:26-cv-12308-EKL; (12) in case 5:26-cv-12473-EKL. Signed by Judge Eumi K.…”",
+      "latest_meaningful_event_date": "2026-11-24",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
@@ -33662,7 +35520,7 @@
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The notice does not identify a decision granting the request or resolve the copyright dispute."
+        "Scheduling is distinct from resolving the underlying claims. Check later orders for changes."
       ],
       "source_references": [
         {
@@ -33676,33 +35534,43 @@
         {
           "entry_number": "12",
           "date": "2026-11-03"
+        },
+        {
+          "entry_number": "23",
+          "date": "2026-11-24"
         }
       ]
     },
-    "plain_language_summary": "Nov 3, 2026 · Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
-    "docket_last_checked": "2026-12-28",
+    "plain_language_summary": "Nov 24, 2026 · “ORDER Granting Joint Stipulations Regarding Briefing Schedules for Motions to Dismiss (44) in 5:26-cv-08505-EKL; (22) in case 5:26-cv-12308-EKL; (12) in case 5:26-cv-12473-EKL. Signed by Judge Eumi K.…”",
+    "docket_last_checked": "2027-01-01",
     "brief": {
-      "label": "Related cases requested",
+      "label": "Case schedule",
       "stage": "motion_practice",
-      "method": "record",
+      "method": "excerpt",
       "issue": "",
       "issue_refs": [],
-      "development": "Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
-      "effect": "Related treatment could affect who manages the cases.",
-      "limit": "The notice does not identify a decision granting the request or resolve the copyright dispute.",
-      "focus": "12",
+      "development": "“ORDER Granting Joint Stipulations Regarding Briefing Schedules for Motions to Dismiss (44) in 5:26-cv-08505-EKL; (22) in case 5:26-cv-12308-EKL; (12) in case 5:26-cv-12473-EKL. Signed by Judge Eumi K.…”",
+      "effect": "The court addressed how the case will proceed.",
+      "limit": "Scheduling is distinct from resolving the underlying claims. Check later orders for changes.",
+      "focus": "23",
       "refs": [
-        "12",
-        "1",
-        "2"
+        "23"
       ],
-      "date": "2026-11-03",
-      "latest": "2026-12-11",
-      "count": 16,
+      "date": "2026-11-24",
+      "latest": "2026-12-23",
+      "count": 31,
       "status_ref": null,
-      "coverage": "partial"
-    },
-    "docket_full_reread": true
+      "coverage": "partial",
+      "background": {
+        "text": "Anthropic gave notice of a request to consider whether Reservoir Media’s copyright action should be related to other cases.",
+        "refs": [
+          "12",
+          "1",
+          "2"
+        ],
+        "date": "2026-11-03"
+      }
+    }
   },
   {
     "id": "hewlett-packard-enterprise-company-v-wheeler",
@@ -37953,11 +39821,77 @@
         "summary": "“COMPLAINT Class Action Complaint against Snowflake Inc. ( Filing fee $ 411, receipt number ACANDC-22836219.). Filed by Ross King. (Wissbroecker, David)”",
         "significance": "minor_update",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "15",
+        "date": "2026-12-28",
+        "raw_text": "Order on Stipulation",
+        "summary": "CourtListener lists this filing as “Order on Stipulation”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490590170",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "11",
+        "date": "2026-12-24",
+        "raw_text": "Initial Case Management Scheduling Order with ADR Deadlines",
+        "summary": "CourtListener lists this filing as “Initial Case Management Scheduling Order with ADR Deadlines”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490376203",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "10",
+        "date": "2026-12-23",
+        "raw_text": "Stipulation and Proposed Order",
+        "summary": "CourtListener lists this filing as “Stipulation and Proposed Order”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490321993",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "9",
+        "date": "2026-12-23",
+        "raw_text": "Consent/Declination to Proceed Before a US Magistrate Judge",
+        "summary": "CourtListener lists this filing as “Consent/Declination to Proceed Before a US Magistrate Judge”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490322097",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "8",
+        "date": "2026-12-23",
+        "raw_text": "Consent/Declination to Proceed Before a US Magistrate Judge",
+        "summary": "CourtListener lists this filing as “Consent/Declination to Proceed Before a US Magistrate Judge”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490270533",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "7",
+        "date": "2026-12-23",
+        "raw_text": "Summons Returned Executed",
+        "summary": "CourtListener lists this filing as “Summons Returned Executed”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490270536",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75490763/king-v-snowflake-inc/",
-    "last_updated": "2026-12-12",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-12-11",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
@@ -37986,7 +39920,7 @@
       ]
     },
     "plain_language_summary": "Dec 10, 2026 · King filed a class action complaint against Snowflake.",
-    "docket_last_checked": "2026-12-29",
+    "docket_last_checked": "2027-01-01",
     "brief": {
       "label": "Proposed class action",
       "stage": "newly_filed",
@@ -38001,12 +39935,11 @@
         "1"
       ],
       "date": "2026-12-10",
-      "latest": "2026-12-10",
-      "count": 6,
+      "latest": "2026-12-28",
+      "count": 12,
       "status_ref": null,
       "coverage": "partial"
-    },
-    "docket_full_reread": true
+    }
   },
   {
     "id": "skyhorse-publishing-inc-v-spacex-super-intelligence-corp",
@@ -39676,7 +41609,7 @@
     ],
     "legal_theories": [],
     "status": "active",
-    "procedural_posture": "Proposed schedule",
+    "procedural_posture": "Hearing",
     "parties": {
       "plaintiff": "Elvis Presley Enterprises, LLC",
       "defendant": "Suno, Inc."
@@ -39970,41 +41903,90 @@
         "significance": "minor_update",
         "courtlistener_entry_id": "489434603",
         "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "33",
+        "date": "2026-12-23",
+        "raw_text": "ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options",
+        "summary": "CourtListener lists this filing as “ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490326926",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "32",
+        "date": "2026-12-22",
+        "raw_text": "Notice (Other)",
+        "summary": "CourtListener lists this filing as “Notice (Other)”.",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "title_only": true,
+        "courtlistener_entry_id": "490169731",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "27",
+        "date": "2026-12-10",
+        "raw_text": "ORDER re: 25 Stipulation Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference.Deadline for Defendants to respond to or move to dismiss the Amended Complaint: 2/1/2027. Plaintiffs' deadline to oppose any motion to dismiss: 3/8/2027. Defendant's deadline to file any reply in support of any motion to dismiss: 3/29/2027. Motion Hearing set for 5/11/2027 at 10:00 AM in San Francisco, Courtroom 04, 17th Floor before Judge Rita F. Lin. Signed by Judge Rita F. Lin on 12/10/2026. (ejk, COURT STAFF) (Filed on 12/10/2026) (Entered: 12/10/2026)",
+        "summary": "“ORDER re: 25 Stipulation Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference.Deadline for Defendants to respond to or move to…”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "488642619",
+        "summary_method": "excerpt"
+      },
+      {
+        "entry_number": "26",
+        "date": "2026-12-09",
+        "raw_text": "Order by Judge Rita F. Lin granting 8 Motion for Pro Hac Vice as to Andrew Hunt Davis. (ejk, COURT STAFF) (Filed on 12/9/2026) (Entered: 12/09/2026)",
+        "summary": "“Order by Judge Rita F. Lin granting 8 Motion for Pro Hac Vice as to Andrew Hunt Davis. (ejk, COURT STAFF)”",
+        "significance": "minor_update",
+        "added": "2027-01-01",
+        "courtlistener_entry_id": "488546104",
+        "summary_method": "excerpt"
       }
     ],
     "source": "courtlistener",
     "courtlistener_url": "https://www.courtlistener.com/docket/75087621/elvis-presley-enterprises-llc-v-suno-inc/",
-    "last_updated": "2026-12-19",
+    "last_updated": "2027-01-01",
     "discovered_date": "2026-12-16",
     "brief": {
-      "label": "Proposed schedule",
+      "label": "Hearing",
       "stage": "motion_practice",
-      "method": "record",
+      "method": "excerpt",
       "issue": "",
       "issue_refs": [],
-      "development": "After Judge Lin found four cases related, Suno filed a proposed schedule for an amended complaint and briefing on dismissal.",
-      "effect": "The parties also asked to move the case management conference. The court had already reassigned the case to Judge Lin.",
-      "limit": "The proposal does not show which dates the judge approved or whether any claims were dismissed.",
-      "focus": "25",
+      "development": "“ORDER re: 25 Stipulation Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference.Deadline for Defendants to respond to or move to…”",
+      "effect": "The entry concerns argument before the court.",
+      "limit": "A hearing alone does not establish how the judge decided the motion.",
+      "focus": "27",
       "refs": [
-        "25",
-        "16",
-        "14"
+        "27"
       ],
-      "date": "2026-12-04",
-      "latest": "2026-12-17",
-      "count": 30,
+      "date": "2026-12-10",
+      "latest": "2026-12-23",
+      "count": 34,
       "status_ref": null,
-      "coverage": "partial"
+      "coverage": "partial",
+      "background": {
+        "text": "After Judge Lin found four cases related, Suno filed a proposed schedule for an amended complaint and briefing on dismissal.",
+        "refs": [
+          "25",
+          "16",
+          "14"
+        ],
+        "date": "2026-12-04"
+      }
     },
-    "plain_language_summary": "Dec 4, 2026 · After Judge Lin found four cases related, Suno filed a proposed schedule for an amended complaint and briefing on dismissal.",
+    "plain_language_summary": "Dec 10, 2026 · “ORDER re: 25 Stipulation Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference.Deadline for Defendants to respond to or move to…”",
     "case_intelligence": {
       "case_theory": "Specific allegations require the underlying filings.",
-      "current_posture": "Proposed schedule",
-      "why_it_matters": "The parties also asked to move the case management conference. The court had already reassigned the case to Judge Lin.",
-      "latest_change": "After Judge Lin found four cases related, Suno filed a proposed schedule for an amended complaint and briefing on dismissal.",
-      "latest_meaningful_event": "After Judge Lin found four cases related, Suno filed a proposed schedule for an amended complaint and briefing on dismissal.",
-      "latest_meaningful_event_date": "2026-12-04",
+      "current_posture": "Hearing",
+      "why_it_matters": "The entry concerns argument before the court.",
+      "latest_change": "“ORDER re: 25 Stipulation Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference.Deadline for Defendants to respond to or move to…”",
+      "latest_meaningful_event": "“ORDER re: 25 Stipulation Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference.Deadline for Defendants to respond to or move to…”",
+      "latest_meaningful_event_date": "2026-12-10",
       "claim_category": "unknown",
       "claims_asserted": [],
       "ai_conduct_alleged": null,
@@ -40015,7 +41997,7 @@
       "related_cases": [],
       "confidence_level": "medium",
       "missing_information": [
-        "The proposal does not show which dates the judge approved or whether any claims were dismissed."
+        "A hearing alone does not establish how the judge decided the motion."
       ],
       "source_references": [
         {
@@ -40029,11 +42011,14 @@
         {
           "entry_number": "25",
           "date": "2026-12-04"
+        },
+        {
+          "entry_number": "27",
+          "date": "2026-12-10"
         }
       ]
     },
-    "docket_last_checked": "2026-12-27",
-    "docket_full_reread": true
+    "docket_last_checked": "2027-01-01"
   },
   {
     "id": "woulard-v-uncharted-labs-inc",
@@ -41094,7 +43079,8 @@
       "order_entry": "18",
       "receipt_entry": "19"
     },
-    "docket_full_reread": true
+    "docket_full_reread": true,
+    "docket_backlog": true
   },
   {
     "id": "emmerich-newspapers-inc-v-microsoft-corporation-2",

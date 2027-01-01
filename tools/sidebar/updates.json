@@ -1,5 +1,1765 @@
 [
   {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-12-23",
+    "summary": "CourtListener lists this filing as “Notice (Other)”.",
+    "significance": "minor_update",
+    "entry_number": "62",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-12-18",
+    "summary": "CourtListener lists this filing as “Transcript”.",
+    "significance": "minor_update",
+    "entry_number": "61",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-12-11",
+    "summary": "“NOTICE of Withdrawal filed by Grace Yu-Ting Yang, no longer appearing on behalf of Benjamin Mann in this case (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "57",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-12-11",
+    "summary": "“NOTICE of Withdrawal filed by Grace Yu-Ting Yang, no longer appearing on behalf of Dario Amodei in this case (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "56",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-11-24",
+    "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options regarding Benjamin Mann (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "53",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-11-24",
+    "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options regarding Dario Amodei (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "52",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-11-24",
+    "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options on Behalf of SMP Plaintiffs (Hailey, Nicholas)”",
+    "significance": "minor_update",
+    "entry_number": "51",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-11-24",
+    "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options on behalf of WCM Plaintiffs (Hailey, Nicholas)”",
+    "significance": "minor_update",
+    "entry_number": "50",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
+    "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
+    "entry_date": "2026-10-16",
+    "summary": "“NOTICE of Filing Objection to Joint Case Management Statement Filed in Related Cases by Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music…”",
+    "significance": "minor_update",
+    "entry_number": "44",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "elvis-presley-enterprises-llc-v-suno-inc",
+    "case_name": "Elvis Presley Enterprises, LLC v. Suno, Inc.",
+    "entry_date": "2026-12-23",
+    "summary": "CourtListener lists this filing as “ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options”.",
+    "significance": "minor_update",
+    "entry_number": "33",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "elvis-presley-enterprises-llc-v-suno-inc",
+    "case_name": "Elvis Presley Enterprises, LLC v. Suno, Inc.",
+    "entry_date": "2026-12-22",
+    "summary": "CourtListener lists this filing as “Notice (Other)”.",
+    "significance": "minor_update",
+    "entry_number": "32",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "elvis-presley-enterprises-llc-v-suno-inc",
+    "case_name": "Elvis Presley Enterprises, LLC v. Suno, Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "“ORDER re: 25 Stipulation Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference.Deadline for Defendants to respond to or move to…”",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "elvis-presley-enterprises-llc-v-suno-inc",
+    "case_name": "Elvis Presley Enterprises, LLC v. Suno, Inc.",
+    "entry_date": "2026-12-09",
+    "summary": "“Order by Judge Rita F. Lin granting 8 Motion for Pro Hac Vice as to Andrew Hunt Davis. (ejk, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-18",
+    "summary": "“CASE REFERRED to Magistrate Judge Thomas S. Hixson for Discovery. (shy, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "487900767",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-12-14",
+    "summary": "CourtListener lists this filing as “Stipulation and Proposed Order”.",
+    "significance": "minor_update",
+    "entry_number": "79",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "CourtListener lists this filing as “Stipulation without Proposed Order”.",
+    "significance": "minor_update",
+    "entry_number": "78",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-24",
+    "summary": "Matt Fisher filed an amended complaint against all defendants in this action.",
+    "significance": "minor_update",
+    "entry_number": "75",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-18",
+    "summary": "“NOTICE OF REFERRAL FOR DISCOVERY. Signed by Judge Thomas S. Hixson on 11/18/2026. (tshlc1, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "74",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-17",
+    "summary": "Judge Richard Seeborg referred the case between Ted Entertainment, Inc. and Apple, Inc. to a United States Magistrate Judge for discovery purposes.",
+    "significance": "minor_update",
+    "entry_number": "73",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-17",
+    "summary": "“CASE MANAGEMENT SCHEDULING ORDER. Signed by Judge Richard Seeborg on 11/17/2026. Amended Pleadings due by 2/11/2027. Close of Fact Discovery due by 9/24/2027. Designation of Experts due by 11/3/2027.Rebuttal…”",
+    "significance": "minor_update",
+    "entry_number": "72",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-17",
+    "summary": "“Order. Signed 11/16/2026 by Judge Richard Seeborg granting 70 Motion for Pro Hac Vice for Amy Gregory for Matt Fisher.(klh, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "71",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-17",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22735189.) filed by Matt Fisher.”",
+    "significance": "minor_update",
+    "entry_number": "70",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-13",
+    "summary": "Matt Fisher filed a joint stipulation with proposed order regarding discovery limits, as directed by the court at the initial case management conference.",
+    "significance": "minor_update",
+    "entry_number": "69",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-05",
+    "summary": "The court held an initial case management conference with counsel for Ted Entertainment, Inc. and Apple, Inc. and directed the parties to meet and confer and submit a stipulation on discovery limits.",
+    "significance": "minor_update",
+    "entry_number": "68",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-05",
+    "summary": "“Order. Signed 11/5/2026 by Judge Richard Seeborg granting 66 Motion for Pro Hac Vice for Alexander W. Aiken.(klh, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "67",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-11-04",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22684099.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc..”",
+    "significance": "minor_update",
+    "entry_number": "66",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-10-30",
+    "summary": "“CLERK'S NOTICE REQUIRING ADVANCE REGISTRATION OF COUNSEL. Advanced notice is required of counsel who wish to be identified by the court as making an appearance on 11/5/2026 at 10:00 AM.Please submit a joint…”",
+    "significance": "minor_update",
+    "entry_number": "65",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-10-29",
+    "summary": "“JOINT CASE MANAGEMENT STATEMENT AND RULE 26(F) REPORT filed by Matt Fisher. (Gervais, Michael)”",
+    "significance": "minor_update",
+    "entry_number": "64",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-10-27",
+    "summary": "Ted Entertainment, Inc. filed a notice of voluntary dismissal of its claims against Apple, Inc.",
+    "significance": "minor_update",
+    "entry_number": "63",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-10-05",
+    "summary": "“TRANSCRIPT ORDER for proceedings held on Oct. 1, 2026 before Judge Richard Seeborg by Apple, Inc., for Court Reporter Megan Strawn. (Simmons, Joshua)”",
+    "significance": "minor_update",
+    "entry_number": "59",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-10-02",
+    "summary": "“TRANSCRIPT ORDER for proceedings held on October 1, 2026 before Judge Richard Seeborg by Matt Fisher, Ted Entertainment, Inc., for Court Reporter Megan Strawn. (McCollum, Morgan)”",
+    "significance": "minor_update",
+    "entry_number": "58",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-09-25",
+    "summary": "“Order. Signed 9/25/2026 by Judge Richard Seeborg granting 52 Motion for Pro Hac Vice for Justin A. Nelson.(klh, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "53",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-09-24",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22509836.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc..”",
+    "significance": "minor_update",
+    "entry_number": "52",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-09-24",
+    "summary": "“CLERK'S NOTICE REQUIRING ADVANCE REGISTRATION OF COUNSEL.Advanced notice is required of counsel who wish to be identified by the court as making an appearance or will be participating in the argument at the…”",
+    "significance": "minor_update",
+    "entry_number": "51",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-09-23",
+    "summary": "Golfholics, Inc. filed a notice of voluntary dismissal as a correction of an earlier docket entry.",
+    "significance": "minor_update",
+    "entry_number": "50",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-09-23",
+    "summary": "“PLEASE DISREGARD. FILED IN ERROR. See 50 NOTICE of Voluntary Dismissal by Golfholics, Inc. (Nath, Rohit)”",
+    "significance": "minor_update",
+    "entry_number": "49",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-09-21",
+    "summary": "“CLERK'S NOTICE RE TIME CHANGE. Motion Hearing as to 35 MOTION to Dismiss Amended Complaint set for 10/1/2026 at 1:30 PM will now be heard at 02:30 PM in San Francisco, Courtroom 12, 19th Floor before Judge…”",
+    "significance": "minor_update",
+    "entry_number": "48",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-09-09",
+    "summary": "Apple, Inc. filed a reply in support of its motion to dismiss the amended complaint filed by Ted Entertainment, Inc.",
+    "significance": "minor_update",
+    "entry_number": "47",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-08-06",
+    "summary": "“CLERKS NOTICE CONTINUING CASE MGMT CONFERENCE AND SETTING ZOOM HEARING. Case Management Statement due by 10/29/2026. Initial Case Management Conference set for 8/20/2026 is continued to 11/5/2026 10:00 AM…”",
+    "significance": "minor_update",
+    "entry_number": "39",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-07-21",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22240072.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Kherkher, Tom)”",
+    "significance": "minor_update",
+    "entry_number": "31",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-07-21",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22240046.) filed by Matt Fisher, Golfholics, Inc., Ted Entertainment, Inc.. (Ellzey, Jarrett)”",
+    "significance": "minor_update",
+    "entry_number": "30",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-07-14",
+    "summary": "Ted Entertainment, Inc. filed an amended complaint against all defendants.",
+    "significance": "minor_update",
+    "entry_number": "29",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-05-14",
+    "summary": "Ted Entertainment, Inc. filed a stipulation to extend defendant Apple Inc.'s time to respond to the complaint.",
+    "significance": "minor_update",
+    "entry_number": "14",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "ted-entertainment-inc-v-apple-inc",
+    "case_name": "Ted Entertainment, Inc. v. Apple, Inc.",
+    "entry_date": "2026-05-07",
+    "summary": "“CERTIFICATE OF SERVICE by Ted Entertainment, Inc. re 4 Summons Issued, 1 Complaint, 6 Consent/Declination to Proceed Before a US Magistrate Judge, 2 Proposed Summons, 7 Clerk's Notice of Impending Reassignment…”",
+    "significance": "minor_update",
+    "entry_number": "13",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-12-01",
+    "summary": "CourtListener lists this filing as “Transcript”.",
+    "significance": "minor_update",
+    "entry_number": "110",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-26",
+    "summary": "“NOTICE by Stability AI U.S. Services Corporation, Stability AI, Inc. of Withdrawal of Motion to Sever [ECF No. 77]. (Chaput, Isaac)”",
+    "significance": "minor_update",
+    "entry_number": "107",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-23",
+    "summary": "“ORDER Granting 104 Stipulation to Sever Stability and Consolidate and Coordinate Actions as to X.AI. Signed by Judge P. Casey Pitts on 10/23/2026. (nmc, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "106",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-23",
+    "summary": "“Notice of Withdrawal of Motion to Consolidate Actions (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "105",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-22",
+    "summary": "“STIPULATION WITH PROPOSED ORDER TO SEVER STABILITY AND CONSOLIDATE AND COORDINATE ACTIONS AS TO X.AI filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "104",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-22",
+    "summary": "The court issued an order regarding plaintiffs' motion for appointment of interim co-lead counsel.",
+    "significance": "minor_update",
+    "entry_number": "103",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-16",
+    "summary": "“TRANSCRIPT ORDER for proceedings held on 10/15/2026 before Judge P. Casey Pitts by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5, for Court Reporter Summer Fisher. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "98",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-16",
+    "summary": "“TRANSCRIPT ORDER for proceedings held on 10/15/2026 before Judge P. Casey Pitts by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC, for Court Reporter Summer Fisher. (Sawyer, Adrian)”",
+    "significance": "minor_update",
+    "entry_number": "97",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-09",
+    "summary": "“MOTION to Sever BASED ON IMPROPER JOINDER OF DEFENDANTS (Fed. R. Civ. P. 20, 21) filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. Motion Hearing set for 12/10/2026 10:00 AM in San Jose,…”",
+    "significance": "minor_update",
+    "entry_number": "77",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-09",
+    "summary": "“ORDER Granting 73 Administrative Motion for Leave to File Joint Sur-Reply. Signed by Judge P. Casey Pitts on 10/9/2026. (nmc, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "76",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-09",
+    "summary": "“MOTION to Consolidate Cases filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Motion Hearing set for 11/19/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts. Responses due by 10/23/2026.…”",
+    "significance": "minor_update",
+    "entry_number": "75",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-08",
+    "summary": "“MOTION to Consolidate Cases filed by Jane Doe 2, Jane Doe 3, Jane Doe 1, Jane Doe 4, Jane Doe 5. Motion Hearing set for 11/19/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge P. Casey Pitts.…”",
+    "significance": "minor_update",
+    "entry_number": "74",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-08",
+    "summary": "“ADMINISTRATIVE MOTION FOR LEAVE TO FILE SUR-REPLY AND PLAINTIFFS' AGREED PROPOSAL FOR RESOLUTION OF MOTION TO APPOINT INTERIM CO-LEAD CLASS COUNSEL re 41 MOTION to Appoint Lead Plaintiff and Lead Counsel filed…”",
+    "significance": "minor_update",
+    "entry_number": "73",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-08",
+    "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Jane Doe 2, Jane Doe 3, Jane Doe 1, Jane Doe 4, Jane Doe 5. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "72",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-10-08",
+    "summary": "“ADMINISTRATIVE MOTION to Continue Initial Case Management Conference filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. Responses due by 10/13/2026.”",
+    "significance": "minor_update",
+    "entry_number": "71",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-29",
+    "summary": "“ORDER Granting 66 Stipulation Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene. Signed by Judge P. Casey Pitts on 9/29/2026.Motion Hearing set for…”",
+    "significance": "minor_update",
+    "entry_number": "69",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-28",
+    "summary": "“NOTICE of Appearance filed by Sarah Robin London on behalf of Jane Doe 1 (London, Sarah)”",
+    "significance": "minor_update",
+    "entry_number": "68",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-28",
+    "summary": "“Declaration of Dena C. Sharp in Support of 66 STIPULATION WITH PROPOSED ORDER Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene filed byJane Doe 1.…”",
+    "significance": "minor_update",
+    "entry_number": "67",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-28",
+    "summary": "“STIPULATION WITH PROPOSED ORDER Regarding Continuance of Hearings on Motion to Appoint Interim Co-Lead Class Counsel and Motions to Intervene filed by Jane Doe 1. (Sharp, Dena)”",
+    "significance": "minor_update",
+    "entry_number": "66",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-25",
+    "summary": "“CLERK'S NOTICE RESETTING MOTION HEARING Motion Hearing as to 49 Motion For Order Directing Preservation of Evidence previously set for 10/8/2026 is RESETfor 10/15/2026 at 02:00 PM in San Jose, Courtroom 8, 4th…”",
+    "significance": "minor_update",
+    "entry_number": "65",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-25",
+    "summary": "“CLERK'S NOTICE ADVANCING HEARING ON MOTIONS TO INTERVENE. Motion Hearing as to 53, 54 Motions to Intervene previously set for 10/22/2026 is ADVANCED to 10/1/2026 at 10:00 AM in San Jose, Courtroom 8, 4th Floor…”",
+    "significance": "minor_update",
+    "entry_number": "64",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-17",
+    "summary": "“Rule 7.1 Disclosures by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC (Sawyer, Adrian)”",
+    "significance": "minor_update",
+    "entry_number": "59",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-17",
+    "summary": "SpaceXAI Corp, SpaceXAI LLC, and X.AI Holdings LLC filed an opposition to plaintiffs' motion for an order directing preservation of evidence.",
+    "significance": "minor_update",
+    "entry_number": "58",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-17",
+    "summary": "“NOTICE of Appearance filed by Adrian Sawyer on behalf of SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC (Sawyer, Adrian)”",
+    "significance": "minor_update",
+    "entry_number": "57",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-17",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22482836.) filed by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC.”",
+    "significance": "minor_update",
+    "entry_number": "56",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-17",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22482827.) filed by SpaceXAI Corp, SpaceXAI LLC, X.AI Holdings LLC.”",
+    "significance": "minor_update",
+    "entry_number": "55",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-10",
+    "summary": "“NOTICE by Jane Doe 1 Motion to Relate Cases”",
+    "significance": "minor_update",
+    "entry_number": "52",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-08",
+    "summary": "“ORDER Granting 50 Joint Stipulation re Extension to File Response. Signed by Judge P. Casey Pitts on 9/8/2026. (nmc, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "51",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-04",
+    "summary": "“STIPULATION WITH PROPOSED ORDER re 41 MOTION to Appoint Lead Plaintiff and Lead Counsel Extending Response Deadline (Joint Stipulation) filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5.”",
+    "significance": "minor_update",
+    "entry_number": "50",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-09-03",
+    "summary": "“MOTION For Order Directing Preservation of Evidence filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Motion Hearing set for 10/8/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before…”",
+    "significance": "minor_update",
+    "entry_number": "49",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-27",
+    "summary": "“NOTICE by Jane Doe 1 of Filing of Administrative Motion to Consider Whether Cases Should Be Related”",
+    "significance": "minor_update",
+    "entry_number": "48",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-27",
+    "summary": "“Corporate Disclosure Statement by Stability AI U.S. Services Corporation, Stability AI, Inc. identifying Corporate Parent Stability AI, Inc. for Stability AI U.S. Services Corporation. (Chaput, Isaac)”",
+    "significance": "minor_update",
+    "entry_number": "47",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-27",
+    "summary": "“STIPULATION REGARDING DEADLINE FOR DEFENDANTS RESPONSES TO PLAINTIFFS COMPLAINT filed by Stability AI U.S. Services Corporation, Stability AI, Inc.. (Chaput, Isaac)”",
+    "significance": "minor_update",
+    "entry_number": "46",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-27",
+    "summary": "“NOTICE of Appearance filed by Cecilia Bobbitt on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Bobbitt, Cecilia)”",
+    "significance": "minor_update",
+    "entry_number": "45",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-27",
+    "summary": "“NOTICE of Appearance filed by Isaac Daniel Chaput on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Chaput, Isaac)”",
+    "significance": "minor_update",
+    "entry_number": "44",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-27",
+    "summary": "“NOTICE of Appearance filed by Emily Johnson Henn on behalf of Stability AI U.S. Services Corporation, Stability AI, Inc. (Henn, Emily)”",
+    "significance": "minor_update",
+    "entry_number": "43",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-25",
+    "summary": "“NOTICE of Appearance filed by Elizabeth Joan Cabraser on behalf of Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5 (Cabraser, Elizabeth)”",
+    "significance": "minor_update",
+    "entry_number": "42",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-24",
+    "summary": "“MOTION to Appoint Lead Plaintiff and Lead Counsel filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Motion Hearing set for 10/1/2026 10:00 AM in San Jose, Courtroom 8, 4th Floor before Judge…”",
+    "significance": "minor_update",
+    "entry_number": "41",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-24",
+    "summary": "“NOTICE by Jane Doe I - NOTICE of Filing of Administrative Motion to Consider Whether Cases Should Be Related (Salahi, Yaman)”",
+    "significance": "minor_update",
+    "entry_number": "40",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-12",
+    "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. Stability AI U.S. Services Corporation served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "39",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-12",
+    "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. Stability AI, Inc. served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "38",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-12",
+    "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI Corp. served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "37",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-12",
+    "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI LLC served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "36",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-12",
+    "summary": "“SUMMONS Returned Executed by Jane Doe 4, Jane Doe 3, Jane Doe 2, Jane Doe 1, Jane Doe 5. X.AI Holdings LLC served on 8/6/2026, answer due 8/27/2026. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "35",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-07",
+    "summary": "“ORDER Granting *as modified* 33 Administrative Motion to Continue Initial Case Management Conference. Signed by Judge P. Casey Pitts on 8/7/2026. Joint Case Management Statement due by 10/8/2026. Initial Case…”",
+    "significance": "minor_update",
+    "entry_number": "34",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-05",
+    "summary": "“ADMINISTRATIVE MOTION to Continue the Initial Case Management Conference filed by Jane Doe 1, Jane Doe 2, Jane Doe 3, Jane Doe 4, Jane Doe 5. Responses due by 8/10/2026.”",
+    "significance": "minor_update",
+    "entry_number": "33",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-04",
+    "summary": "“Summons Issued as to Stability AI U.S. Services Corporation, Stability AI, Inc., X.AI Corp., X.AI Holdings LLC, X.AI LLC. (jnk, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "32",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-08-03",
+    "summary": "“ORDER Granting Administrative Motion to Proceed Under Pseudonym. Signed by Judge P. Casey Pitts on 8/3/2026. (nmc, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "31",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-07-07",
+    "summary": "“Certificate of Interested Entities by Jane Doe 4, Jane Doe 5 (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "29",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-07-07",
+    "summary": "“Proposed Summons. (Martin, Annika)”",
+    "significance": "minor_update",
+    "entry_number": "28",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-07-07",
+    "summary": "“ADMINISTRATIVE MOTION TO PROCEED UNDER PSEUDONYM filed by Jane Doe 4, Jane Doe 5. Responses due by 7/13/2026.”",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-07-07",
+    "summary": "“AMENDED COMPLAINT against X.AI Corp., X.AI LLC. Filed by Jane Doe 1, Jane Doe 3, Jane Doe 2, Jane Doe 4, Jane Doe 5.”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-06-17",
+    "summary": "“ORDER GRANTING ADMINISTRATIVE MOTION FOR EXTENSION TO SERVE SUMMONS AND COMPLAINT re 23 ADMINISTRATIVE MOTION for Extension of Time to Serve Summons and Complaint filed by Jane Doe 2, Jane Doe 1, Jane Doe 3.…”",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-06-16",
+    "summary": "“CLERK'S NOTICE CONTINUING Initial Case Management Conference set for 6/18/2026, to 8/13/2026, at 01:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case Management Statement due by 8/6/2026. (This is a…”",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-06-12",
+    "summary": "“ADMINISTRATIVE MOTION for Extension of Time to Serve Summons and Complaint filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 6/16/2026.”",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-06-10",
+    "summary": "“RE-NOTICE OF ADMINISTRATIVE MOTION Proceed Under Pseudonym re 4 ADMINISTRATIVE MOTION Proceed Under Pseudonym Re-Notice filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 6/15/2026.”",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-06-09",
+    "summary": "“NOTICE of Appearance filed by Michelle A. Lamy on behalf of Jane Doe 1, Jane Doe 2, Jane Doe 3 (Lamy, Michelle)”",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-20",
+    "summary": "“CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because a party has not consented to the jurisdiction…”",
+    "significance": "minor_update",
+    "entry_number": "12",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-19",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-21775478.) Filing fee previously paid on 03/19/2026 filed by Jane Doe 1, Jane Doe 2, Jane Doe 3.”",
+    "significance": "minor_update",
+    "entry_number": "11",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-19",
+    "summary": "“CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by Jane Doe 1, Jane Doe 2, Jane Doe 3.. (Baehr-Jones, Vanessa)”",
+    "significance": "minor_update",
+    "entry_number": "10",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-19",
+    "summary": "“Certificate of Interested Entities by Jane Doe 1, Jane Doe 2, Jane Doe 3 (Baehr-Jones, Vanessa)”",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-19",
+    "summary": "“Administrative Motion to Relate by Jane Doe 1, Jane Doe 2, Jane Doe 3”",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-18",
+    "summary": "“TEXT-ONLY ORDER by Judge Susan van Keulen on 3/18/2026: The 3 Administrative Motion to Relate Case is TERMINATED WITHOUT PREJUDICE. Pursuant to Civil Local Rule 3-12(b), a motion to relate cases is to be filed…”",
+    "significance": "minor_update",
+    "entry_number": "7",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-17",
+    "summary": "“Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 6/9/2026. Initial Case Management Conference set for 6/16/2026 09:30 AM in San Jose, - Videoconference Only. (anj,…”",
+    "significance": "minor_update",
+    "entry_number": "6",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-17",
+    "summary": "“Case assigned to Magistrate Judge Susan van Keulen. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders…”",
+    "significance": "minor_update",
+    "entry_number": "5",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-16",
+    "summary": "“ADMINISTRATIVE MOTION Proceed Under Pseudonym filed by Jane Doe 1, Jane Doe 2, Jane Doe 3. Responses due by 3/20/2026.”",
+    "significance": "minor_update",
+    "entry_number": "4",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-16",
+    "summary": "“MOTION to Relate Case filed by Jane Doe 1, Jane Doe 2, Jane Doe 3.”",
+    "significance": "minor_update",
+    "entry_number": "3",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-16",
+    "summary": "“Proposed Summons.”",
+    "significance": "minor_update",
+    "entry_number": "2",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "doe-1-v-x-ai-corp",
+    "case_name": "Doe 1 v. X.AI Corp.",
+    "entry_date": "2026-03-16",
+    "summary": "“COMPLAINT with Jury Demand against X.AI Corp., X.AI LLC ( Filing fee $ 405, receipt number ACANDC-21757506.). Filed by Jane Doe 1, Jane Doe 3, Jane Doe 2. (Baehr-Jones, Vanessa)”",
+    "significance": "minor_update",
+    "entry_number": "1",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "umg-recordings-inc-v-suno-inc",
+    "case_name": "UMG Recordings, Inc. v. Suno, Inc.",
+    "entry_date": "2026-10-23",
+    "summary": "“District Judge F. Dennis Saylor, IV: ELECTRONIC ORDER entered granting 26 Motion for Leave to Appear Pro Hac Vice Added Mariah N. Rivera. Attorneys admitted Pro Hac Vice must have an individual upgraded PACER…”",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-12-09",
+    "summary": "“STIPULATION JOINT STIPULATION TO STAY META PLATFORMS, INC.S DEADLINE TO RESPOND TO COMPLAINTS [CIV. L. R. 6-1(A)] filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth)”",
+    "significance": "minor_update",
+    "entry_number": "13",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-12-08",
+    "summary": "“NOTICE of Appearance filed by Weinstein R. Mark on behalf of Meta Platforms, Inc. (Mark, Weinstein)”",
+    "significance": "minor_update",
+    "entry_number": "12",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-12-04",
+    "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Meta Platforms, Inc.. (Stameshkin, Elizabeth)”",
+    "significance": "minor_update",
+    "entry_number": "11",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-12-04",
+    "summary": "“NOTICE of Appearance filed by Elizabeth Lee Stameshkin on behalf of Meta Platforms, Inc. (Stameshkin, Elizabeth)”",
+    "significance": "minor_update",
+    "entry_number": "10",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-11-17",
+    "summary": "“WAIVER OF SERVICE Returned Executed filed by Patrick Parr, Nayomi Munaweera, Kevin Haworth, Raymond Bolton, Sergiy Klymchuk, Bryan Fry, Diane Anderson-Minshall, Robert Sheard, Nicholas Galemmo, James Alan…”",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-10-29",
+    "summary": "“Minute Entry for proceedings held before Judge Vince Chhabria: Further Case Management Conference held via Zoom on 10/29/2026 in case 3:23-cv-03417-VC; 3:25-cv-09579-VC; 3:26-cv-02333-VC; 3:26-cv-03725-VC;…”",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-10-28",
+    "summary": "The court issued an order relating three cases in the Sheard v. Meta Platforms, Inc. matter.",
+    "significance": "minor_update",
+    "entry_number": "6",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-10-23",
+    "summary": "“Judicial Referral for Purpose of Determining Relationship of Cases re 23-cv-3417 VC and 26-cv-12126 AMO. Signed by Judge Araceli Martinez-Olguin on 10/23/2026. (ads, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "5",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-10-20",
+    "summary": "“Case assigned to Judge Araceli Martinez-Olguin. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders and…”",
+    "significance": "minor_update",
+    "entry_number": "4",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-10-20",
+    "summary": "“Certificate of Interested Entities by Diane Anderson-Minshall, Frank Antenori, Robin Aufses, Susan Best, Charles Blackstone, Raymond Bolton, Rob Brooks, William Brozo, Hakan Butuner, David Collier-Brown, Ray…”",
+    "significance": "minor_update",
+    "entry_number": "3",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-10-19",
+    "summary": "“REPORT on the filing or determination of an action regarding Copyrights (AO-121) (cc: form mailed to register). (Brannen, Elizabeth)”",
+    "significance": "minor_update",
+    "entry_number": "2",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sheard-v-meta-platforms-inc",
+    "case_name": "Sheard v. Meta Platforms, Inc.",
+    "entry_date": "2026-10-19",
+    "summary": "“COMPLAINT (Filing fee $405, receipt number ACANDC-22611950.) against Meta Platforms, Inc.. Filed by Patrick Parr, Nayomi Munaweera, Kevin Haworth, Raymond Bolton, Sergiy Klymchuk, Bryan Fry, Diane…”",
+    "significance": "minor_update",
+    "entry_number": "1",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-10",
+    "summary": "“CASE REFERRED to Magistrate Judge Virginia K. DeMarchi for Discovery. (chh, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "488781960",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-12-23",
+    "summary": "CourtListener lists this filing as “Notice (Other)”.",
+    "significance": "minor_update",
+    "entry_number": "30",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-12-18",
+    "summary": "CourtListener lists this filing as “Transcript”.",
+    "significance": "minor_update",
+    "entry_number": "29",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-12-14",
+    "summary": "CourtListener lists this filing as “Copyright”.",
+    "significance": "minor_update",
+    "entry_number": "28",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-12-11",
+    "summary": "CourtListener lists this filing as “Order on Motion for Pro Hac Vice”.",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-12-11",
+    "summary": "CourtListener lists this filing as “Order on Motion for Pro Hac Vice”.",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-24",
+    "summary": "“ORDER Granting Joint Stipulations Regarding Briefing Schedules for Motions to Dismiss (44) in 5:26-cv-08505-EKL; (22) in case 5:26-cv-12308-EKL; (12) in case 5:26-cv-12473-EKL. Signed by Judge Eumi K.…”",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-24",
+    "summary": "Anthropic PBC filed a joint stipulation with proposed order regarding a briefing schedule for a motion to dismiss the amended complaint filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, and Reservoir Media Management (UK) Limited.",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-18",
+    "summary": "“CLERK'S NOTICE RESETTING CASE MANAGEMENT DEADLINES FOLLOWING REASSIGNMENT.Case Management Statement due by 2/24/2027. Initial Case Management Conference set for 3/10/2027 at 01:30 PM before Judge Eumi K. Lee.…”",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-18",
+    "summary": "“Certificate of Interested Entities by Reservoir Media Management (UK) Limited, Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited identifying Corporate Parent Reservoir Media Management, Inc.…”",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-17",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge Eumi K. Lee. Judge Beth Labson Freeman no longer assigned to the case. Counsel are instructed that all future filings shall…”",
+    "significance": "minor_update",
+    "entry_number": "19",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-16",
+    "summary": "“RELATED CASE ORDER. Case Nos. 26-cv-12308-BLF and 26-cv-12473-WHO are related to Case No. 24-cv-03811-EKL and shall be reassigned to Judge Eumi K. Lee. Signed by Judge Eumi K. Lee on 11/16/2026. (lrt, COURT…”",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-11",
+    "summary": "Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, and Reservoir Media Management (UK) Limited filed an amended complaint against Anthropic PBC.",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-11-06",
+    "summary": "“CLERKS NOTICE RESETTING CASE MANAGEMENT CONFERENCE FOLLOWING REASSIGNMENT. Joint Case Management Statement due by 4/1/2027. Initial Case Management Conference set for 4/8/2027, at 11:00 AM Videoconference Only…”",
+    "significance": "minor_update",
+    "entry_number": "16",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-anthropic-pbc",
+    "case_name": "Reservoir Media Management, Inc. v. Anthropic PBC",
+    "entry_date": "2026-10-26",
+    "summary": "“WAIVER OF SERVICE Returned Executed filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, Reservoir Media Management (UK) Limited. Service waived by Anthropic PBC waiver sent on…”",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-28",
+    "summary": "CourtListener lists this filing as “Order on Stipulation”.",
+    "significance": "minor_update",
+    "entry_number": "15",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-24",
+    "summary": "CourtListener lists this filing as “Initial Case Management Scheduling Order with ADR Deadlines”.",
+    "significance": "minor_update",
+    "entry_number": "11",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-23",
+    "summary": "CourtListener lists this filing as “Stipulation and Proposed Order”.",
+    "significance": "minor_update",
+    "entry_number": "10",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-23",
+    "summary": "CourtListener lists this filing as “Consent/Declination to Proceed Before a US Magistrate Judge”.",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-23",
+    "summary": "CourtListener lists this filing as “Consent/Declination to Proceed Before a US Magistrate Judge”.",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "king-v-snowflake-inc",
+    "case_name": "King v. Snowflake Inc.",
+    "entry_date": "2026-12-23",
+    "summary": "CourtListener lists this filing as “Summons Returned Executed”.",
+    "significance": "minor_update",
+    "entry_number": "7",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-12-28",
+    "summary": "CourtListener lists this filing as “Notice of Change of Address”.",
+    "significance": "minor_update",
+    "entry_number": "37",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "“NOTICE OF VIDEO SCHEDULING CONFERENCE FOR SETTLEMENT CONFERENCE. Scheduling Conference set for 12/8/2026 at 9:00 AM in San Francisco - Videoconference Only before Magistrate Judge Sallie Kim. Signed by Judge…”",
+    "significance": "minor_update",
+    "entry_number": "34",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-11-13",
+    "summary": "“ORDER REFERRING CASE to Magistrate Judge Kim for Settlement. Signed by Judge Vince Chhabria on 11/13/2026. (bxs, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "32",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-09-29",
+    "summary": "“Corporate Disclosure Statement by Abnormal AI, Inc. identifying Other Affiliate Greylock Partners, Other Affiliate Menlo Ventures for Abnormal AI, Inc.. (Kim, Phillip)”",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-09-08",
+    "summary": "“Order by Judge Vince Chhabria granting 22 Motion for Pro Hac Vice as to Sydney Cooper. (bxs, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-09-08",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22431806.) filed by Anthropic, PBC.”",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-09-04",
+    "summary": "“Order by Judge Vince Chhabria granting 20 Stipulation REGARDING EXTENSION OF PARTIES DEADLINES TO FILE ADR CERTIFICATIONS, MEET AND CONFER PURSUANT TO FED. R. CIV. P. 26(f), AND MAKE INITIAL DISCLOSURES. (bxs,…”",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-09-02",
+    "summary": "“STIPULATION WITH PROPOSED ORDER filed by Abnormal AI, Inc..”",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-08-10",
+    "summary": "“Order by Judge Vince Chhabria granting 17 Stipulation Regarding Acceptance of Service and Defendant's Deadline to Respond to the Complaint. (bxs, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "anthropic-pbc-v-abnormal-ai-inc",
+    "case_name": "Anthropic, PBC v. Abnormal AI, Inc.",
+    "entry_date": "2026-07-23",
+    "summary": "“STIPULATION WITH PROPOSED ORDER Regarding Acceptance of Service and Defendant's Deadline to Respond to the Complaint filed by Anthropic, PBC. (Liou, Joyce)”",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-12-11",
+    "summary": "CourtListener lists this filing as “Extension of Time”.",
+    "significance": "minor_update",
+    "entry_number": "41",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "Suno, Inc. filed an affidavit in support of its motion for an extension of time to respond to the amended complaint and for an order setting a briefing schedule and page limits.",
+    "significance": "minor_update",
+    "entry_number": "37",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "Suno, Inc. moved for an extension of time to respond to the amended complaint filed by plaintiffs and for an order setting a briefing schedule and page limits.",
+    "significance": "minor_update",
+    "entry_number": "36",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-11-30",
+    "summary": "“NOTICE of Withdrawal of Appearance by Lucy Prather (Prather, Lucy)”",
+    "significance": "minor_update",
+    "entry_number": "35",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-11-03",
+    "summary": "“NOTICE of Appearance by Brent Murphy on behalf of Suno, Inc. (Murphy, Brent)”",
+    "significance": "minor_update",
+    "entry_number": "32",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-28",
+    "summary": "“NOTICE of Appearance by Brittany N. Lovejoy on behalf of Suno, Inc. (Lovejoy, Brittany)”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-28",
+    "summary": "“NOTICE of Appearance by Joseph Wetzel on behalf of Suno, Inc. (Wetzel, Joseph)”",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-28",
+    "summary": "“NOTICE of Appearance by Andrew Gass on behalf of Suno, Inc. (Gass, Andrew)”",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-28",
+    "summary": "“District Judge Angel Kelley: ELECTRONIC ORDER entered APPROVING re 21 Stipulation Regarding Motion to Dismiss Briefing Schedule and Page Limits. Defendant's motion to dismiss shall be filed by November 3,…”",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-28",
+    "summary": "“District Judge Angel Kelley: ELECTRONIC ORDER entered GRANTING 20 Motion for Leave to Appear Pro Hac Vice Added Andrew M. Gass, Joseph R. Wetzel, and Brittany N. Lovejoy. Attorneys admitted Pro Hac Vice must…”",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-27",
+    "summary": "Suno, Inc. filed a stipulation regarding the briefing schedule and page limits for a motion to dismiss.",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-27",
+    "summary": "“MOTION for Leave to Appear Pro Hac Vice for admission of Andrew M. Gass, Joseph R. Wetzel, and Brittany N. Lovejoy Filing fee: $ 375, receipt number AMADC-12140780 by Suno, Inc..”",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-05",
+    "summary": "District Judge Angel Kelley entered a Standing Order Regarding Motion Practice.",
+    "significance": "minor_update",
+    "entry_number": "19",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-05",
+    "summary": "“ELECTRONIC NOTICE of Case Assignment. District Judge Angel Kelley assigned to case. If the trial Judge issues an Order of Reference of any matter in this case to a Magistrate Judge, the matter will be…”",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-05",
+    "summary": "“Refusal to Consent to Proceed Before a US Magistrate Judge. . (Austin, Audrey)”",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-01",
+    "summary": "“CORPORATE DISCLOSURE STATEMENT by Suno, Inc.. (Fellig, Shloime)”",
+    "significance": "minor_update",
+    "entry_number": "16",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-10-01",
+    "summary": "“NOTICE of Appearance by Shloime Fellig on behalf of Suno, Inc. (Fellig, Shloime)”",
+    "significance": "minor_update",
+    "entry_number": "15",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-09-11",
+    "summary": "“WAIVER OF SERVICE Returned Executed by David Lowery, Jason Isbell, Guy Forsyth, Eduardo Calle. Suno, Inc. waiver sent on 9/4/2026, answer due 11/3/2026. (Austin, Audrey)”",
+    "significance": "minor_update",
+    "entry_number": "14",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "lowery-v-suno-inc",
+    "case_name": "Lowery v. Suno, Inc.",
+    "entry_date": "2026-09-03",
+    "summary": "“NOTICE of Appearance by Lucy Prather on behalf of Eduardo Calle, Guy Forsyth, Jason Isbell, David Lowery (Prather, Lucy)”",
+    "significance": "minor_update",
+    "entry_number": "12",
+    "logged_at": "2027-01-01T20:54:38Z",
+    "summary_method": "excerpt"
+  },
+  {
     "case_id": "carlson-llc-v-anthropic-pbc",
     "case_name": "Carlson LLC v. Anthropic PBC",
     "entry_date": "2026-12-08",
