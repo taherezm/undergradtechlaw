@@ -1,5 +1,2385 @@
 [
   {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-12-14",
+    "summary": "CourtListener lists this filing as “Remark”.",
+    "significance": "minor_update",
+    "entry_number": "19",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-11-10",
+    "summary": "CourtListener lists this filing as “Summons Returned Executed”.",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-11-04",
+    "summary": "CourtListener lists this filing as “Order”.",
+    "significance": "minor_update",
+    "entry_number": "16",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "emmerich-newspapers-inc-v-microsoft-corporation",
+    "case_name": "Emmerich Newspapers, Inc. v. Microsoft Corporation",
+    "entry_date": "2026-10-21",
+    "summary": "CourtListener lists this filing as “Summons Reissued”.",
+    "significance": "minor_update",
+    "entry_number": "15",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-17",
+    "summary": "“CASE REFERRED to Magistrate Judge Virginia K. DeMarchi for Discovery (mxg, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "487856109",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-12-08",
+    "summary": "CourtListener lists this filing as “Order on Stipulation”.",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-25",
+    "summary": "“ORDER Granting 17 Motion for Pro Hac Vice as to attorney Rachel Elizabeth Sereix. Signed by Judge Eumi K. Lee (lrt, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-25",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22776138.) filed by Alphabet Inc., Frances H. Arnold, Anat Ashkenazi, Sergey Brin, R. Martin Chavez, L. John Doerr, Roger W.…”",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-17",
+    "summary": "“Certificate of Interested Entities by Alphabet Inc., Frances H. Arnold, Anat Ashkenazi, Sergey Brin, R. Martin Chavez, L. John Doerr, Roger W. Ferguson Jr., John L. Hennessy, Larry Page, Sundar Pichai, Ruth…”",
+    "significance": "minor_update",
+    "entry_number": "16",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-17",
+    "summary": "“Corporate Disclosure Statement by Alphabet Inc. (Feldman, Boris)”",
+    "significance": "minor_update",
+    "entry_number": "15",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-17",
+    "summary": "“CLERK'S NOTICE RESETTING CASE MANAGEMENT DEADLINES FOLLOWING REASSIGNMENT. Case Management Statement due by 2/10/2027. Initial Case Management Conference set for 2/24/2027 at 01:30 PM before Judge Eumi K. Lee.…”",
+    "significance": "minor_update",
+    "entry_number": "14",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-17",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Judge Eumi K. Lee. Magistrate Judge Susan van Keulen no…”",
+    "significance": "minor_update",
+    "entry_number": "13",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-17",
+    "summary": "“CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because either (1) a party has not consented to the…”",
+    "significance": "minor_update",
+    "entry_number": "12",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "rosen-v-pichai-2",
+    "case_name": "Rosen v. Pichai",
+    "entry_date": "2026-11-16",
+    "summary": "“CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by Alphabet Inc., Frances H. Arnold, Anat Ashkenazi, Sergey Brin, R. Martin Chavez, L. John Doerr, Roger W. Ferguson Jr., John L. Hennessy, Larry…”",
+    "significance": "minor_update",
+    "entry_number": "11",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-07",
+    "summary": "“Reset Hearing as to 22 Motion to Dismiss, Motion for Partial Summary Judgment and Motion for More Definite Statement: Motion Hearings set for 9/4/2026 at 10:00 AM in San Francisco, Courtroom A, 15th Floor…”",
+    "significance": "minor_update",
+    "entry_number": "489866148",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-12-28",
+    "summary": "CourtListener lists this filing as “Answer to Complaint”.",
+    "significance": "minor_update",
+    "entry_number": "57",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-10-02",
+    "summary": "“Transcript of Proceedings held on September 25, 2026, before Judge Alex G. Tse. Court Reporter/Transcriber Velvet Quill Communications, telephone number info@velvetquill.com. Per General Order No. 59 and…”",
+    "significance": "minor_update",
+    "entry_number": "54",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-09-28",
+    "summary": "“TRANSCRIPT ORDER for proceedings held on 09/25/2026 before Magistrate Judge Alex G. Tse by Humza Ahmed, Automax AI (US) Inc., Automax AI Inc., for Recorded Proceeding - San Francisco. (Robinson, Ashley)”",
+    "significance": "minor_update",
+    "entry_number": "53",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-09-28",
+    "summary": "“TRANSCRIPT ORDER for proceedings held on 09/25/26 before Magistrate Judge Alex G. Tse by True Footage Inc., for Recorded Proceeding - San Francisco. (Gregorian, Todd)”",
+    "significance": "minor_update",
+    "entry_number": "52",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-09-25",
+    "summary": "“Minute Entry for proceedings held before Magistrate Judge Alex G. Tse: Motion Hearing held on 9/25/2026. Argument heard. The Court takes the matters under submission. Liberty Recording Time: 10:00 - 10:58.…”",
+    "significance": "minor_update",
+    "entry_number": "51",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-09-04",
+    "summary": "“Joint Discovery Letter Brief filed by True Footage Inc..”",
+    "significance": "minor_update",
+    "entry_number": "50",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-08-24",
+    "summary": "“CLERK'S NOTICE RESETTING 22 MOTION HEARINGS.MOTION to Dismiss, MOTION for Partial Summary Judgment, MOTION for More Definite Statement are HEREBY RESET from 9/4/2026 to 9/25/2026 at 10:00 AM in San Francisco,…”",
+    "significance": "minor_update",
+    "entry_number": "49",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-08-11",
+    "summary": "Christopher J. Wiener submitted a declaration in support of the reply filed by Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc. in support of their motion to dismiss, motion for partial summary judgment, and motion for more definite statement.",
+    "significance": "minor_update",
+    "entry_number": "48",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-08-11",
+    "summary": "Ashley N. Robinson filed a declaration in support of the reply brief submitted by Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc. in further support of their motion to dismiss, motion for partial summary judgment, and motion for more definite statement.",
+    "significance": "minor_update",
+    "entry_number": "47",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-08-11",
+    "summary": "Defendants Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc. filed a reply in support of their motion to dismiss, motion for partial summary judgment, and motion for more definite statement.",
+    "significance": "minor_update",
+    "entry_number": "46",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-30",
+    "summary": "“CLERK'S NOTICE VACATING CASE MANAGEMENT CONFERENCE DEADLINES. You are hereby notified that Case Management Conference and CMC Statement deadlines previously set before Judge Araceli Martinez-Olguin, are…”",
+    "significance": "minor_update",
+    "entry_number": "45",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-29",
+    "summary": "True Footage Inc. filed a response to the defendants' Request for Judicial Notice that was filed in support of their motion to dismiss, motion for partial summary judgment, and motion for more definite statement.",
+    "significance": "minor_update",
+    "entry_number": "44",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-29",
+    "summary": "True Footage Inc. filed the Declaration of Samantha Cox-Parra in support of its opposition to Automax AI Inc.'s motion to dismiss and motion for partial summary judgment.",
+    "significance": "minor_update",
+    "entry_number": "43",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-29",
+    "summary": "Todd R. Gregorian filed a declaration on behalf of True Footage Inc. in support of True Footage Inc.'s opposition to defendants' motion to dismiss, motion for partial summary judgment, and motion for more definite statement.",
+    "significance": "minor_update",
+    "entry_number": "42",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-29",
+    "summary": "True Footage Inc. filed an opposition to the motion to dismiss, motion for partial summary judgment, and motion for more definite statement filed by Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc.",
+    "significance": "minor_update",
+    "entry_number": "41",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-22",
+    "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by True Footage Inc.. (Gregorian, Todd)”",
+    "significance": "minor_update",
+    "entry_number": "40",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-20",
+    "summary": "“NOTICE of Change of Address by Samantha Cox-Parra (Cox-Parra, Samantha)”",
+    "significance": "minor_update",
+    "entry_number": "39",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-13",
+    "summary": "“NOTICE of Appearance filed by Samantha Cox-Parra on behalf of True Footage Inc. (Cox-Parra, Samantha)”",
+    "significance": "minor_update",
+    "entry_number": "38",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-08",
+    "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options (Millsaps, Rhett)”",
+    "significance": "minor_update",
+    "entry_number": "37",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-08",
+    "summary": "“ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options (Kropp, Garner)”",
+    "significance": "minor_update",
+    "entry_number": "36",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-06",
+    "summary": "“Renotice motion hearing re 22 MOTION to Dismiss MOTION for Partial Summary Judgment MOTION for More Definite Statement filed byHumza Ahmed, Automax AI (US) Inc., Automax AI Inc.. (Related document(s) 22 )…”",
+    "significance": "minor_update",
+    "entry_number": "35",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-07-02",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Magistrate Judge Alex G. Tse. Judge Araceli Martinez-Olguin…”",
+    "significance": "minor_update",
+    "entry_number": "34",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-30",
+    "summary": "“CLERK'S NOTICE ON REASSIGNMENT. You are noticed that the Court has scheduled an Initial Case Management Conference before Judge Araceli Martinez-Olguin upon reassignment. For a copy of Judge Martinez-Olguin's…”",
+    "significance": "minor_update",
+    "entry_number": "32",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-30",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Judge Araceli Martinez-Olguin. Magistrate Judge Joseph C.…”",
+    "significance": "minor_update",
+    "entry_number": "31",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-30",
+    "summary": "Judge Joseph C. Spero signed an order of recusal in the case brought by True Footage Inc. against Automax AI Inc. and related defendants.",
+    "significance": "minor_update",
+    "entry_number": "30",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-29",
+    "summary": "Defendants Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc. filed a proposed order in support of their motion to dismiss, motion for partial summary judgment, and motion for more definite statement directed at the complaint filed by True Footage Inc.",
+    "significance": "minor_update",
+    "entry_number": "29",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-29",
+    "summary": "Rhett O. Millsaps II filed a declaration in support of the motion to dismiss, motion for partial summary judgment, and motion for more definite statement filed by Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc.",
+    "significance": "minor_update",
+    "entry_number": "28",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-29",
+    "summary": "Huzaifa Ahmad filed a declaration in support of defendants Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc.'s motion to dismiss, motion for partial summary judgment, and motion for more definite statement against plaintiff True Footage Inc.",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-29",
+    "summary": "Humza Ahmed, on behalf of himself and Automax AI Inc. and Automax AI (US) Inc., filed a declaration in support of defendants' motion to dismiss, motion for partial summary judgment, and motion for more definite statement directed at True Footage Inc.'s complaint.",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-29",
+    "summary": "Katelyn A. Berens submitted a declaration in support of defendants Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc.'s motion to dismiss, motion for partial summary judgment, and motion for more definite statement filed against plaintiff True Footage Inc.",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-29",
+    "summary": "Christopher J. Wiener filed a declaration in support of defendants Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc.'s motion to dismiss, motion for partial summary judgment, and motion for more definite statement directed at True Footage Inc.'s complaint.",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-29",
+    "summary": "Defendants Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc. filed a Request for Judicial Notice in support of their motion to dismiss, motion for partial summary judgment, and motion for more definite statement against plaintiff True Footage Inc.",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-29",
+    "summary": "Defendants Humza Ahmed, Automax AI (US) Inc., and Automax AI Inc. filed a motion to dismiss, motion for partial summary judgment, and motion for more definite statement in response to the complaint filed by True Footage Inc.",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-24",
+    "summary": "“CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by Humza Ahmed, Automax AI (US) Inc., Automax AI Inc... (Millsaps, Rhett)”",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-15",
+    "summary": "“ORDER Signed by Magistrate Judge Joseph C. Spero granting 17 Motion for Pro Hac Vice for Jonathan Harris. (spp, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-15",
+    "summary": "“ORDER Signed by Magistrate Judge Joseph C. Spero granting 18 Motion for Pro Hac Vice for Ashley Robinson. (spp, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "19",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-15",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22098926.) filed by Humza Ahmed, Automax AI (US) Inc., Automax AI Inc.. (Robinson, Ashley)”",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-15",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22098854.) filed by Humza Ahmed, Automax AI (US) Inc., Automax AI Inc.. (Harris, Jonathan)”",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-06-13",
+    "summary": "“Certificate of Interested Entities by Humza Ahmed, Automax AI (US) Inc., Automax AI Inc. (Millsaps, Rhett)”",
+    "significance": "minor_update",
+    "entry_number": "16",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-05-15",
+    "summary": "“SUMMONS Returned Executed by True Footage Inc.. Humza Ahmed served on 5/10/2026, answer due 6/1/2026; Automax AI (US) Inc. served on 5/15/2026, answer due 6/5/2026; Automax AI Inc. served on 5/15/2026, answer…”",
+    "significance": "minor_update",
+    "entry_number": "10",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-05-07",
+    "summary": "“CONSENT/DECLINATION to Proceed Before a US Magistrate Judge by True Footage Inc... (Kropp, Garner)”",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-04-28",
+    "summary": "“Summons Issued as to Humza Ahmed, Automax AI (US) Inc., Automax AI Inc. (slh, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-04-28",
+    "summary": "“Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 7/22/2026. Initial Case Management Conference set for 7/29/2026 at 02:00 PM in San Francisco, via Videoconference…”",
+    "significance": "minor_update",
+    "entry_number": "7",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-04-23",
+    "summary": "“NOTICE of Appearance filed by Gregory P. Adams on behalf of True Footage Inc. (Adams, Gregory)”",
+    "significance": "minor_update",
+    "entry_number": "6",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-04-23",
+    "summary": "“NOTICE of Appearance filed by Garner F. Kropp on behalf of True Footage Inc. (Kropp, Garner)”",
+    "significance": "minor_update",
+    "entry_number": "5",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-04-23",
+    "summary": "“Case assigned to Magistrate Judge Joseph C. Spero. Counsel for plaintiff or the removing party is responsible for serving the Complaint or Notice of Removal, Summons and the assigned judge's standing orders…”",
+    "significance": "minor_update",
+    "entry_number": "4",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-04-22",
+    "summary": "“Proposed Summons. (Gregorian, Todd)”",
+    "significance": "minor_update",
+    "entry_number": "3",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-04-22",
+    "summary": "“Corporate Disclosure Statement by True Footage Inc. (Gregorian, Todd)”",
+    "significance": "minor_update",
+    "entry_number": "2",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "true-footage-inc-v-automax-ai-inc",
+    "case_name": "True Footage Inc. v. Automax AI Inc.",
+    "entry_date": "2026-04-22",
+    "summary": "True Footage Inc. filed a complaint against Automax AI Inc., Automax AI (US) Inc., and Humza Ahmed.",
+    "significance": "minor_update",
+    "entry_number": "1",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "great-bowery-inc-d-b-a-trunk-archive-v-goodfire-ai-inc",
+    "case_name": "Great Bowery Inc d/b/a Trunk Archive v. Goodfire AI, Inc",
+    "entry_date": "2026-12-28",
+    "summary": "CourtListener lists this filing as “Summons Returned Executed”.",
+    "significance": "minor_update",
+    "entry_number": "13",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-23",
+    "summary": "“CASE REFERRED to Magistrate Judge Susan van Keulen for Discovery (mxg, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "471087682",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-11-18",
+    "summary": "“CASE REFERRED to Private ADR. (cmf, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "487625719",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-23",
+    "summary": "CourtListener lists this filing as “Transcript”.",
+    "significance": "minor_update",
+    "entry_number": "82",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-17",
+    "summary": "“Minute Entry for proceedings held before Judge P. Casey Pitts: Motion Hearing re 48 Motion to Dismiss and 67 Motion to Stay Discovery held on 12/17/2026. Argument of counsel heard. Court takes matters under…”",
+    "significance": "minor_update",
+    "entry_number": "81",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-17",
+    "summary": "“ORDER Granting 78 Motion for Pro Hac Vice as to attorney Dominique Macaluso. Signed by Judge P. Casey Pitts on 12/17/2026. (nmc, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "80",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-16",
+    "summary": "“NOTICE of Appearance filed by Gazal Homayouni on behalf of Anthropic PBC (Homayouni, Gazal)”",
+    "significance": "minor_update",
+    "entry_number": "79",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-16",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 350, receipt number ACANDC-22868922.) filed by Anthropic PBC.”",
+    "significance": "minor_update",
+    "entry_number": "78",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-14",
+    "summary": "“NOTICE of Appearance filed by Jingyuan Luo on behalf of Anthropic PBC (Luo, Jingyuan)”",
+    "significance": "minor_update",
+    "entry_number": "77",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-11",
+    "summary": "“NOTICE of Withdrawal filed by Grace Yu-Ting Yang, no longer appearing on behalf of Benjamin Mann in this case (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "76",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-12-11",
+    "summary": "“NOTICE of Withdrawal filed by Grace Yu-Ting Yang, no longer appearing on behalf of Dario Amodei in this case (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "75",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-11-12",
+    "summary": "The plaintiffs filed a stipulation and proposed order selecting private ADR in this action against Anthropic PBC.",
+    "significance": "minor_update",
+    "entry_number": "72",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-11-09",
+    "summary": "Anthropic PBC filed a reply in support of its motion to stay discovery pending its motion to dismiss.",
+    "significance": "minor_update",
+    "entry_number": "71",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-09",
+    "summary": "Anthropic PBC filed a reply in support of its motion to dismiss the First Amended Complaint.",
+    "significance": "minor_update",
+    "entry_number": "62",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-08",
+    "summary": "“JOINT CASE MANAGEMENT STATEMENT filed by Tiffany Aliche, Bert Bates, Vince Beiser, Clara Bingham, Susan Bliler, Barbara Marie Bonneau, Cylin Busby, Busby Ross Inc., Nolan Bushnell, Stephen J. Caldas, Anne…”",
+    "significance": "minor_update",
+    "entry_number": "61",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-08",
+    "summary": "“ADMINISTRATIVE MOTION FOR PERMISSION TO APPEAR BY ZOOM AT INITIAL CASE MANAGEMENT CONFERENCE (L.R. 7-11) re 31 Clerk's Notice,, Terminate Hearings,, Set Motion and Deadlines/Hearings, to be appear via Zoom at…”",
+    "significance": "minor_update",
+    "entry_number": "60",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-05",
+    "summary": "“NOTICE of Appearance filed by Nelson Campbell on behalf of Tiffany Aliche, Bert Bates, Vince Beiser, Clara Bingham, Susan Bliler, Barbara Marie Bonneau, Cylin Busby, Busby Ross Inc., Nolan Bushnell, Stephen J.…”",
+    "significance": "minor_update",
+    "entry_number": "59",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-05",
+    "summary": "“Certificate of Interested Entities by Benjamin Mann (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "58",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-05",
+    "summary": "“Certificate of Interested Entities by Dario Amodei (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "57",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-02",
+    "summary": "Michael P. Manapol filed a declaration in support of plaintiffs' opposition to Anthropic PBC's motion to dismiss the First Amended Complaint and plaintiffs' request for judicial notice.",
+    "significance": "minor_update",
+    "entry_number": "56",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-02",
+    "summary": "Plaintiffs filed a request for judicial notice in support of their opposition to Anthropic PBC's motion to dismiss the First Amended Complaint.",
+    "significance": "minor_update",
+    "entry_number": "55",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-10-02",
+    "summary": "The plaintiffs filed an opposition to Anthropic PBC's motion to dismiss the First Amended Complaint.",
+    "significance": "minor_update",
+    "entry_number": "54",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-09-18",
+    "summary": "“Joinder re 48 MOTION to Dismiss Anthropic PBC's Motion to Dismiss First Amended Complaint by Benjamin Mann. (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "50",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-09-18",
+    "summary": "“Joinder re 48 MOTION to Dismiss Anthropic PBC's Motion to Dismiss First Amended Complaint by Dario Amodei. (Yang, Grace)”",
+    "significance": "minor_update",
+    "entry_number": "49",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-09-18",
+    "summary": "Anthropic PBC filed a motion to dismiss the First Amended Complaint against it in Shakespeare v. Anthropic PBC.",
+    "significance": "minor_update",
+    "entry_number": "48",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-09-01",
+    "summary": "Plaintiffs filed an opposition to defendant Benjamin Mann's motion for an extension of time to file an answer to the First Amended Complaint.",
+    "significance": "minor_update",
+    "entry_number": "47",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-09-01",
+    "summary": "“NOTICE of Appearance filed by Miranda Kane on behalf of Dario Amodei, Benjamin Mann (Kane, Miranda)”",
+    "significance": "minor_update",
+    "entry_number": "46",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-08-28",
+    "summary": "Benjamin Mann filed a motion for an extension of time to answer the amended complaint filed by plaintiffs against Dario Amodei, Anthropic PBC, and Benjamin Mann.",
+    "significance": "minor_update",
+    "entry_number": "45",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-08-17",
+    "summary": "“REPORT on the filing or determination of an action regarding (Amended AO-121 form to include new works) (cc: form mailed to register). (Bartolomei, James)”",
+    "significance": "minor_update",
+    "entry_number": "38",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-08-17",
+    "summary": "Plaintiffs filed a First Amended Complaint against Dario Amodei, Anthropic PBC, and Benjamin Mann, adding additional plaintiffs to the action originally commenced by the parties identified in the initial complaint.",
+    "significance": "minor_update",
+    "entry_number": "37",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-08-17",
+    "summary": "“Certificate of Interested Entities by Anthropic PBC identifying Other Affiliate Alphabet, Inc., Other Affiliate Google LLC, Other Affiliate Amazon Web Services, Inc., which is a wholly owned subsidiary of…”",
+    "significance": "minor_update",
+    "entry_number": "36",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-08-05",
+    "summary": "“CLERK'S NOTICE RESETTING INITIAL CASE MANAGEMENT CONFERENCE. Initial Case Management Conference previously set for 9/17/2026 is RESET for 10/15/2026 at 02:00 PM in San Jose, Courtroom 8, 4th Floor. Joint Case…”",
+    "significance": "minor_update",
+    "entry_number": "31",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-08-05",
+    "summary": "“***DISREGARD. SEE CLERK'S NOTICE AT ECF 31 .”",
+    "significance": "minor_update",
+    "entry_number": "30",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-07-17",
+    "summary": "“CERTIFICATE OF SERVICE by Tiffany Aliche, Bert Bates, Vince Beiser, Clara Bingham, Susan Bliler, Barbara Marie Bonneau, Cylin Busby, Busby Ross Inc., Nolan Bushnell, Stephen J. Caldas, Anne Canadeo, Scott…”",
+    "significance": "minor_update",
+    "entry_number": "28",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-07-07",
+    "summary": "“CLERKS NOTICE RESETTING CASE MANAGEMENT CONFERENCE FOLLOWING REASSIGNMENT. Joint Case Management Statement due by 9/10/2026. Initial Case Management Conference set for 9/17/2026 01:00 PM in San Jose, Courtroom…”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-07-07",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge P. Casey Pitts. Judge Eumi K. Lee no longer assigned to the case. Counsel are instructed that all future filings shall bear the…”",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-07-07",
+    "summary": "The court related the case filed by plaintiffs including Rip Esselstyn and others against Anthropic PBC, Dario Amodei, and Benjamin Mann to another matter.",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-30",
+    "summary": "The court issued an order regarding bar admission to practice for Benjamin F. Tookey.",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-30",
+    "summary": "“ORDER Granting 20 Motion for Pro Hac Vice as to attorney Mark S. Kaufman. Signed by Judge Eumi K. Lee. (lrt, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-30",
+    "summary": "“Second MOTION for leave to appear in Pro Hac Vice by Mark S. Kaufman ( Filing fee $ 328, receipt number ACANDC-22158577.) filed by Julie Cross, Stanley Ginsberg, Thomas Guzman-Sanchez, K. W. Jeter, Barron…”",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-25",
+    "summary": "“Summons Returned Executed, Anthropic PBC served on 6/24/2026, answer due 7/15/2026. by Tiffany Aliche, Bert Bates, Vince Beiser, Clara Bingham, Susan Bliler, Barbara Marie Bonneau, Cylin Busby, Busby Ross…”",
+    "significance": "minor_update",
+    "entry_number": "19",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-23",
+    "summary": "“NOTICE of Appearance filed by Michael P. Manapol on behalf of Tiffany Aliche, Bert Bates, Vince Beiser, Clara Bingham, Susan Bliler, Barbara Marie Bonneau, Cylin Busby, Busby Ross Inc., Nolan Bushnell, Stephen…”",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-23",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice by Mark S. Kaufman ( Filing fee $ 328, receipt number ACANDC-22132507.) filed by Julie Cross, Stanley Ginsberg, Thomas Guzman-Sanchez, K. W. Jeter, Barron Lerner, Ben…”",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-23",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Judge Eumi K. Lee. Magistrate Judge Nathanael M. Cousins no…”",
+    "significance": "minor_update",
+    "entry_number": "16",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "shakespeare-v-anthropic-pbc",
+    "case_name": "Shakespeare v. Anthropic PBC",
+    "entry_date": "2026-06-23",
+    "summary": "“CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because a party has not consented to the jurisdiction…”",
+    "significance": "minor_update",
+    "entry_number": "15",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-12-22",
+    "summary": "CourtListener lists this filing as “ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options”.",
+    "significance": "minor_update",
+    "entry_number": "36",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-12-22",
+    "summary": "CourtListener lists this filing as “Notice (Other)”.",
+    "significance": "minor_update",
+    "entry_number": "35",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-12-22",
+    "summary": "CourtListener lists this filing as “Order on Stipulation”.",
+    "significance": "minor_update",
+    "entry_number": "34",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-12-22",
+    "summary": "CourtListener lists this filing as “ADR Certification (ADR L.R. 3-5 b) of discussion of ADR options”.",
+    "significance": "minor_update",
+    "entry_number": "33",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-12-22",
+    "summary": "CourtListener lists this filing as “Stipulation and Proposed Order”.",
+    "significance": "minor_update",
+    "entry_number": "32",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-12-02",
+    "summary": "CourtListener lists this filing as “Order on Motion for Pro Hac Vice”.",
+    "significance": "minor_update",
+    "entry_number": "31",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is directly assigned to Judge Rita F. Lin. Judge Haywood S Gilliam, Jr no longer assigned to the case. Counsel are instructed that all future filings shall…”",
+    "significance": "minor_update",
+    "entry_number": "28",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "“CLERK'S NOTICE ON REASSIGNMENT. You are noticed that the Court has scheduled an Initial Case Management Conference before Judge Rita F. Lin upon reassignment. For a copy of Judge Rita Lin's Standing Order and…”",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "“ORDER RELATING CASE. The court finds the cases are related: 3:26-cv-08507-RFL, 26-cv-12305-HSG, 26-cv-13398-BLF, and 26-cv-13399-BLF. Signed by Judge Rita F. Lin on 11/25/2026. (ejk, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22777077.) filed by Suno, Inc..”",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-24",
+    "summary": "“Order by Judge Haywood S. Gilliam, Jr. GRANTING 23 Motion for Pro Hac Vice, as to Andrew Hunt Davis. (nmh, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-17",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice for Andrew Hunt Davis ( Filing fee $ 328, receipt number ACANDC-22733460.) filed by Reservoir Media Management (UK) Limited, Reservoir Media Management, Inc.,…”",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-06",
+    "summary": "“Certificate of Interested Entities by Reservoir Media Management (UK) Limited, Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited (Busch, Richard)”",
+    "significance": "minor_update",
+    "entry_number": "19",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-05",
+    "summary": "“Certificate of Interested Entities by Suno, Inc. (Gushman, Robin)”",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-05",
+    "summary": "“Rule 7.1 Disclosures by Suno, Inc. (Gushman, Robin)”",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-05",
+    "summary": "“NOTICE of Appearance filed by Robin L. Gushman on behalf of Suno, Inc. (Gushman, Robin)”",
+    "significance": "minor_update",
+    "entry_number": "16",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-05",
+    "summary": "“NOTICE of Appearance filed by Joseph Richard Wetzel on behalf of Suno, Inc. (Wetzel, Joseph)”",
+    "significance": "minor_update",
+    "entry_number": "15",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-05",
+    "summary": "“NOTICE of Appearance filed by Brittany Nichole Lovejoy on behalf of Suno, Inc. (Lovejoy, Brittany)”",
+    "significance": "minor_update",
+    "entry_number": "14",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-05",
+    "summary": "“NOTICE of Appearance filed by Andrew Michael Gass on behalf of Suno, Inc. (Gass, Andrew)”",
+    "significance": "minor_update",
+    "entry_number": "13",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-11-02",
+    "summary": "“CLERK'S NOTICE SETTING A CASE MANAGEMENT CONFERENCE FOR REASSIGNED CIVIL CASE. Notice is hereby given that a Case Management Conference via a Zoom webinar has been set for 1/19/2027, before Judge Haywood S.…”",
+    "significance": "minor_update",
+    "entry_number": "12",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-10-30",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Judge Haywood S Gilliam, Jr. Magistrate Judge Nathanael M.…”",
+    "significance": "minor_update",
+    "entry_number": "11",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-10-26",
+    "summary": "“WAIVER OF SERVICE Returned Executed filed by Reservoir Media Management, Inc., Shapiro, Bernstein & Co. Limited, Reservoir Media Management (UK) Limited. Service waived by Suno, Inc. waiver sent on 10/23/2026,…”",
+    "significance": "minor_update",
+    "entry_number": "10",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-10-26",
+    "summary": "“CLERK'S NOTICE OF IMPENDING REASSIGNMENT TO A U.S. DISTRICT COURT JUDGE: The Clerk of this Court will now randomly reassign this case to a District Judge because a party has not consented to the jurisdiction…”",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-10-26",
+    "summary": "“Summons Issued as to Suno, Inc. (kxo, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "reservoir-media-management-inc-v-suno-inc",
+    "case_name": "Reservoir Media Management, Inc. v. Suno, Inc.",
+    "entry_date": "2026-10-23",
+    "summary": "“Initial Case Management Scheduling Order with ADR Deadlines: Case Management Statement due by 1/13/2027. Initial Case Management Conference set for 10/20/2027 10:00 AM in San Jose, - Videoconference Only.…”",
+    "significance": "minor_update",
+    "entry_number": "7",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-07-24",
+    "summary": "“CASE ACCEPTED AS RELATED. Create association to 1:24-cv-04777-AKH. Notice of Assignment to follow. (tro)”",
+    "significance": "minor_update",
+    "entry_number": "472236313",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-11-24",
+    "summary": "“NOTICE OF CASE REASSIGNMENT to Judge Jeannette A. Vargas. Judge Alvin K. Hellerstein is no longer assigned to the case..(gp)”",
+    "significance": "minor_update",
+    "entry_number": "487366222",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-07-24",
+    "summary": "“NOTICE OF CASE REASSIGNMENT to Judge Alvin K. Hellerstein. Judge Unassigned is no longer assigned to the case. (tro)”",
+    "significance": "minor_update",
+    "entry_number": "472236314",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-07-24",
+    "summary": "“Magistrate Judge Sarah L. Cave is designated to handle matters that may be referred in this case. Pursuant to 28 U.S.C. Section 636(c), Fed. R. Civ. P. 73(b)(1), and Local Civil Rule 73.1, parties are notified…”",
+    "significance": "minor_update",
+    "entry_number": "472236315",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-12-14",
+    "summary": "CourtListener lists this filing as “Status Report”.",
+    "significance": "minor_update",
+    "entry_number": "29",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-08-31",
+    "summary": "“RDER GRANTING MOTION TO ADMIT COUNSEL PRO HAC VICE 22 Motion for Andrew M. Gass to Appear Pro Hac Vice. IT IS HEREBY ORDERED that Applicant is admitted to practice pro /we vice in the above-captioned matter in…”",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-08-31",
+    "summary": "“ORDER GRANTING MOTION TO ADMIT COUNSEL PRO HAC VICE 23 Motion for Brittany N. Lovejoy to Appear Pro Hac Vice. IT IS HEREBY ORDERED that Applicant is admitted to practice pro /we vice in the above-captioned…”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-08-27",
+    "summary": "Uncharted Labs, Inc. filed an answer to the complaint brought by Sony Music Entertainment and related plaintiffs.",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "sony-music-entertainment-v-uncharted-labs-inc-d-b-a-udio-com",
+    "case_name": "Sony Music Entertainment v. Uncharted Labs, Inc. d/b/a Udio.com",
+    "entry_date": "2026-08-27",
+    "summary": "“RULE 7.1 CORPORATE DISCLOSURE STATEMENT. No Corporate Parent. Document filed by Uncharted Labs, Inc...(Lovejoy, Brittany)”",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-20",
+    "summary": "“Pro Hac Vice Attorney Grayson W Russell for Flinn Artificial Intelligence (AI) Technologies, LLC added for electronic noticing. Pursuant to Local Rule 83.5 (d)., Delaware counsel shall be the registered users…”",
+    "significance": "minor_update",
+    "entry_number": "487186609",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-18",
+    "summary": "“Case Assigned to Judge Gregory B. Williams. Please include the initials of the Judge (GBW) after the case number on all documents filed. (alb)”",
+    "significance": "minor_update",
+    "entry_number": "487186604",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-19",
+    "summary": "“Pro Hac Vice Attorney Brett C. Govett for Flinn Artificial Intelligence (AI) Technologies, LLC added for electronic noticing. Pursuant to Local Rule 83.5 (d)., Delaware counsel shall be the registered users of…”",
+    "significance": "minor_update",
+    "entry_number": "487186607",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-20",
+    "summary": "“Pro Hac Vice Attorney Daniel S. Leventhal for Flinn Artificial Intelligence (AI) Technologies, LLC added for electronic noticing. Pursuant to Local Rule 83.5 (d)., Delaware counsel shall be the registered…”",
+    "significance": "minor_update",
+    "entry_number": "487186608",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-19",
+    "summary": "“Pro Hac Vice Attorney John P. Poulos for Flinn Artificial Intelligence (AI) Technologies, LLC added for electronic noticing. Pursuant to Local Rule 83.5 (d)., Delaware counsel shall be the registered users of…”",
+    "significance": "minor_update",
+    "entry_number": "487186606",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-12-03",
+    "summary": "CourtListener lists this filing as “Disclosure Statement”.",
+    "significance": "minor_update",
+    "entry_number": "11",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-19",
+    "summary": "“ORDER re 7 MOTION for Pro Hac Vice Appearance of Attorney Brett C. Govett, Daniel S. Leventhal, John P. Poulos, and Grayson W. Russell filed by Flinn Artificial Intelligence (AI) Technologies, LLC. Signed by…”",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-18",
+    "summary": "“Pro Hac Vice Fee - Credit Card Payment received for Brett C. Govett, Daniel S. Leventhal, John P. Poulos, and Grayson W. Russell. ( re 7 MOTION for Pro Hac Vice Appearance of Attorney Brett C. Govett, Daniel…”",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "flinn-artificial-intelligence-ai-technologies-llc-v-anthropic-pbc",
+    "case_name": "Flinn Artificial Intelligence (AI) Technologies, LLC v. Anthropic , PBC",
+    "entry_date": "2026-11-18",
+    "summary": "“MOTION for Pro Hac Vice Appearance of Attorney Brett C. Govett, Daniel S. Leventhal, John P. Poulos, and Grayson W. Russell - filed by Flinn Artificial Intelligence (AI) Technologies, LLC. (Lyons, Jeffrey)”",
+    "significance": "minor_update",
+    "entry_number": "7",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "das-v-meta-platforms-inc",
+    "case_name": "Das v. Meta Platforms, Inc.",
+    "entry_date": "2026-11-12",
+    "summary": "CourtListener lists this filing as “Leave to File Document”.",
+    "significance": "minor_update",
+    "entry_number": "31",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "das-v-meta-platforms-inc",
+    "case_name": "Das v. Meta Platforms, Inc.",
+    "entry_date": "2026-11-09",
+    "summary": "CourtListener lists this filing as “Summons Issued”.",
+    "significance": "minor_update",
+    "entry_number": "29",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "das-v-meta-platforms-inc",
+    "case_name": "Das v. Meta Platforms, Inc.",
+    "entry_date": "2026-11-09",
+    "summary": "CourtListener lists this filing as “Order - Service - Non-Inmate”.",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "das-v-meta-platforms-inc",
+    "case_name": "Das v. Meta Platforms, Inc.",
+    "entry_date": "2026-11-06",
+    "summary": "CourtListener lists this filing as “Notice Other”.",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "das-v-meta-platforms-inc",
+    "case_name": "Das v. Meta Platforms, Inc.",
+    "entry_date": "2026-10-16",
+    "summary": "CourtListener lists this filing as “Extension of Time”.",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-12-21",
+    "summary": "CourtListener lists this filing as “Oral Argument”.",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-12-21",
+    "summary": "CourtListener lists this filing as “Memorandum of Law in Support of Motion”.",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-12-21",
+    "summary": "CourtListener lists this filing as “Dismiss”.",
+    "significance": "minor_update",
+    "entry_number": "24",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-12-10",
+    "summary": "CourtListener lists this filing as “Memo Endorsement”.",
+    "significance": "minor_update",
+    "entry_number": "23",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-12-09",
+    "summary": "CourtListener lists this filing as “Status Report”.",
+    "significance": "minor_update",
+    "entry_number": "22",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-12-01",
+    "summary": "CourtListener lists this filing as “Memo Endorsement”.",
+    "significance": "minor_update",
+    "entry_number": "21",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-11-30",
+    "summary": "CourtListener lists this filing as “Letter”.",
+    "significance": "minor_update",
+    "entry_number": "20",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-11-23",
+    "summary": "CourtListener lists this filing as “Amended Complaint”.",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-11-06",
+    "summary": "CourtListener lists this filing as “Notice of Appearance”.",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-10-20",
+    "summary": "CourtListener lists this filing as “Order on Motion for Conference”.",
+    "significance": "minor_update",
+    "entry_number": "15",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-10-16",
+    "summary": "CourtListener lists this filing as “Conference”.",
+    "significance": "minor_update",
+    "entry_number": "14",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-10-16",
+    "summary": "CourtListener lists this filing as “Rule 7.1 Corporate Disclosure Statement”.",
+    "significance": "minor_update",
+    "entry_number": "13",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-10-16",
+    "summary": "CourtListener lists this filing as “Notice of Appearance”.",
+    "significance": "minor_update",
+    "entry_number": "12",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-10-16",
+    "summary": "CourtListener lists this filing as “Notice of Appearance”.",
+    "significance": "minor_update",
+    "entry_number": "11",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-09-18",
+    "summary": "CourtListener lists this filing as “Order on Motion for Extension of Time to File Response/Reply”.",
+    "significance": "minor_update",
+    "entry_number": "10",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-09-17",
+    "summary": "CourtListener lists this filing as “Extension of Time to File Response/Reply”.",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-09-10",
+    "summary": "CourtListener lists this filing as “Affidavit of Service Complaints”.",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-09-02",
+    "summary": "CourtListener lists this filing as “AO 120 Form Patent - Case Opening - Submitted”.",
+    "significance": "minor_update",
+    "entry_number": "7",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "btf-ip-holdings-llc-v-eleven-labs-inc",
+    "case_name": "BTF IP Holdings LLC v. Eleven Labs Inc.",
+    "entry_date": "2026-09-02",
+    "summary": "CourtListener lists this filing as “Summons Issued”.",
+    "significance": "minor_update",
+    "entry_number": "6",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-09-03",
+    "summary": "“Set/Reset Deadlines: Google LLC answer due 10/29/2026. (rro)”",
+    "significance": "minor_update",
+    "entry_number": "479737306",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-12-14",
+    "summary": "CourtListener lists this filing as “Reply Memorandum of Law in Support of Motion”.",
+    "significance": "minor_update",
+    "entry_number": "56",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-11-30",
+    "summary": "CourtListener lists this filing as “Memorandum of Law in Opposition to Motion”.",
+    "significance": "minor_update",
+    "entry_number": "55",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-11-20",
+    "summary": "CourtListener lists this filing as “Proposed Protective Order”.",
+    "significance": "minor_update",
+    "entry_number": "53",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-10-29",
+    "summary": "Google LLC filed a memorandum of law in support of its motion to dismiss the plaintiffs' class action complaint.",
+    "significance": "minor_update",
+    "entry_number": "50",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-10-29",
+    "summary": "Google LLC filed a motion to dismiss the plaintiffs' class action complaint.",
+    "significance": "minor_update",
+    "entry_number": "49",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-10-16",
+    "summary": "“MOTION for Kylie N. Fisher to Appear Pro Hac Vice . Filing fee $ 200.00, receipt number ANYSDC-33625788. Motion and supporting papers to be reviewed by Clerk's Office staff. Document filed by Cengage Learning,…”",
+    "significance": "minor_update",
+    "entry_number": "41",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-10-09",
+    "summary": "“NOTICE OF FILING OF OFFICIAL TRANSCRIPT Notice is hereby given that an official transcript of a CONFERENCE proceeding held on 10/8/26 has been filed by the court reporter/transcriber in the above-captioned…”",
+    "significance": "minor_update",
+    "entry_number": "40",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-10-09",
+    "summary": "“TRANSCRIPT of Proceedings re: CONFERENCE held on 10/8/2026 before Judge Loretta A. Preska. Court Reporter/Transcriber: Khristine Sellin, (212) 805-0300. Transcript may be viewed at the court public terminal or…”",
+    "significance": "minor_update",
+    "entry_number": "39",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-10-02",
+    "summary": "“LETTER addressed to Judge Loretta A. Preska from Jeffrey M. Gould dated October 2, 2026 re: Letter Response re ECF 37 Google's LETTER concerning Defendant Google LLC's anticipated motion to transfer and motion…”",
+    "significance": "minor_update",
+    "entry_number": "38",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-09-29",
+    "summary": "“LETTER addressed to Judge Loretta A. Preska from Paul J. Sampson dated September 29, 2026 re: Defendant Google LLC's anticipated motion to transfer and motion to stay. Document filed by Google LLC..(Sampson,…”",
+    "significance": "minor_update",
+    "entry_number": "37",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-09-08",
+    "summary": "“MEMO ENDORSEMENT on re: 33 Letter, filed by Hope Larson, Jessica Fink, Burl Barer, Jingna Zhang, Sarah Andersen, Connie McLennan, Steve Almond, Jill Leovy. ENDORSEMENT: The Court parties to line with record or…”",
+    "significance": "minor_update",
+    "entry_number": "36",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-09-03",
+    "summary": "“ORDER granting 34 Letter Motion for Extension of Time. SO ORDERED.. (Signed by Judge Loretta A. Preska on 9/3/2026) (rro)”",
+    "significance": "minor_update",
+    "entry_number": "35",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-09-01",
+    "summary": "“CONSENT LETTER MOTION for Extension of Time to Respond to the Complaint addressed to Judge Loretta A. Preska from Paul J. Sampson dated September 1, 2026. Document filed by Google LLC..(Sampson, Paul)”",
+    "significance": "minor_update",
+    "entry_number": "34",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-08-31",
+    "summary": "“LETTER addressed to Judge Loretta A. Preska from Lesley E. Weaver dated August 31, 2026 re: Remote Access to Upcoming Hearing. Document filed by Steve Almond, Sarah Andersen, Burl Barer, Jessica Fink, Hope…”",
+    "significance": "minor_update",
+    "entry_number": "33",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-08-27",
+    "summary": "“LETTER REPLY to Response to Motion addressed to Judge Loretta A. Preska from Paul J. Sampson dated August 27, 2026 re: 28 LETTER MOTION for Conference concerning Defendant Google LLC's anticipated motion to…”",
+    "significance": "minor_update",
+    "entry_number": "32",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-08-26",
+    "summary": "Plaintiffs Hachette Book Group, Inc., Cengage Learning, Inc., Elsevier Inc., S.C.R.I.B.E., Inc., and Scott Turow filed a response opposing Google LLC's letter motion for a conference concerning Google's anticipated motion to stay proceedings.",
+    "significance": "minor_update",
+    "entry_number": "31",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-08-10",
+    "summary": "“LETTER REPLY to Response to Motion addressed to Judge Loretta A. Preska from Eric K. Nikolaides dated August 10, 2026 re: 21 LETTER MOTION for Conference concerning Defendant Google LLC's anticipated motion to…”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "hachette-book-group-inc-v-google-llc",
+    "case_name": "Hachette Book Group, Inc. v. Google LLC",
+    "entry_date": "2026-07-24",
+    "summary": "“ORDER granting 15 Letter Motion for Extension of Time to Answer re 1 Complaint. SO ORDERED. Google LLC answer due 9/21/2026. (Signed by Judge Loretta A. Preska on 7/24/2026) (rro)”",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-12-22",
+    "summary": "CourtListener lists this filing as “Relate Case”.",
+    "significance": "minor_update",
+    "entry_number": "61",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "CourtListener lists this filing as “Order Relating Case”.",
+    "significance": "minor_update",
+    "entry_number": "58",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "CourtListener lists this filing as “1 - Terminate Deadlines and Hearings AND Order AND ~Util - Set Deadlines/Hearings AND ~Util - Terminate Motions”.",
+    "significance": "minor_update",
+    "entry_number": "57",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "CourtListener lists this filing as “Order on Motion for Pro Hac Vice”.",
+    "significance": "minor_update",
+    "entry_number": "56",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "CourtListener lists this filing as “Pro Hac Vice”.",
+    "significance": "minor_update",
+    "entry_number": "55",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-24",
+    "summary": "CourtListener lists this filing as “Administrative Motion per Civil Local Rule 7-11”.",
+    "significance": "minor_update",
+    "entry_number": "54",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-24",
+    "summary": "CourtListener lists this filing as “Statement”.",
+    "significance": "minor_update",
+    "entry_number": "53",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-24",
+    "summary": "CourtListener lists this filing as “Stipulation and Proposed Order”.",
+    "significance": "minor_update",
+    "entry_number": "52",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-20",
+    "summary": "CourtListener lists this filing as “Order”.",
+    "significance": "minor_update",
+    "entry_number": "51",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-19",
+    "summary": "CourtListener lists this filing as “Order”.",
+    "significance": "minor_update",
+    "entry_number": "50",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-11-19",
+    "summary": "CourtListener lists this filing as “Relate Case”.",
+    "significance": "minor_update",
+    "entry_number": "49",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-10-13",
+    "summary": "“ORDER re: Stipulation Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference. Deadline for Plaintiffs to file an amended complaint is…”",
+    "significance": "minor_update",
+    "entry_number": "43",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-10-12",
+    "summary": "“STIPULATION WITH PROPOSED ORDER Regarding Deadline for Amended Complaint, Briefing Schedule for Motion to Dismiss, and Adjournment of Case Management Conference filed by Suno, Inc.. (Gushman, Robin)”",
+    "significance": "minor_update",
+    "entry_number": "42",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-10-09",
+    "summary": "“ORDER RELATING CASE. The court finds the cases are related: 3:26-cv-08507-RFL and 3:26-cv-09248-CRB. Signed by Judge Rita F. Lin on 10/9/2026. (ejk, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "41",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-10-07",
+    "summary": "Suno, Inc. filed a stipulation in support of the joint motion to consider whether cases should be related.",
+    "significance": "minor_update",
+    "entry_number": "40",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-10-07",
+    "summary": "Suno, Inc. filed a joint motion asking the court to consider whether cases should be related.",
+    "significance": "minor_update",
+    "entry_number": "39",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-10-07",
+    "summary": "“NOTICE of Appearance filed by Joseph Richard Wetzel on behalf of Suno, Inc. (Wetzel, Joseph)”",
+    "significance": "minor_update",
+    "entry_number": "38",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-10-07",
+    "summary": "“NOTICE of Appearance filed by Robin L. Gushman on behalf of Suno, Inc. (Gushman, Robin)”",
+    "significance": "minor_update",
+    "entry_number": "37",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-29",
+    "summary": "“NOTICE of Appearance filed by Sky B. Xavier on behalf of Bright Data Inc., Bright Data Ltd. (Xavier, Sky)”",
+    "significance": "minor_update",
+    "entry_number": "36",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-18",
+    "summary": "“ORDER signed by Judge Rita F. Lin on 09/18/2026 granting 34 Motion for Pro Hac Vice for David Munkittrick. (spp, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "35",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-18",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22485430.) filed by Bright Data Inc., Bright Data Ltd..”",
+    "significance": "minor_update",
+    "entry_number": "34",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-18",
+    "summary": "“ORDER signed by Judge Rita F. Lin on 09/18/2026 granting 32 Motion for Pro Hac Vice for Colin Kass. (spp, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "33",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-18",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22485270.) filed by Bright Data Inc., Bright Data Ltd..”",
+    "significance": "minor_update",
+    "entry_number": "32",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-17",
+    "summary": "“Certificate of Interested Entities by Bright Data Inc., Bright Data Ltd. identifying Corporate Parent Bright Data Ltd., Corporate Parent IPPN Holdings Ltd., Other Affiliate EMK Capital Partners LP, Other…”",
+    "significance": "minor_update",
+    "entry_number": "31",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-17",
+    "summary": "“NOTICE of Appearance filed by Lauren Beth Kramer Sujeeth on behalf of Bright Data Inc., Bright Data Ltd. (Kramer Sujeeth, Lauren)”",
+    "significance": "minor_update",
+    "entry_number": "30",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-08",
+    "summary": "“ORDER signed by Judge Rita F. Lin on 09/08/2026granting 28 Motion for Pro Hac Vice for Andrew Hunt. (spp, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "29",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-08",
+    "summary": "“MOTION for leave to appear in Pro Hac Vice ( Filing fee $ 328, receipt number ACANDC-22432500.) filed by GFP Co-Invest, LP, RH Carlin Holdings LLC, Round Hill Music LP, Round Hill Music Royalty Fund II, LP,…”",
+    "significance": "minor_update",
+    "entry_number": "28",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-09-02",
+    "summary": "“ORDER DETERMINING CASES ARE NOT RELATED. Case No. 26-cv-08505-EKL and Case No. 26-cv-08507-RFL are not related. Signed by Judge Eumi K. Lee on 9/2/2026. (lrt, COURT STAFF)”",
+    "significance": "minor_update",
+    "entry_number": "27",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-28",
+    "summary": "“WAIVER OF SERVICE Returned Executed filed by RH Carlin Holdings LLC, Round Hill Music Royalty Fund III, LP, Round Hill Music Royalty Fund II, LP, Round Hill Music LP, Round Hill Music Royalty Fund III Plus,…”",
+    "significance": "minor_update",
+    "entry_number": "26",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-28",
+    "summary": "“WAIVER OF SERVICE Returned Executed filed by RH Carlin Holdings LLC, Round Hill Music Royalty Fund III, LP, Round Hill Music Royalty Fund II, LP, Round Hill Music LP, Round Hill Music Royalty Fund III Plus,…”",
+    "significance": "minor_update",
+    "entry_number": "25",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-20",
+    "summary": "“Summons Issued as to Bright Data Inc., Bright Data Ltd..”",
+    "significance": "minor_update",
+    "entry_number": "14",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-20",
+    "summary": "“Proposed Summons. (Busch, Richard)”",
+    "significance": "minor_update",
+    "entry_number": "13",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-20",
+    "summary": "“Proposed Summons. (Busch, Richard)”",
+    "significance": "minor_update",
+    "entry_number": "12",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-20",
+    "summary": "“Certificate of Interested Entities by GFP Co-Invest, LP, RH Carlin Holdings LLC, Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music Royalty…”",
+    "significance": "minor_update",
+    "entry_number": "11",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-20",
+    "summary": "“NOTICE by GFP Co-Invest, LP, RH Carlin Holdings LLC, Round Hill Music LP, Round Hill Music Royalty Fund II, LP, Round Hill Music Royalty Fund III Plus, LP, Round Hill Music Royalty Fund III, LP (Busch, Richard)”",
+    "significance": "minor_update",
+    "entry_number": "10",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-19",
+    "summary": "“CLERK'S NOTICE SETTING INITIAL CASE MANAGEMENT CONFERENCE UPON REASSIGNMENT: Notice is hereby given that an Initial Case Management Conference is set before Judge Rita F. Lin upon reassignment. For a copy of…”",
+    "significance": "minor_update",
+    "entry_number": "9",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "round-hill-music-lp-v-suno-inc",
+    "case_name": "Round Hill Music LP v. Suno, Inc.",
+    "entry_date": "2026-08-19",
+    "summary": "“ORDER REASSIGNING CASE IT IS ORDERED that this case is reassigned using a proportionate, random and blind system pursuant to General Order No. 44 to Judge Rita F. Lin. Magistrate Judge Joseph C. Spero no…”",
+    "significance": "minor_update",
+    "entry_number": "8",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "james-v-playvision-inc",
+    "case_name": "James v. PlayVision, Inc.",
+    "entry_date": "2026-12-23",
+    "summary": "“ORDER granting 18 Letter Motion for Extension of Time to Answer All Defendants: GRANTED. Defendants shall move, answer, or otherwise respond to the complaint by January 15, 2027. (HEREBY ORDERED by Judge J.…”",
+    "significance": "minor_update",
+    "entry_number": "19",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "james-v-playvision-inc",
+    "case_name": "James v. PlayVision, Inc.",
+    "entry_date": "2026-12-23",
+    "summary": "“LETTER MOTION for Extension of Time to File Answer addressed to Judge J. Paul Oetken from Amy Candido dated December 23, 2026. Document filed by Anish Gupta, PlayVision, Inc., Marc Zoghby..(Candido, Amy)”",
+    "significance": "minor_update",
+    "entry_number": "18",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "james-v-playvision-inc",
+    "case_name": "James v. PlayVision, Inc.",
+    "entry_date": "2026-12-07",
+    "summary": "“ORDER granting 16 Letter Motion for Extension of Time: GRANTED. Defendants shall move, answer, or otherwise respond to the complaint by December 28, 2026. (HEREBY ORDERED by Judge J. Paul Oetken)(Text Only…”",
+    "significance": "minor_update",
+    "entry_number": "17",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "james-v-playvision-inc",
+    "case_name": "James v. PlayVision, Inc.",
+    "entry_date": "2026-12-04",
+    "summary": "“LETTER MOTION for Extension of Time for Defendants to File an Answer addressed to Judge J. Paul Oetken from Alex Spiro dated December 4, 2026. Document filed by LeBron James, LBJ Trademarks, LLC..(Spiro, Alex)”",
+    "significance": "minor_update",
+    "entry_number": "16",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "excerpt"
+  },
+  {
+    "case_id": "james-v-playvision-inc",
+    "case_name": "James v. PlayVision, Inc.",
+    "entry_date": "2026-11-25",
+    "summary": "Plaintiffs LeBron James and LBJ Trademarks, LLC filed an affidavit of service indicating that defendant PlayVision, Inc. was served through Corporation Service Company.",
+    "significance": "minor_update",
+    "entry_number": "15",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
+    "case_id": "james-v-playvision-inc",
+    "case_name": "James v. PlayVision, Inc.",
+    "entry_date": "2026-11-18",
+    "summary": "Judge J. Paul Oetken scheduled an initial conference before himself in James v. PlayVision, Inc.",
+    "significance": "minor_update",
+    "entry_number": "14",
+    "logged_at": "2027-01-02T18:58:49Z",
+    "summary_method": "claude"
+  },
+  {
     "case_id": "sony-music-publishing-us-llc-v-anthropic-pbc",
     "case_name": "Sony Music Publishing (US) LLC v. Anthropic PBC",
     "entry_date": "2026-12-23",
